@@ -94,6 +94,9 @@ FILES += ["services/indexing-audit", "guides/programmatic-seo"]
 
 # Reputation and change guide, November 14, 2026.
 FILES += ["guides/reputation-management-requires-change"]
+
+# Privacy policy promise guide, November 28, 2026.
+FILES += ["guides/privacy-policy-promise"]
 SERVICE_GROUPS[1][1].append("services/indexing-audit/")
 
 # Pages live on the site with sources in src/ but missing from FILES, restored

@@ -82,6 +82,7 @@ Plain explanations of the problems I'm hired to fix, written for 2026 and kept u
 - [Domain security: registrar lock, account access, and DNSSEC](https://gerriscorp.com/guides/domain-account-security/): who holds the login decides who controls the website and the email, and the locks that keep it that way.
 
 ## Privacy and reputation
+- [How to write a privacy policy your website can keep](https://gerriscorp.com/guides/privacy-policy-promise/): the readers who actually enforce it, the sentences that cause trouble, a one hour inventory of the stack, and the annual habit that keeps it true.
 - [How to remove your personal information from data brokers and search](https://gerriscorp.com/guides/personal-information-removal/): opt-outs, Google's Results about you, and California's DROP.
 - [Why reputation management only works when the behavior changes](https://gerriscorp.com/guides/reputation-management-requires-change/): what cleanup can do, what it cannot outrun, the law of diminishing returns, and the order the work runs in once the change is real.
 

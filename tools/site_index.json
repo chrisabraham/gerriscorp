@@ -2728,7 +2728,8 @@
    "kind": "topic",
    "pages": [
     "guides/ai-vendor-pitch",
-    "guides/vet-an-influencer"
+    "guides/vet-an-influencer",
+    "guides/privacy-policy-promise"
    ],
    "subs": {},
    "see": [],
@@ -5207,12 +5208,45 @@
    "kind": "topic",
    "pages": [
     "privacy",
-    "guides/ai-use-policy"
+    "guides/ai-use-policy",
+    "guides/privacy-policy-promise"
    ],
    "subs": {},
    "see": [],
    "main": [
     "privacy"
+   ]
+  },
+  "privacy policies": {
+   "kind": "topic",
+   "pages": [
+    "guides/privacy-policy-promise"
+   ],
+   "subs": {
+    "does anyone audit one": [
+     "guides/privacy-policy-promise"
+    ],
+    "who reads it if regulators do not": [
+     "guides/privacy-policy-promise"
+    ],
+    "sentences that cause trouble": [
+     "guides/privacy-policy-promise"
+    ],
+    "inventory what the site collects": [
+     "guides/privacy-policy-promise"
+    ],
+    "fix the stack or fix the sentence": [
+     "guides/privacy-policy-promise"
+    ],
+    "keeping the policy true all year": [
+     "guides/privacy-policy-promise"
+    ]
+   },
+   "see": [
+    "privacy"
+   ],
+   "main": [
+    "guides/privacy-policy-promise"
    ]
   },
   "programmatic SEO": {
@@ -8356,6 +8390,7 @@
   "services/domain-portfolio",
   "services/site-index-and-glossary",
   "products",
-  "testimonials"
+  "testimonials",
+  "guides/privacy-policy-promise"
  ]
 }

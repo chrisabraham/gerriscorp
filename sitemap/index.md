@@ -1,6 +1,6 @@
 > A complete map of gerriscorp.com: every service, guide, and case study by Chris Abraham at Gerris Corp, grouped by section with a one line summary.
 >
-> Source: https://gerriscorp.com/sitemap/ · Updated 2026-11-20 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/sitemap/ · Updated 2026-11-28 · By Chris Abraham, Gerris Corp
 
 # Site map
 
@@ -123,6 +123,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [Your Google business reports are getting a new scoreboard](https://gerriscorp.com/guides/google-business-profile-reports/): Google is testing rebuilt performance reports for business profiles, with five new sections. I explain what each one tells an owner and what to check monthly.
 - [Programmatic SEO: what it is, where it works, and why Google ignores it](https://gerriscorp.com/guides/programmatic-seo/): What programmatic SEO is, where database driven pages earn their place, why Google leaves them unindexed, and the playbook that fixes a set at scale.
 - [Why reputation management only works when the behavior changes](https://gerriscorp.com/guides/reputation-management-requires-change/): Reputation work can push bad results down and build a better record. It cannot outrun the behavior that caused the damage. Change first, then it holds.
+- [How to write a privacy policy your website can keep](https://gerriscorp.com/guides/privacy-policy-promise/): Your privacy policy is a promise nobody audits and anyone can hold you to. Inventory the stack first, fix the risky sentences, and keep the policy true.
 - [AI agents are visitors now, and most websites are not ready](https://gerriscorp.com/guides/ai-agents-on-your-website/): AI agents now browse, fill in forms, and shop for people. How to recognize them, keep your firewall from turning them away, and guard pages from planted text.
 - [Several AI agents, one repository: the house rules](https://gerriscorp.com/guides/ai-agents-one-repository/): Claude Code, Codex, and other agents can share one website repository safely: separate checkouts, fetch first, no force pushes, one rule file, loud checks.
 - [How to write a company AI use policy](https://gerriscorp.com/guides/ai-use-policy/): A practical AI use policy for a small company: approved tools, what data never goes into a chatbot, review before publishing, disclosure, and who owns it.
@@ -167,4 +168,4 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [feed.xml](https://gerriscorp.com/feed.xml): an Atom feed of the guides. RSS is available at [rss.xml](https://gerriscorp.com/rss.xml).
 - [robots.txt](https://gerriscorp.com/robots.txt): crawler rules; every search engine and AI crawler is welcome.
 
-Updated November 20, 2026
+Updated November 28, 2026

@@ -1,10 +1,10 @@
 > An A to Z index of gerriscorp.com: the people, companies, tools, standards, and technical problems the pages cover, with links to every page on each one.
 >
-> Source: https://gerriscorp.com/site-index/ · Updated 2026-11-20 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/site-index/ · Updated 2026-11-28 · By Chris Abraham, Gerris Corp
 
 # Index
 
-Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 512 headings drawn from 141 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
+Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 513 headings drawn from 142 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
 
 Names of people run surname first, and "See also" leads to neighboring headings. Short definitions live in the [glossary](https://gerriscorp.com/guides/glossary/), and the [site map](https://gerriscorp.com/sitemap/) lists every page by section.
 
@@ -607,7 +607,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - replacing dynamic parts, [Freeze an Old Website](https://gerriscorp.com/guides/freeze-old-website/)
 
 - FTC Endorsement Guides, [Citation Gap Analysis](https://gerriscorp.com/guides/citation-gap-analysis/), [Vet an Influencer](https://gerriscorp.com/guides/vet-an-influencer/)
-- FTC (Federal Trade Commission), [Vet an AI Vendor](https://gerriscorp.com/guides/ai-vendor-pitch/), [Vet an Influencer](https://gerriscorp.com/guides/vet-an-influencer/)
+- FTC (Federal Trade Commission), [Vet an AI Vendor](https://gerriscorp.com/guides/ai-vendor-pitch/), [Privacy Policy Promise](https://gerriscorp.com/guides/privacy-policy-promise/), [Vet an Influencer](https://gerriscorp.com/guides/vet-an-influencer/)
 
 [Back to the letters](https://gerriscorp.com/site-index/#index-letters)
 
@@ -1070,7 +1070,15 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - YouTube, [Podcast for Your Brand](https://gerriscorp.com/guides/podcast-for-your-brand/)
 
 - prerendering, [Sanity and Vercel](https://gerriscorp.com/case-studies/sanity-vercel/)
-- privacy, **[Privacy](https://gerriscorp.com/privacy/)**, [AI Use Policy](https://gerriscorp.com/guides/ai-use-policy/)
+- privacy, **[Privacy](https://gerriscorp.com/privacy/)**, [Privacy Policy Promise](https://gerriscorp.com/guides/privacy-policy-promise/), [AI Use Policy](https://gerriscorp.com/guides/ai-use-policy/)
+- privacy policies, **[Privacy Policy Promise](https://gerriscorp.com/guides/privacy-policy-promise/)**. *See also* [privacy](https://gerriscorp.com/site-index/#ix-privacy)
+  - does anyone audit one, [Privacy Policy Promise](https://gerriscorp.com/guides/privacy-policy-promise/)
+  - fix the stack or fix the sentence, [Privacy Policy Promise](https://gerriscorp.com/guides/privacy-policy-promise/)
+  - inventory what the site collects, [Privacy Policy Promise](https://gerriscorp.com/guides/privacy-policy-promise/)
+  - keeping the policy true all year, [Privacy Policy Promise](https://gerriscorp.com/guides/privacy-policy-promise/)
+  - sentences that cause trouble, [Privacy Policy Promise](https://gerriscorp.com/guides/privacy-policy-promise/)
+  - who reads it if regulators do not, [Privacy Policy Promise](https://gerriscorp.com/guides/privacy-policy-promise/)
+
 - products and fixed prices, **[Products](https://gerriscorp.com/products/)**. *See also* [AI visibility](https://gerriscorp.com/site-index/#ix-ai-visibility); [indexing audit](https://gerriscorp.com/site-index/#ix-indexing-audit)
   - AI answer reports, [Products](https://gerriscorp.com/products/)
   - GBP reinstatement tiers, [Products](https://gerriscorp.com/products/)
@@ -1529,4 +1537,4 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 
 [Back to the letters](https://gerriscorp.com/site-index/#index-letters)
 
-Updated November 20, 2026
+Updated November 28, 2026
