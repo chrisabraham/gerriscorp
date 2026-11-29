@@ -1,10 +1,10 @@
 > An A to Z index of gerriscorp.com: the people, companies, tools, standards, and technical problems the pages cover, with links to every page on each one.
 >
-> Source: https://gerriscorp.com/site-index/ · Updated 2026-11-28 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/site-index/ · Updated 2026-11-29 · By Chris Abraham, Gerris Corp
 
 # Index
 
-Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 513 headings drawn from 142 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
+Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 515 headings drawn from 143 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
 
 Names of people run surname first, and "See also" leads to neighboring headings. Short definitions live in the [glossary](https://gerriscorp.com/guides/glossary/), and the [site map](https://gerriscorp.com/sitemap/) lists every page by section.
 
@@ -217,6 +217,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - analytics, [Services](https://gerriscorp.com/services/), **[Analytics](https://gerriscorp.com/services/analytics/)**
 - anchor text, [Consent Blocking](https://gerriscorp.com/case-studies/consent-blocking/), [Internal Linking](https://gerriscorp.com/services/internal-linking/)
 - anonymized clients, [Case Studies](https://gerriscorp.com/case-studies/)
+- Answer.AI, [llms.txt](https://gerriscorp.com/guides/llms-txt/)
 - Anthropic, [AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/), [Self-Ranking Lists](https://gerriscorp.com/guides/self-ranking-lists/)
 - Anthropic usage policy (October 2026), [Self-Ranking Lists](https://gerriscorp.com/guides/self-ranking-lists/)
 - Apache and .htaccess, [301 Redirects](https://gerriscorp.com/guides/301-redirects/)
@@ -727,6 +728,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - writing the brief, [Hiring Developers](https://gerriscorp.com/guides/hiring-developers/)
 
 - holiday hours, [Year-End SEO Check](https://gerriscorp.com/guides/year-end-seo-check/)
+- Howard, Jeremy (Answer.AI), [llms.txt](https://gerriscorp.com/guides/llms-txt/)
 - hreflang, **[hreflang for English Markets](https://gerriscorp.com/guides/hreflang/)**
   - Bing and the lang attribute, [hreflang for English Markets](https://gerriscorp.com/guides/hreflang/)
   - checking, [hreflang for English Markets](https://gerriscorp.com/guides/hreflang/)
@@ -856,8 +858,11 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - Linear, [Developer Specs and QA](https://gerriscorp.com/services/developers/)
 - Linux servers, [Fractional Technical Lead](https://gerriscorp.com/services/technical-lead/), [Project Rescue](https://gerriscorp.com/services/rescue/), [App Takeover](https://gerriscorp.com/case-studies/app-takeover/)
 - Liquid, [E-commerce](https://gerriscorp.com/services/ecommerce/)
-- llms-full.txt, [AI Search](https://gerriscorp.com/services/ai-search/)
-- llms.txt, [AI Search](https://gerriscorp.com/services/ai-search/), [Podcast Websites](https://gerriscorp.com/services/podcast-sites/), [AI Assistants](https://gerriscorp.com/guides/ai-assistants/), [Glossary](https://gerriscorp.com/guides/glossary/)
+- llms-full.txt, [AI Search](https://gerriscorp.com/services/ai-search/), [llms.txt](https://gerriscorp.com/guides/llms-txt/)
+- llms.txt, [AI Search](https://gerriscorp.com/services/ai-search/), [Podcast Websites](https://gerriscorp.com/services/podcast-sites/), [AI Assistants](https://gerriscorp.com/guides/ai-assistants/), [Glossary](https://gerriscorp.com/guides/glossary/), **[llms.txt](https://gerriscorp.com/guides/llms-txt/)**
+  - format, [llms.txt](https://gerriscorp.com/guides/llms-txt/)
+  - mistakes, [llms.txt](https://gerriscorp.com/guides/llms-txt/)
+
 - location pages, [Multi-Location](https://gerriscorp.com/services/multi-location/), **[Removed Location Pages](https://gerriscorp.com/guides/removed-location-pages/)**, [Multi-Location Entity](https://gerriscorp.com/case-studies/multi-location-entity/)
   - deciding each URL, [Removed Location Pages](https://gerriscorp.com/guides/removed-location-pages/)
   - rebuilding internal paths, [Removed Location Pages](https://gerriscorp.com/guides/removed-location-pages/)
@@ -1537,4 +1542,4 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 
 [Back to the letters](https://gerriscorp.com/site-index/#index-letters)
 
-Updated November 28, 2026
+Updated November 29, 2026

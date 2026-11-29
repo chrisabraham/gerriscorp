@@ -1,10 +1,10 @@
 > Build an honest AI search report that separates citations, referral visits, and leads using Bing Webmaster Tools, GA4, repeatable checks, and clear limits.
 >
-> Source: https://gerriscorp.com/guides/measure-ai-search/ · Updated 2026-10-12 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/measure-ai-search/ · Updated 2026-11-29 · By Chris Abraham, Gerris Corp
 
 # How to measure AI search citations, referrals, and actual leads
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 12, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 12, 2026 · Updated November 29, 2026
 
 An AI answer mentions your business. Someone sends a screenshot. Another person asks whether revenue has increased. Those are three different observations, and a useful report keeps them separate. I would build a small measurement routine around citations, identifiable visits, and business outcomes, with a note explaining what each source can and cannot see.
 
@@ -38,6 +38,8 @@ For links you control in a campaign, consistent tagging can help attribution. Yo
 
 Google documents traffic from its AI search features within the Search Console Performance report's Web search type. That aggregate is not a dedicated citation inventory. Do not label a change in all Google impressions as a measured change in AI citations.
 
+Search Console also carries a Generative AI performance report, the first-party count of how your content surfaces in Google's generative AI features. File it beside the answer log below, on the same cycle. The report counts appearances; the log records what the answers actually said. Where the two disagree, the disagreement is the finding, and it is worth more than either number alone.
+
 Use page and query comparisons to locate changes in search performance, then investigate them. A title revision, a changed canonical, seasonality, or an indexing issue may matter. A chart moving after a publishing change establishes timing; it does not prove the change caused the movement.
 
 ## Create a repeatable answer log
@@ -45,6 +47,8 @@ Use page and query comparisons to locate changes in search performance, then inv
 A manual check is useful when its conditions are saved. Choose a short list of genuine customer questions and preserve the exact wording. Record the product, mode, date, relevant account or location context, answer summary, cited addresses, and factual inaccuracies.
 
 Repeat the same questions on a schedule, with a consistent procedure. If you change the prompt halfway through, label that as a new test. Keep unexpected or unfavorable answers in the record rather than retaining only flattering screenshots.
+
+The discipline is not fussiness. In Presscart's November 2026 benchmark of 136 sites, two same-day answers to one buyer question disagreed on 19% to 30% of the brands they named. A single check is a sample of weather. The log, repeated on the same questions over weeks, is the climate, and it is the only version of the record a decision should rest on.
 
 A practical observation log might contain these fields:
 - **Question identifier:** a stable label linked to the saved wording.
@@ -81,5 +85,6 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Microsoft Bing AI visibility reporting update](https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/)
 - [Google Search Central AI features and reporting](https://developers.google.com/search/docs/appearance/ai-features)
 - [Google Analytics default channel groups](https://support.google.com/analytics/answer/9756891)
+- [Presscart: AI Search vs. Google AI Overviews 2026 Citation Benchmark](https://www.presscart.com/blog/ai-search-citation-benchmark-2026)
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

@@ -103,6 +103,7 @@ SERVICE_GROUPS[1][1].append("services/indexing-audit/")
 # November 16, 2026 so the build, sitemap, feeds, llms files, and indexes cover
 # every page the site serves. Their generated pages were already committed and
 # linked from the glossary, the services index, and the redirects table.
+FILES += ["guides/llms-txt"]
 FILES += ["guides/ai-agents-on-your-website", "guides/ai-agents-one-repository", "guides/ai-use-policy",
           "guides/black-hat-in-modern-dress", "guides/citation-provenance", "guides/domain-account-security",
           "guides/european-accessibility-act", "guides/freeze-old-website", "guides/github-pages-website",

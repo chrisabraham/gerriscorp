@@ -1,6 +1,6 @@
 > Gerris audits how AI answers describe your business, corrects the sources they rely on across Google, ChatGPT, Perplexity, and Gemini, and measures monthly.
 >
-> Source: https://gerriscorp.com/services/ai-visibility/ · Updated 2026-10-29 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/ai-visibility/ · Updated 2026-11-29 · By Chris Abraham, Gerris Corp
 
 # Your customers meet an AI answer before they meet you. I help you check whether it names you.
 
@@ -16,11 +16,12 @@ Review searches, the "best" and "which one" queries buyers type, moved furthest 
 
 ### 1. AI Visibility Audit: $750 flat
 
-I test how your business appears across Google AI Overviews, ChatGPT, Perplexity, and Gemini for the searches that bring you revenue. I document what the AI answers say about you, where you are missing, and where a competitor is being named instead. I check your entity and name-address-phone consistency across your site, your Google Business Profile, and your directory listings. The deliverable is a written report with every fix in priority order.
+I test how your business appears across Google AI Overviews, ChatGPT, Perplexity, and Gemini for the searches that bring you revenue. I document what the AI answers say about you, where you are missing, and where a competitor is being named instead. I check your entity and name-address-phone consistency across your site, your Google Business Profile, and your directory listings. The audit also reads the three settings that decide whether your pages may appear in the AI answers at all: the Search generative AI setting in Search Console, the Google-Extended posture in robots.txt, and the snippet settings on your money pages, together with the index state of the pages that matter. A problem that lives in a setting gets named as a settings problem, not sold back to you as a content project. The deliverable is a written report with every fix in priority order.
 
 ### 2. The Claim Sprint
 - Technical foundation: full crawl, Search Console review, titles and metas, broken links and redirects
 - The claim layer: entity schema with sameAs links, llms.txt, a canonical "what is this business" page, and FAQ schema
+- What each element does, stated plainly: schema keeps the entity record consistent and earns rich-result eligibility, and Google states no special schema is required for its AI features; llms.txt serves the assistants and agents that read it, and Google Search does not use it; the canonical page and the FAQ content are the record the answers are built from
 
 Where an item belongs with your developers, I return it as a precise, written fix list they can execute directly. I direct that work and verify it on the live site once your developers ship it. Scope and price for the sprint are set in conversation, after the audit maps the work: [contact Gerris](https://gerriscorp.com/contact/) to talk it through.
 
@@ -52,4 +53,4 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 [Schedule a call](https://calendly.com/chrisabraham/30) [Work with me through Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated October 29, 2026
+Updated November 29, 2026

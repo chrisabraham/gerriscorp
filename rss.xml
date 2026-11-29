@@ -5,8 +5,132 @@
   <link>https://gerriscorp.com/guides/</link>
   <description>Technical SEO, AI search, migration, email, and privacy guides by Chris Abraham</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 28 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0000</lastBuildDate>
   <atom:link href="https://gerriscorp.com/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>What is llms.txt, and does Google use it?</title>
+    <link>https://gerriscorp.com/guides/llms-txt/</link>
+    <guid isPermaLink="true">https://gerriscorp.com/guides/llms-txt/</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+    <description>llms.txt is a plain text file that states what a business is for the machines that read it. What it does, what Google says it does not do, and who reads it.</description>
+    <content:encoded>&lt;h1&gt;What is llms.txt, and does Google use it?&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://gerriscorp.com/about/"&gt;Chris Abraham&lt;/a&gt; · Published &lt;time datetime="2026-11-29"&gt;November 29, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;llms.txt is a plain text file at the root of a website that states, in full sentences, what the business is and where its most useful pages live. It was proposed in 2024 and spread fast, because it is cheap to make and easy to explain. In November 2026, Google stated in writing that Google Search does not use it. Both halves of that sentence matter. The file has real readers, and the largest search engine is not one of them, and an honest account of the file has to hold both.&lt;/p&gt;
+
+&lt;h2&gt;What goes in the file&lt;/h2&gt;
+&lt;p&gt;The proposal defines a simple structure. An H1 with the name of the business, the only required element. A short summary in a blockquote. Optional paragraphs with the key details: who the business serves, where, and how to reach it. Then sections of links, each with a short description, pointing at the pages that matter. A companion file, llms-full.txt, carries the full text of those pages in the same plain form. The whole thing is Markdown, readable by a person and trivially readable by a machine, which is the point: no navigation, no scripts, no styling between the reader and the record.&lt;/p&gt;
+
+&lt;h2&gt;Who actually reads it&lt;/h2&gt;
+&lt;p&gt;Server logs settle this part. AI crawlers and agents fetch llms.txt, on my sites and on client sites, and they fetch it early in a visit, before the deep pages. Coding assistants and research tools look for it by name. The summary of your business gets written whether you take part or not, assembled from whatever the engines find: your pages, your listings, your reviews, your competitors' comparisons. llms.txt is the one place where that summary is stated by you, in your own words, in a form built for the reader who will repeat it. A business that declines to state its own record is leaving the stating to everyone else.&lt;/p&gt;
+
+&lt;h2&gt;What Google says, in writing&lt;/h2&gt;
+&lt;p&gt;Google's documentation, updated November 24, 2026, is direct: "You don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search (including its generative AI capabilities), as Google Search itself doesn't use them." Read that at full strength. An llms.txt file earns nothing in Google AI Overviews and nothing in AI Mode. It is not read for rankings, not read for citations, not read at all by the system most vendors imply when they sell it. Any proposal that prices llms.txt as a Google citation asset is selling folklore, and since November 2026 the folklore has a dated refutation in the engine's own documentation. I keep the file on every site I run, and I no longer let a client believe it does work it does not do. Both of those are the same policy: state the record plainly, and say plainly what each part of it earns.&lt;/p&gt;
+
+&lt;h2&gt;What it is worth doing anyway&lt;/h2&gt;
+&lt;p&gt;Three things, all modest and all real. It states your facts once, in one place, in sentences, which makes it the cheapest consistency check a business owns: if the file disagrees with the website, one of them is wrong, and finding that out is worth the afternoon the file takes. It serves the assistants and agents that do read it, a set that grows every quarter and includes the tools your own customers are starting to send to your site in their place. And it disciplines the rest of the record. Writing the summary forces the questions the AI answers will ask anyway: what is this business, whom does it serve, where, at what prices, proven by what. A business that cannot write those sentences has a problem no file can fix, and the file is how it finds out.&lt;/p&gt;
+
+&lt;h2&gt;The mistakes I see&lt;/h2&gt;
+&lt;p&gt;Stale facts lead the list: a file written once, at launch, still stating last year's prices and a retired service line, now being read early in every agent visit precisely because the format invites early reading. Marketing claims in place of facts come next: adjectives where the reader needed the service area and the phone number. Third, the file treated as a substitute for pages. The answers are built from your pages, your profile, and your listings; a summary that points at thin pages summarizes thinness. Fourth, the file bought as a standalone deliverable with a citation promise attached. It is one element of a claim layer, alongside the entity schema, the canonical page that states what the business is, and the FAQ content, and in my &lt;a href="https://gerriscorp.com/services/ai-visibility/"&gt;AI visibility work&lt;/a&gt; it is priced as part of that layer, never as a product by itself.&lt;/p&gt;
+
+&lt;section class="faq"&gt;
+&lt;h2&gt;Questions I get asked about llms.txt&lt;/h2&gt;
+&lt;h3&gt;Does llms.txt improve my Google rankings?&lt;/h3&gt;
+&lt;p&gt;No. Google states that Google Search does not use the file, and no major search engine has promised a ranking effect for it. Its readers are AI crawlers, assistants, and agents. Expect from it exactly what those readers can give: an accurate summary of your business, stated by you, available early in their visits.&lt;/p&gt;
+&lt;h3&gt;I already have one. Should I remove it?&lt;/h3&gt;
+&lt;p&gt;No. Keep it, and keep it accurate. When a price, a service, or an address changes, the file changes in the same pass as the website and the listings. A current llms.txt costs almost nothing to maintain. A stale one is a wrong statement of record being handed to the readers most likely to repeat it.&lt;/p&gt;
+&lt;h3&gt;Does llms.txt replace schema markup?&lt;/h3&gt;
+&lt;p&gt;No. They do different jobs. Schema states your facts as labeled data on the pages themselves, keeps the entity record consistent, and earns rich result eligibility in ordinary Search. llms.txt states the same record as prose in one file, for the readers that look for it. A complete claim layer carries both, each described as what it is.&lt;/p&gt;
+&lt;h3&gt;What should an llms.txt file cost?&lt;/h3&gt;
+&lt;p&gt;On its own, very little: it is a short file, written once and maintained in minutes. If a proposal prices it as a major deliverable, or attaches a citation or ranking promise to it, the proposal is the problem. In my practice it ships inside the Claim Sprint as one element of the claim layer, and its job is described to the client in the same plain terms as this guide.&lt;/p&gt;
+&lt;/section&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Want me to handle this for you?&lt;/h2&gt;
+  &lt;p&gt;This guide shows you how to do it yourself. If you'd rather hand it to someone who does this work for clients, I'm glad to help: tell me what's happening and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:chris@gerriscorp.com"&gt;Email chris@gerriscorp.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;If your company hires through Upwork, you'll find me &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;there as well&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;h2&gt;References&lt;/h2&gt;
+&lt;ul class="sources"&gt;
+  &lt;li&gt;&lt;a href="https://llmstxt.org/"&gt;The llms.txt proposal&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls"&gt;Google Search Central: Control how your content is used for generative AI at Google&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/appearance/ai-features"&gt;Google Search Central: AI features and your website&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://gerriscorp.com/chris-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;Written by &lt;a href="https://gerriscorp.com/about/"&gt;Chris Abraham&lt;/a&gt;, founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. &lt;a href="https://gerriscorp.com/standards/"&gt;Editorial standards&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork profile&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content:encoded>
+  </item>
+  <item>
+    <title>How to measure AI search citations, referrals, and actual leads</title>
+    <link>https://gerriscorp.com/guides/measure-ai-search/</link>
+    <guid isPermaLink="true">https://gerriscorp.com/guides/measure-ai-search/</guid>
+    <pubDate>Mon, 12 Oct 2026 12:00:00 +0000</pubDate>
+    <description>Build an honest AI search report that separates citations, referral visits, and leads using Bing Webmaster Tools, GA4, repeatable checks, and clear limits.</description>
+    <content:encoded>&lt;h1&gt;How to measure AI search citations, referrals, and actual leads&lt;/h1&gt;
+&lt;p class="byline"&gt;By &lt;a href="https://gerriscorp.com/about/"&gt;Chris Abraham&lt;/a&gt; · Published &lt;time datetime="2026-10-12"&gt;October 12, 2026&lt;/time&gt; · Updated &lt;time datetime="2026-11-29"&gt;November 29, 2026&lt;/time&gt;&lt;/p&gt;
+&lt;p class="lead"&gt;An AI answer mentions your business. Someone sends a screenshot. Another person asks whether revenue has increased. Those are three different observations, and a useful report keeps them separate. I would build a small measurement routine around citations, identifiable visits, and business outcomes, with a note explaining what each source can and cannot see.&lt;/p&gt;
+
+&lt;h2&gt;Define the outcome before choosing a dashboard&lt;/h2&gt;
+&lt;p&gt;A citation is a reference to a page in an answer. A mention names the business and might provide no link. A referral is a visit with an identifiable source. A lead is a business event, such as an inquiry or completed booking. None of those measures is interchangeable with the others.&lt;/p&gt;
+&lt;p&gt;Choose the question the report needs to answer. If the goal is correcting inaccurate descriptions, an answer log may be the best instrument. If the goal is qualified inquiries, analytics and the inquiry record matter more. If the goal is finding which articles become sources, provider citation reporting deserves attention.&lt;/p&gt;
+&lt;p&gt;I would avoid combining these into an invented visibility score. A score can hide a rise in mentions alongside a fall in meaningful visits. Show the underlying observations and let the reader understand the tradeoffs.&lt;/p&gt;
+
+&lt;h2&gt;Read Bing's citation reporting within its boundaries&lt;/h2&gt;
+&lt;p&gt;Bing Webmaster Tools provides an AI Performance report for Microsoft Copilot, Bing, and selected partner experiences. Microsoft's June 2026 update added preview capabilities for intent, topic, citation share, and period comparisons. These are provider observations, not a census of every AI product.&lt;/p&gt;
+&lt;p&gt;Review the cited pages and the retrieval queries associated with them. A grounding query reflects the system's search for supporting material; do not present it as a verbatim customer question. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.&lt;/p&gt;
+&lt;p&gt;Microsoft defines citation share around the citations for a particular grounding query. It is not traffic share or a content quality score. When reporting a change, retain the dates and scope of the comparison. A movement may reflect demand, system changes, or other sources as well as your own revisions.&lt;/p&gt;
+
+&lt;h2&gt;Build a separate view of identifiable visits&lt;/h2&gt;
+&lt;p&gt;In GA4, examine session source and medium alongside the landing page. Start with the referring domains that actually appear in your own data rather than copying an enormous list from a marketing article. Check whether visits from an assistant are being grouped with referrals or another channel.&lt;/p&gt;
+&lt;p&gt;Google Analytics lets a property use custom channel groups while leaving its default channel definitions intact. A custom group can make recognized AI referrals easier to review. Document the matching rules and check for overlap with existing categories before using the group in a recurring report.&lt;/p&gt;
+&lt;p&gt;Source information is incomplete. Apps, browser privacy settings, and links that do not pass a referrer can obscure where a visit began. A visit without source information is not automatically an AI visit. Report the identifiable portion as such, and resist estimating the rest from a guess.&lt;/p&gt;
+&lt;p&gt;For links you control in a campaign, consistent tagging can help attribution. You cannot assume that an assistant will preserve tags or that every visitor will follow the cited link. Keep citation totals and session totals in separate columns.&lt;/p&gt;
+
+&lt;h2&gt;Keep Google's reporting distinct&lt;/h2&gt;
+&lt;p&gt;Google documents traffic from its AI search features within the Search Console Performance report's Web search type. That aggregate is not a dedicated citation inventory. Do not label a change in all Google impressions as a measured change in AI citations.&lt;/p&gt;
+&lt;p&gt;Search Console also carries a Generative AI performance report, the first-party count of how your content surfaces in Google's generative AI features. File it beside the answer log below, on the same cycle. The report counts appearances; the log records what the answers actually said. Where the two disagree, the disagreement is the finding, and it is worth more than either number alone.&lt;/p&gt;
+&lt;p&gt;Use page and query comparisons to locate changes in search performance, then investigate them. A title revision, a changed canonical, seasonality, or an indexing issue may matter. A chart moving after a publishing change establishes timing; it does not prove the change caused the movement.&lt;/p&gt;
+
+&lt;h2&gt;Create a repeatable answer log&lt;/h2&gt;
+&lt;p&gt;A manual check is useful when its conditions are saved. Choose a short list of genuine customer questions and preserve the exact wording. Record the product, mode, date, relevant account or location context, answer summary, cited addresses, and factual inaccuracies.&lt;/p&gt;
+&lt;p&gt;Repeat the same questions on a schedule, with a consistent procedure. If you change the prompt halfway through, label that as a new test. Keep unexpected or unfavorable answers in the record rather than retaining only flattering screenshots.&lt;/p&gt;
+&lt;p&gt;The discipline is not fussiness. In Presscart's November 2026 benchmark of 136 sites, two same-day answers to one buyer question disagreed on 19% to 30% of the brands they named. A single check is a sample of weather. The log, repeated on the same questions over weeks, is the climate, and it is the only version of the record a decision should rest on.&lt;/p&gt;
+&lt;p&gt;A practical observation log might contain these fields:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Question identifier:&lt;/strong&gt; a stable label linked to the saved wording.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Experience tested:&lt;/strong&gt; the provider and the relevant search mode.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Observed answer:&lt;/strong&gt; the claim being checked and whether it is accurate.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Source addresses:&lt;/strong&gt; the pages actually linked in that response.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Follow-up:&lt;/strong&gt; the correction, page improvement, or further test required.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This is a sample of answers under recorded conditions. It cannot establish your universal position across all users, prompts, and products. The purpose is to detect patterns and factual problems you can act on.&lt;/p&gt;
+
+&lt;h2&gt;Connect the observations to inquiries&lt;/h2&gt;
+&lt;p&gt;Define a small set of meaningful business events. A contact submission may count; a button click alone may not. Test that the event fires when the action succeeds, and check whether duplicate events inflate the count. Compare the analytics record with actual received inquiries before presenting a conversion total.&lt;/p&gt;
+&lt;p&gt;An optional “How did you hear about this business?” field can add context, but self reported answers have their own limits. A customer may recall an assistant while the final visit came through a branded search. Preserve both observations without forcing them into one source label.&lt;/p&gt;
+&lt;p&gt;A hypothetical monthly report could list cited pages, identifiable assistant referrals, qualified inquiries from those visits, and unresolved attribution questions. Keep small counts visible. One additional lead can produce a dramatic percentage change when the previous total was tiny.&lt;/p&gt;
+
+&lt;h2&gt;Review the evidence before commissioning more content&lt;/h2&gt;
+&lt;p&gt;Ask which pages are repeatedly useful, which questions remain unanswered, and whether the cited explanation is accurate. Improve a specific weakness and record the release date. Compare an appropriate later period, while acknowledging other changes that occurred during it.&lt;/p&gt;
+&lt;p&gt;The report should end with a decision: repair a factual error, improve a relevant article, investigate tracking, or leave a useful page alone. For the publication side of that process, use &lt;a href="https://gerriscorp.com/guides/indexnow-ai-search/"&gt;the IndexNow and AI search release workflow&lt;/a&gt;. If the tracking itself needs work, see &lt;a href="https://gerriscorp.com/services/analytics/"&gt;analytics setup and repair&lt;/a&gt;.&lt;/p&gt;
+&lt;aside class="help-box" aria-label="Get help"&gt;
+  &lt;h2&gt;Want me to handle this for you?&lt;/h2&gt;
+  &lt;p&gt;This guide shows you how to do it yourself. If you'd rather hand it to someone who does this work for clients, I'm glad to help: tell me what's happening and I'll tell you where I'd start.&lt;/p&gt;
+  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:chris@gerriscorp.com"&gt;Email chris@gerriscorp.com&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;If your company hires through Upwork, you'll find me &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;there as well&lt;/a&gt;.&lt;/p&gt;
+&lt;/aside&gt;
+&lt;h2&gt;References&lt;/h2&gt;
+&lt;ul class="sources"&gt;
+  &lt;li&gt;&lt;a href="https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/"&gt;Microsoft Bing AI visibility reporting update&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/appearance/ai-features"&gt;Google Search Central AI features and reporting&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://support.google.com/analytics/answer/9756891"&gt;Google Analytics default channel groups&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.presscart.com/blog/ai-search-citation-benchmark-2026"&gt;Presscart: AI Search vs. Google AI Overviews 2026 Citation Benchmark&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;aside class="author-box" aria-label="About the author"&gt;
+  &lt;img src="https://gerriscorp.com/chris-abraham.jpg" width="72" height="72" alt=""&gt;
+  &lt;p&gt;Written by &lt;a href="https://gerriscorp.com/about/"&gt;Chris Abraham&lt;/a&gt;, founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. &lt;a href="https://gerriscorp.com/standards/"&gt;Editorial standards&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork profile&lt;/a&gt;&lt;/p&gt;
+&lt;/aside&gt;</content:encoded>
+  </item>
   <item>
     <title>How to write a privacy policy your website can keep</title>
     <link>https://gerriscorp.com/guides/privacy-policy-promise/</link>
@@ -3397,74 +3521,6 @@ sys.exit(1 if problems else 0)&lt;/code&gt;&lt;/pre&gt;
   &lt;li&gt;&lt;a href="https://www.sec.gov/newsroom/press-releases/2024-36"&gt;SEC: SEC charges two investment advisers with making false and misleading statements about their use of artificial intelligence (March 18, 2024)&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes"&gt;FTC: FTC announces crackdown on deceptive AI claims and schemes (September 25, 2024)&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href="https://www.nist.gov/itl/ai-risk-management-framework"&gt;NIST: AI Risk Management Framework&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;aside class="author-box" aria-label="About the author"&gt;
-  &lt;img src="https://gerriscorp.com/chris-abraham.jpg" width="72" height="72" alt=""&gt;
-  &lt;p&gt;Written by &lt;a href="https://gerriscorp.com/about/"&gt;Chris Abraham&lt;/a&gt;, founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. &lt;a href="https://gerriscorp.com/standards/"&gt;Editorial standards&lt;/a&gt; · &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;Upwork profile&lt;/a&gt;&lt;/p&gt;
-&lt;/aside&gt;</content:encoded>
-  </item>
-  <item>
-    <title>How to measure AI search citations, referrals, and actual leads</title>
-    <link>https://gerriscorp.com/guides/measure-ai-search/</link>
-    <guid isPermaLink="true">https://gerriscorp.com/guides/measure-ai-search/</guid>
-    <pubDate>Mon, 12 Oct 2026 12:00:00 +0000</pubDate>
-    <description>Build an honest AI search report that separates citations, referral visits, and leads using Bing Webmaster Tools, GA4, repeatable checks, and clear limits.</description>
-    <content:encoded>&lt;h1&gt;How to measure AI search citations, referrals, and actual leads&lt;/h1&gt;
-&lt;p class="byline"&gt;By &lt;a href="https://gerriscorp.com/about/"&gt;Chris Abraham&lt;/a&gt; · Published &lt;time datetime="2026-10-12"&gt;October 12, 2026&lt;/time&gt;&lt;/p&gt;
-&lt;p class="lead"&gt;An AI answer mentions your business. Someone sends a screenshot. Another person asks whether revenue has increased. Those are three different observations, and a useful report keeps them separate. I would build a small measurement routine around citations, identifiable visits, and business outcomes, with a note explaining what each source can and cannot see.&lt;/p&gt;
-
-&lt;h2&gt;Define the outcome before choosing a dashboard&lt;/h2&gt;
-&lt;p&gt;A citation is a reference to a page in an answer. A mention names the business and might provide no link. A referral is a visit with an identifiable source. A lead is a business event, such as an inquiry or completed booking. None of those measures is interchangeable with the others.&lt;/p&gt;
-&lt;p&gt;Choose the question the report needs to answer. If the goal is correcting inaccurate descriptions, an answer log may be the best instrument. If the goal is qualified inquiries, analytics and the inquiry record matter more. If the goal is finding which articles become sources, provider citation reporting deserves attention.&lt;/p&gt;
-&lt;p&gt;I would avoid combining these into an invented visibility score. A score can hide a rise in mentions alongside a fall in meaningful visits. Show the underlying observations and let the reader understand the tradeoffs.&lt;/p&gt;
-
-&lt;h2&gt;Read Bing's citation reporting within its boundaries&lt;/h2&gt;
-&lt;p&gt;Bing Webmaster Tools provides an AI Performance report for Microsoft Copilot, Bing, and selected partner experiences. Microsoft's June 2026 update added preview capabilities for intent, topic, citation share, and period comparisons. These are provider observations, not a census of every AI product.&lt;/p&gt;
-&lt;p&gt;Review the cited pages and the retrieval queries associated with them. A grounding query reflects the system's search for supporting material; do not present it as a verbatim customer question. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.&lt;/p&gt;
-&lt;p&gt;Microsoft defines citation share around the citations for a particular grounding query. It is not traffic share or a content quality score. When reporting a change, retain the dates and scope of the comparison. A movement may reflect demand, system changes, or other sources as well as your own revisions.&lt;/p&gt;
-
-&lt;h2&gt;Build a separate view of identifiable visits&lt;/h2&gt;
-&lt;p&gt;In GA4, examine session source and medium alongside the landing page. Start with the referring domains that actually appear in your own data rather than copying an enormous list from a marketing article. Check whether visits from an assistant are being grouped with referrals or another channel.&lt;/p&gt;
-&lt;p&gt;Google Analytics lets a property use custom channel groups while leaving its default channel definitions intact. A custom group can make recognized AI referrals easier to review. Document the matching rules and check for overlap with existing categories before using the group in a recurring report.&lt;/p&gt;
-&lt;p&gt;Source information is incomplete. Apps, browser privacy settings, and links that do not pass a referrer can obscure where a visit began. A visit without source information is not automatically an AI visit. Report the identifiable portion as such, and resist estimating the rest from a guess.&lt;/p&gt;
-&lt;p&gt;For links you control in a campaign, consistent tagging can help attribution. You cannot assume that an assistant will preserve tags or that every visitor will follow the cited link. Keep citation totals and session totals in separate columns.&lt;/p&gt;
-
-&lt;h2&gt;Keep Google's reporting distinct&lt;/h2&gt;
-&lt;p&gt;Google documents traffic from its AI search features within the Search Console Performance report's Web search type. That aggregate is not a dedicated citation inventory. Do not label a change in all Google impressions as a measured change in AI citations.&lt;/p&gt;
-&lt;p&gt;Use page and query comparisons to locate changes in search performance, then investigate them. A title revision, a changed canonical, seasonality, or an indexing issue may matter. A chart moving after a publishing change establishes timing; it does not prove the change caused the movement.&lt;/p&gt;
-
-&lt;h2&gt;Create a repeatable answer log&lt;/h2&gt;
-&lt;p&gt;A manual check is useful when its conditions are saved. Choose a short list of genuine customer questions and preserve the exact wording. Record the product, mode, date, relevant account or location context, answer summary, cited addresses, and factual inaccuracies.&lt;/p&gt;
-&lt;p&gt;Repeat the same questions on a schedule, with a consistent procedure. If you change the prompt halfway through, label that as a new test. Keep unexpected or unfavorable answers in the record rather than retaining only flattering screenshots.&lt;/p&gt;
-&lt;p&gt;A practical observation log might contain these fields:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Question identifier:&lt;/strong&gt; a stable label linked to the saved wording.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Experience tested:&lt;/strong&gt; the provider and the relevant search mode.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Observed answer:&lt;/strong&gt; the claim being checked and whether it is accurate.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Source addresses:&lt;/strong&gt; the pages actually linked in that response.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Follow-up:&lt;/strong&gt; the correction, page improvement, or further test required.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;This is a sample of answers under recorded conditions. It cannot establish your universal position across all users, prompts, and products. The purpose is to detect patterns and factual problems you can act on.&lt;/p&gt;
-
-&lt;h2&gt;Connect the observations to inquiries&lt;/h2&gt;
-&lt;p&gt;Define a small set of meaningful business events. A contact submission may count; a button click alone may not. Test that the event fires when the action succeeds, and check whether duplicate events inflate the count. Compare the analytics record with actual received inquiries before presenting a conversion total.&lt;/p&gt;
-&lt;p&gt;An optional “How did you hear about this business?” field can add context, but self reported answers have their own limits. A customer may recall an assistant while the final visit came through a branded search. Preserve both observations without forcing them into one source label.&lt;/p&gt;
-&lt;p&gt;A hypothetical monthly report could list cited pages, identifiable assistant referrals, qualified inquiries from those visits, and unresolved attribution questions. Keep small counts visible. One additional lead can produce a dramatic percentage change when the previous total was tiny.&lt;/p&gt;
-
-&lt;h2&gt;Review the evidence before commissioning more content&lt;/h2&gt;
-&lt;p&gt;Ask which pages are repeatedly useful, which questions remain unanswered, and whether the cited explanation is accurate. Improve a specific weakness and record the release date. Compare an appropriate later period, while acknowledging other changes that occurred during it.&lt;/p&gt;
-&lt;p&gt;The report should end with a decision: repair a factual error, improve a relevant article, investigate tracking, or leave a useful page alone. For the publication side of that process, use &lt;a href="https://gerriscorp.com/guides/indexnow-ai-search/"&gt;the IndexNow and AI search release workflow&lt;/a&gt;. If the tracking itself needs work, see &lt;a href="https://gerriscorp.com/services/analytics/"&gt;analytics setup and repair&lt;/a&gt;.&lt;/p&gt;
-&lt;aside class="help-box" aria-label="Get help"&gt;
-  &lt;h2&gt;Want me to handle this for you?&lt;/h2&gt;
-  &lt;p&gt;This guide shows you how to do it yourself. If you'd rather hand it to someone who does this work for clients, I'm glad to help: tell me what's happening and I'll tell you where I'd start.&lt;/p&gt;
-  &lt;p&gt;&lt;a class="button" href="https://calendly.com/chrisabraham/30"&gt;Book a 30 minute call&lt;/a&gt; &lt;a class="button" href="tel:+12023525051"&gt;Call +1 202-352-5051&lt;/a&gt; &lt;a class="button" href="mailto:chris@gerriscorp.com"&gt;Email chris@gerriscorp.com&lt;/a&gt;&lt;/p&gt;
-  &lt;p&gt;If your company hires through Upwork, you'll find me &lt;a href="https://www.upwork.com/freelancers/chrisjabraham"&gt;there as well&lt;/a&gt;.&lt;/p&gt;
-&lt;/aside&gt;
-&lt;h2&gt;References&lt;/h2&gt;
-&lt;ul class="sources"&gt;
-  &lt;li&gt;&lt;a href="https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/"&gt;Microsoft Bing AI visibility reporting update&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://developers.google.com/search/docs/appearance/ai-features"&gt;Google Search Central AI features and reporting&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://support.google.com/analytics/answer/9756891"&gt;Google Analytics default channel groups&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;aside class="author-box" aria-label="About the author"&gt;
   &lt;img src="https://gerriscorp.com/chris-abraham.jpg" width="72" height="72" alt=""&gt;
