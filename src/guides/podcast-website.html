@@ -13,13 +13,13 @@ description: Build a podcast website with OpenAI Codex or Claude Code, GitHub Pa
 <ul>
   <li>One page per episode, at an address that never changes, with the cover art, the player, the show notes, and the transcript.</li>
   <li>A home page that features the newest episode, an archive of every episode, and an about page with every place to subscribe.</li>
-  <li>Structured data, a sitemap, and descriptions written for search engines and AI assistants.</li>
+  <li><a href="https://gerris.ai/guides/schema-markup-for-ai-search/">Structured data</a>, a sitemap, and descriptions written for search engines and AI assistants.</li>
   <li>A daily job that reads your podcast feed and adds new episodes on its own.</li>
 </ul>
 <p>The audio stays with your host. Each player streams from the address in your feed, so the host still counts every play and your download numbers stay whole.</p>
 
 <h2>Step 1: register the domain at cost</h2>
-<p>Cloudflare Registrar sells domains at the wholesale price the registry charges, plus the ICANN fee, with no markup on renewals. Privacy for the registration record comes included. A .com runs about ten dollars a year. The catch is that the domain must use Cloudflare's DNS, which suits this setup anyway. Pick a name that matches the show exactly, and register it before you announce anything.</p>
+<p>Cloudflare Registrar sells domains at the wholesale price the registry charges, plus the ICANN fee, with no markup on renewals. Privacy for the registration record comes included. A .com runs about <a href="https://thechrisabrahamshow.com/articles/build-your-own-website.html">ten dollars a year</a>. The catch is that the domain must use Cloudflare's DNS, which suits this setup anyway. Pick a name that matches the show exactly, and register it before you announce anything.</p>
 
 <h2>Step 2: have Codex or Claude Code build the generator</h2>
 <p>OpenAI Codex and Claude Code are coding assistants I use to work directly with project files. Describe the site to either assistant, then have it draft the code, run the build, and work through the errors under your review. The prompt that matters most names your feed and your rules. A good one reads close to this:</p>
@@ -27,7 +27,7 @@ description: Build a podcast website with OpenAI Codex or Claude Code, GitHub Pa
 <p>Then review what it builds the way you'd review a contractor's work. Open a few episode pages, read the titles, click the players, and ask for changes in plain English. The first full build of <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a>, a show with a few hundred episodes, takes an afternoon, most of it spent downloading artwork.</p>
 
 <h2>Step 3: publish on GitHub Pages</h2>
-<p>GitHub Pages hosts static sites free from a public repository. Published sites can be up to 1 GB, with a soft limit of 100 GB of traffic a month, which covers a podcast site comfortably because the audio never touches it. Put a file named <code>CNAME</code> containing your domain in the repository, and turn on Pages for the main branch.</p>
+<p><a href="https://gerris.ai/services/github-pages-websites/">GitHub Pages</a> hosts static sites free from a public repository. Published sites can be up to 1 GB, with a soft limit of 100 GB of traffic a month, which covers a podcast site comfortably because the audio never touches it. Put a file named <code>CNAME</code> containing your domain in the repository, and turn on Pages for the main branch.</p>
 
 <h2>Step 4: point the domain, then turn on HTTPS</h2>
 <p>In Cloudflare's DNS, add the four GitHub Pages A records and four AAAA records for the bare domain, and a CNAME for www pointing at your github.io address. Leave every record set to DNS only, the gray cloud, while GitHub issues the certificate. When the "Enforce HTTPS" box in the repository's Pages settings becomes clickable, tick it. If the certificate never starts, remove the custom domain in the Pages settings and add it again; GitHub skips the request when the domain was saved before its DNS existed.</p>
@@ -41,7 +41,7 @@ description: Build a podcast website with OpenAI Codex or Claude Code, GitHub Pa
 </ul>
 
 <h2>Step 6: tell the search engines</h2>
-<p>Add the site to Google Search Console and Bing Webmaster Tools and submit the sitemap. Wire in IndexNow so Bing and the other engines that share it hear about each new episode the morning it appears. Put the site's address in your podcast host's settings, too, so Apple and Spotify link listeners back to it.</p>
+<p>Add the site to Google <a href="https://christopherabraham.com/services/search-console/">Search Console</a> and Bing Webmaster Tools and submit the sitemap. Wire in IndexNow so Bing and the other engines that share it hear about each new episode the morning it appears. Put the site's address in your podcast host's settings, too, so Apple and Spotify link listeners back to it.</p>
 
 <h2>What it costs</h2>
 <p>The domain is the recurring site cost in this setup; hosting, HTTPS, and the daily job fit within the free allowances described above. Budget separately for whichever coding assistant you use. Check its current plan and usage limits before starting.</p>

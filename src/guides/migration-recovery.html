@@ -11,7 +11,7 @@ description: A recovery plan for a website migration that lost search traffic: r
 
 <h2>First, separate normal turbulence from real loss</h2>
 <p>Google says to expect ranking fluctuations during any significant move, and that for a medium sized site it can take a few weeks or more before the new URLs gradually replace the old ones in results, longer for large sites. So the first question is shape. A dip that's recovering week over week is the move settling. A cliff that hasn't moved, or losses concentrated in one section, is a fault.</p>
-<p>In Search Console, compare the four weeks after launch with the four weeks before, and look at pages rather than totals. Sort by lost clicks. The top twenty URLs usually account for most of the loss, and they tell you where to dig.</p>
+<p>In <a href="https://christopherabraham.com/services/search-console/">Search Console</a>, compare the four weeks after launch with the four weeks before, and look at pages rather than totals. Sort by lost clicks. The top twenty URLs usually account for most of the loss, and they tell you where to dig.</p>
 
 <h2>Rebuild the list of old URLs</h2>
 <p>Every recovery starts with the URL inventory the migration should have started with. If nobody kept one, rebuild it from every source you can reach:</p>
@@ -25,7 +25,7 @@ description: A recovery plan for a website migration that lost search traffic: r
 <p>Merge them and remove duplicates. This list, weighted by the traffic and links each URL carried, is what you'll test.</p>
 
 <h2>Test every old URL's redirect</h2>
-<p>Screaming Frog's own migration guide describes the method. Switch to list mode, turn on Always Follow Redirects under Config &gt; Spider &gt; Advanced, upload the old URLs, and crawl them. The All Redirects export then shows each old address, the final address it lands on, the type of each hop, and whether a chain or a loop is involved.</p>
+<p><a href="https://christopherabraham.com/guides/screaming-frog-licence/">Screaming Frog</a>'s own migration guide describes the method. Switch to list mode, turn on Always Follow Redirects under Config &gt; Spider &gt; Advanced, upload the old URLs, and crawl them. The All Redirects export then shows each old address, the final address it lands on, the type of each hop, and whether a chain or a loop is involved.</p>
 <p>Read the export for these failures, in this order:</p>
 <ol>
   <li><strong>404s and soft 404s.</strong> Old URLs with no redirect at all. On a big site these are usually whole patterns, such as an old category path or a dropped file extension.</li>
@@ -40,7 +40,7 @@ description: A recovery plan for a website migration that lost search traffic: r
 <ul>
   <li>Titles, descriptions, and H1s that were rewritten, shortened, or replaced with a template default.</li>
   <li>Body copy cut down, split across tabs, or moved behind a script.</li>
-  <li>Structured data that existed before and doesn't now.</li>
+  <li><a href="https://gerris.ai/guides/schema-markup-for-ai-search/">Structured data</a> that existed before and doesn't now.</li>
   <li>Internal links that used to point at the page and no longer do, which shows up as greater crawl depth.</li>
   <li>Canonical tags pointing at staging, at the old domain, or at the wrong page.</li>
   <li>A noindex or a robots.txt rule carried over from the staging site.</li>

@@ -7,7 +7,7 @@ title: Structured data in 2026: the schema markup worth adding
 description: Which schema.org markup still earns rich results in Google, which types were retired, how JSON LD helps search engines and AI understand entities, and testing.
 ---
 <h1>Structured data in 2026: which schema markup is worth adding</h1>
-<p class="lead">Structured data is a machine-readable description of what a page is about: this is a product with this price, this is a business at this address, this article was written by this person. It can earn enhanced listings in Google, and it helps every system that reads the page, including AI assistants, understand the facts without guessing.</p>
+<p class="lead"><a href="https://gerris.ai/guides/schema-markup-for-ai-search/">Structured data</a> is a machine-readable description of what a page is about: this is a product with this price, this is a business at this address, this article was written by this person. It can earn enhanced listings in Google, and it helps every system that reads the page, including AI assistants, understand the facts without guessing.</p>
 
 <h2>The format</h2>
 <p>Use JSON-LD: a block of JSON in a <code>script</code> tag with the type <code>application/ld+json</code>, using the vocabulary from schema.org. Google supports Microdata and RDFa too, and recommends JSON-LD because it sits apart from the visible HTML and is easy to generate from a template. A minimal example for a business:</p>
@@ -42,7 +42,7 @@ description: Which schema.org markup still earns rich results in Google, which t
 <h2>Build a connected graph</h2>
 <p>The strongest pattern is one graph per page, where each thing has an <code>@id</code> and refers to the others by it. The WebSite is published by the Organization. The Organization is founded by the Person. The Article is written by the Person and is about the Service. Every page on this site carries a graph like that, built from one template, so the facts never contradict each other.</p>
 <ul>
-  <li><strong>sameAs</strong> links an entity to its profiles elsewhere: a Wikipedia article, Wikidata, a professional profile, a Google Business Profile. Those links are how systems confirm identity.</li>
+  <li><strong>sameAs</strong> links an entity to its profiles elsewhere: a Wikipedia article, Wikidata, a professional profile, a <a href="https://gerris.ai/guides/google-business-profile-ai-answers/">Google Business Profile</a>. Those links are how systems confirm identity.</li>
   <li><strong>Stable identifiers.</strong> Use the same <code>@id</code> for the same entity on every page.</li>
   <li><strong>The same facts everywhere.</strong> Name, address, phone, founding date, and founder should match the visible page, the business profile, and the directories.</li>
 </ul>
@@ -58,7 +58,7 @@ description: Which schema.org markup still earns rich results in Google, which t
 <ul>
   <li><strong>Google's Rich Results Test</strong> shows which rich results a page is eligible for and flags missing required properties.</li>
   <li><strong>The Schema Markup Validator</strong> at validator.schema.org checks any schema.org markup against the full vocabulary, including types Google ignores.</li>
-  <li><strong>Search Console</strong> lists each detected rich result type under Enhancements, with valid and invalid counts across the site and alerts when a template breaks.</li>
+  <li><strong><a href="https://christopherabraham.com/services/search-console/">Search Console</a></strong> lists each detected rich result type under Enhancements, with valid and invalid counts across the site and alerts when a template breaks.</li>
 </ul>
 
 <section class="faq">

@@ -4,12 +4,12 @@ description: Pages that look complete to visitors and empty to Google and AI cra
 updated: 2026-10-05
 ---
 <h1>Content the crawler never sees</h1>
-<p class="lead">The page looks complete in a browser. Googlebot and the AI crawlers get a shell. There are no crawl errors anywhere, only a growing pile of pages marked "Crawled, currently not indexed" and traffic that won't come back. This is the diagnosis I'm best known for.</p>
+<p class="lead">The page looks complete in a browser. Googlebot and the <a href="https://gerris.ai/guides/which-ai-crawlers-should-you-allow/">AI crawlers</a> get a shell. There are no crawl errors anywhere, only a growing pile of pages marked "Crawled, currently <a href="https://christopherabraham.com/services/indexing/">not indexed</a>" and traffic that won't come back. This is the diagnosis I'm best known for.</p>
 
 <h2>One failure, many stacks</h2>
 <p>The same class of failure keeps turning up on completely different technology. In a single year I found it on three different stacks:</p>
 <h3>Magento with Hyvä: content mounted on scroll</h3>
-<p>Product specifications, FAQs, and reviews were wrapped in Alpine.js directives that only rendered them once a shopper scrolled down. Crawler extraction on the store's most valuable product pages fell to a few hundred words, and exactly those pages piled up in Search Console's not-indexed report. <a href="{root}case-studies/ecommerce-rendering/">Read the Magento case study</a>.</p>
+<p>Product specifications, FAQs, and reviews were wrapped in Alpine.js directives that only rendered them once a shopper scrolled down. Crawler extraction on the store's most valuable product pages fell to a few hundred words, and exactly those pages piled up in <a href="https://christopherabraham.com/services/search-console/">Search Console</a>'s not-indexed report. <a href="{root}case-studies/ecommerce-rendering/">Read the Magento case study</a>.</p>
 <h3>WordPress media site: consent management blocking the page</h3>
 <p>The cookie consent platform held back scripts until a visitor accepted, including the script that opened the tabs holding every article. A crawler never accepts cookies, so it met empty tabs everywhere. <a href="{root}case-studies/consent-blocking/">Read the consent case study</a>.</p>
 <h3>React event platform: links crawlers couldn't follow</h3>

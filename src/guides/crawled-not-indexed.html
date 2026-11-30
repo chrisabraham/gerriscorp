@@ -7,13 +7,13 @@ title: Crawled, currently not indexed: what it means and the fix
 description: What Google Search Console's Crawled, currently not indexed status means, how it differs from Discovered, and a step-by-step method to find the real cause.
 ---
 <h1>"Crawled, currently not indexed": what it means and how to fix it</h1>
-<p class="lead">Google visited the page, read it, and decided not to put it in the index, at least for now. It's the most misunderstood status in Search Console, and the fix depends entirely on why Google made that call.</p>
+<p class="lead">Google visited the page, read it, and decided not to put it in the index, at least for now. It's the most misunderstood status in <a href="https://christopherabraham.com/services/search-console/">Search Console</a>, and the fix depends entirely on why Google made that call.</p>
 
 <h2>Where you see it</h2>
-<p>In Google Search Console, open Indexing, then Pages. The "Why pages aren't indexed" table lists every reason Google has for leaving URLs out. "Crawled, currently not indexed" means Googlebot fetched the URL successfully and chose not to index it. Google gives no specific reason, and the status alone isn't an error. Every large site has some URLs here, and many of them deserve to be.</p>
+<p>In Google Search Console, open Indexing, then Pages. The "Why pages aren't indexed" table lists every reason Google has for leaving URLs out. "Crawled, currently <a href="https://christopherabraham.com/services/indexing/">not indexed</a>" means Googlebot fetched the URL successfully and chose not to index it. Google gives no specific reason, and the status alone isn't an error. Every large site has some URLs here, and many of them deserve to be.</p>
 
 <h2>How it differs from "Discovered, currently not indexed"</h2>
-<p>"Discovered, currently not indexed" means Google knows the URL exists and hasn't crawled it yet. That usually points to crawl priority: too many URLs, weak internal linking, a slow server, or a site Google doesn't consider worth crawling quickly. "Crawled, currently not indexed" means Google did crawl the page and judged it not worth indexing. One is about getting Google to look; the other is about what Google saw when it looked. For the full diagnosis beyond this one status, see <a href="https://christopherabraham.com/guides/why-google-wont-index-your-site/">why Google won't index your site</a>.</p>
+<p>"Discovered, currently not indexed" means Google knows the URL exists and hasn't crawled it yet. That usually points to crawl priority: too many URLs, weak <a href="https://christopherabraham.com/guides/internal-linking/">internal linking</a>, a slow server, or a site Google doesn't consider worth crawling quickly. "Crawled, currently not indexed" means Google did crawl the page and judged it not worth indexing. One is about getting Google to look; the other is about what Google saw when it looked. For the full diagnosis beyond this one status, see <a href="https://christopherabraham.com/guides/why-google-wont-index-your-site/">why Google won't index your site</a>.</p>
 
 <h2>Common causes</h2>
 <ul>
@@ -38,7 +38,7 @@ description: What Google Search Console's Crawled, currently not indexed status 
 
 <h2>Fixes, by cause</h2>
 <ul>
-  <li>Thin or duplicate pages: merge them, expand them with real substance, or canonicalize them to the strongest version.</li>
+  <li>Thin or <a href="https://gerris.ai/guides/how-to-audit-a-website-for-duplicate-pages/">duplicate pages</a>: merge them, expand them with real substance, or canonicalize them to the strongest version.</li>
   <li>Hidden content: render it in the server's HTML.</li>
   <li>Weak signals: link to the pages from relevant, indexed pages and from navigation where it makes sense.</li>
   <li>Low-value patterns: stop generating crawlable links to them, and keep them out with canonicals or noindex.</li>

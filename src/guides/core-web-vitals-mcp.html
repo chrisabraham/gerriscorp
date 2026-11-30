@@ -11,7 +11,7 @@ description: How to diagnose LCP, INP, and CLS with an AI coding assistant throu
 <p>OpenAI Codex and Claude Code are my primary coding assistants for repository work. This guide keeps a Claude Code command as a concrete setup example; choose your assistant and follow its current MCP documentation before connecting browser tools.</p>
 
 <h2>The three numbers you're chasing</h2>
-<p>Core Web Vitals measure loading, responsiveness, and visual stability. Google's web.dev thresholds for a good experience are a Largest Contentful Paint within 2.5 seconds, an Interaction to Next Paint of 200 milliseconds or less, and a Cumulative Layout Shift of 0.1 or less, measured at the 75th percentile of page loads on mobile and desktop separately. A page passes when it meets all three. The <a href="{root}guides/core-web-vitals/">Core Web Vitals guide</a> explains each metric and its usual causes; this guide is about the tooling.</p>
+<p><a href="https://christopherabraham.com/guides/core-web-vitals/">Core Web Vitals</a> measure loading, responsiveness, and visual stability. Google's web.dev thresholds for a good experience are a Largest Contentful Paint within 2.5 seconds, an Interaction to Next Paint of 200 milliseconds or less, and a Cumulative Layout Shift of 0.1 or less, measured at the 75th percentile of page loads on mobile and desktop separately. A page passes when it meets all three. The <a href="{root}guides/core-web-vitals/">Core Web Vitals guide</a> explains each metric and its usual causes; this guide is about the tooling.</p>
 
 <h2>What MCP adds</h2>
 <p>MCP is a standard way for an AI assistant to call outside tools. An MCP server wraps a tool, such as a browser or a crawler, and the assistant can ask it to do things and read back the results. In Claude Code, you register a server with <code>claude mcp add</code>, and its tools become available in the session. The assistant still needs you to tell it what to look at and to check its conclusions, but the tedious loop of test, read, and search the code collapses into one conversation.</p>
@@ -34,13 +34,13 @@ description: How to diagnose LCP, INP, and CLS with an AI coding assistant throu
 <p>One change to plan around: Google's PageSpeed Insights API documentation says Google plans to stop including CrUX real-user data in that API, and recommends the CrUX API or the CrUX History API instead. Any script or dashboard that pulls field data from PageSpeed Insights should move now.</p>
 
 <h2>Screaming Frog: every template, not one page</h2>
-<p>Traces are for depth. For breadth, Screaming Frog's PageSpeed Insights integration, under Configuration &gt; API Access &gt; PageSpeed Insights, pulls Lighthouse metrics and opportunities for every URL during a crawl. It can also run Lighthouse locally, which avoids the API's daily query limit but has no CrUX data.</p>
+<p>Traces are for depth. For breadth, <a href="https://christopherabraham.com/guides/screaming-frog-licence/">Screaming Frog</a>'s PageSpeed Insights integration, under Configuration &gt; API Access &gt; PageSpeed Insights, pulls Lighthouse metrics and opportunities for every URL during a crawl. It can also run Lighthouse locally, which avoids the API's daily query limit but has no CrUX data.</p>
 <p>Screaming Frog version 24 also runs as an MCP server, so an assistant can start crawls and read reports and bulk exports directly. It's a paid licence feature and needs database storage mode. Optional tools let the assistant run Node.js scripts, and they're off until you enable them in the MCP server settings.</p>
 <p>The combination is where the time savings live: crawl every URL, group the slow ones by template, trace one representative page per template, and fix the template once.</p>
 
 <h2>A working session, step by step</h2>
 <ol>
-  <li><strong>Start from field data.</strong> Check the Core Web Vitals report in Search Console or the CrUX API to see which metric fails and on which group of pages.</li>
+  <li><strong>Start from field data.</strong> Check the Core Web Vitals report in <a href="https://christopherabraham.com/services/search-console/">Search Console</a> or the CrUX API to see which metric fails and on which group of pages.</li>
   <li><strong>Pick representative URLs,</strong> one per failing template.</li>
   <li><strong>Trace each on emulated mobile.</strong> Ask the assistant to throttle to a mid-range phone and record a cold load.</li>
   <li><strong>Read the insight, then the code.</strong> For a slow LCP, the breakdown shows whether the time goes to the server, to fetching the hero image, or to rendering. With the repository open, the assistant can find the component that loads the image and propose a change, such as preloading it or removing its lazy loading.</li>

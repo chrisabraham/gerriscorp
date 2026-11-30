@@ -7,7 +7,7 @@ title: How to tell if JavaScript hides content from Google and AI
 description: A practical test for JavaScript SEO: compare raw and rendered HTML, check Search Console, find content that needs a scroll or click, and fix it on the server.
 ---
 <h1>How to tell if JavaScript is hiding your content from Google and AI</h1>
-<p class="lead">A page can look complete in a browser and nearly empty to a crawler. When the important content depends on JavaScript, search engines may see less of it, later, and AI crawlers may not see it at all.</p>
+<p class="lead">A page can look complete in a browser and nearly empty to a crawler. When the important content depends on JavaScript, search engines may see less of it, later, and <a href="https://gerris.ai/guides/which-ai-crawlers-should-you-allow/">AI crawlers</a> may not see it at all.</p>
 
 <h2>How crawlers handle JavaScript</h2>
 <p>Googlebot renders pages with an up-to-date version of Chromium, so it can run JavaScript. Rendering happens in a queue after the initial crawl, though, and the renderer behaves like a very patient visitor who never clicks, never types, and never scrolls the way a person does. It loads the page with a tall viewport and takes a snapshot. Content that waits for a click, a real scroll event, or a user action can be missing from that snapshot.</p>
@@ -22,9 +22,9 @@ description: A practical test for JavaScript SEO: compare raw and rendered HTML,
 <h3>3. Disable JavaScript</h3>
 <p>Turn off JavaScript in your browser's developer tools and reload. What remains is roughly what a non-rendering crawler gets.</p>
 <h3>4. Ask Google directly</h3>
-<p>In Search Console, run URL Inspection on the page, click "Test live URL," then "View tested page" and the HTML tab. That's the HTML Google rendered. If your content is missing there, Google doesn't have it.</p>
+<p>In <a href="https://christopherabraham.com/services/search-console/">Search Console</a>, run URL Inspection on the page, click "Test live URL," then "View tested page" and the HTML tab. That's the HTML Google rendered. If your content is missing there, Google doesn't have it.</p>
 <h3>5. Crawl both ways</h3>
-<p>Crawl a sample of pages in Screaming Frog with JavaScript rendering off, then on, and compare word counts by template. In one diagnosis I ran, category pages yielded thousands of words while flagship product pages yielded 250 to 400 words despite weighing more than a megabyte, which pointed straight at the product template.</p>
+<p>Crawl a sample of pages in <a href="https://christopherabraham.com/guides/screaming-frog-licence/">Screaming Frog</a> with JavaScript rendering off, then on, and compare word counts by template. In one diagnosis I ran, category pages yielded thousands of words while flagship product pages yielded 250 to 400 words despite weighing more than a megabyte, which pointed straight at the product template.</p>
 
 <h2>Common causes</h2>
 <ul>
@@ -42,7 +42,7 @@ description: A practical test for JavaScript SEO: compare raw and rendered HTML,
   <li><strong>Render on the server.</strong> Server-side rendering or static generation puts the content in the initial HTML. Next.js, Nuxt, SvelteKit, Astro, and similar frameworks do this well when pages are configured for it.</li>
   <li><strong>Keep content in the HTML and hide it with CSS.</strong> In Alpine.js, <code>x-show</code> keeps an element in the DOM and only toggles visibility, while <code>x-if</code> removes it entirely until the condition is true. Use animation as progressive enhancement on content that's already present.</li>
   <li><strong>Use real links and paginated URLs</strong> for navigation and long lists.</li>
-  <li><strong>Put titles, canonicals, and structured data in the server's HTML</strong>, and keep them unchanged after load.</li>
+  <li><strong>Put titles, canonicals, and <a href="https://gerris.ai/guides/schema-markup-for-ai-search/">structured data</a> in the server's HTML</strong>, and keep them unchanged after load.</li>
   <li><strong>Avoid dynamic rendering</strong> as a long-term answer. Google describes serving crawlers a separately rendered version as a workaround, and server rendering is the durable fix.</li>
 </ul>
 

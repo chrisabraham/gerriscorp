@@ -10,7 +10,7 @@ about: Link prefetching | https://en.wikipedia.org/wiki/Link_prefetching ;; Web 
 mentions: Google Chrome | https://en.wikipedia.org/wiki/Google_Chrome ;; Microsoft Edge | https://en.wikipedia.org/wiki/Microsoft_Edge
 ---
 <h1>Speculation rules: make the next page open instantly in Chrome</h1>
-<p class="lead">Speculation rules are a short block of JSON in a script tag that tells Chrome and Edge which links to load before the reader clicks them. When the reader does click, the page is already in memory and opens at once. I added one rule to every site I run in October 2026. It costs nothing in browsers that don't support it, and on a static site it takes about five minutes.</p>
+<p class="lead">Speculation rules are a short block of JSON in a script tag that tells Chrome and Edge which links to load before the reader clicks them. When the reader does click, the page is already in memory and opens at once. I added one rule to every site I run in October 2026. It costs nothing in browsers that don't support it, and on a <a href="https://christopherabraham.com/services/static-sites/">static site</a> it takes about five minutes.</p>
 
 <h2>Prefetch or prerender</h2>
 <p>A prefetch downloads the next page's HTML and holds it in memory without rendering it. A prerender goes further: Chrome's documentation says the page behaves as if it had been opened in an invisible background tab, then is shown when the reader arrives. Prerender is faster still and uses more memory and bandwidth, and it runs the page's scripts before anyone sees the page.</p>

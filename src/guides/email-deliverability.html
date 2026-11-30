@@ -10,7 +10,7 @@ description: How to find out why legitimate business email lands in spam or boun
 <p class="lead">Invoices disappear, proposals land in junk folders, and customers say they never got the reset link. Deliverability failures look random from the outside. They have specific causes, and the evidence for each one is sitting in the message headers and a few free tools.</p>
 
 <h2>Start with one message's headers</h2>
-<p>Send a message to a Gmail address you control, open it, and choose Show original. Gmail prints three verdicts at the top: SPF, DKIM, and DMARC, each with pass or fail, and the domain each one checked. In Outlook, the same information sits in the message properties under the <code>Authentication-Results</code> header. Read it before changing anything; it tells you which of the following sections applies.</p>
+<p>Send a message to a Gmail address you control, open it, and choose Show original. Gmail prints three verdicts at the top: SPF, DKIM, and <a href="https://gerriscorp.com/guides/email-authentication/">DMARC</a>, each with pass or fail, and the domain each one checked. In Outlook, the same information sits in the message properties under the <code>Authentication-Results</code> header. Read it before changing anything; it tells you which of the following sections applies.</p>
 
 <h2>Authentication failures</h2>
 <p>A failing result usually has one of four causes.</p>
