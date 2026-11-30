@@ -934,7 +934,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 &lt;link rel="alternate" hreflang="en-GB" href="https://example.com/uk/boots/"&gt;
 &lt;link rel="alternate" hreflang="en-AU" href="https://example.com/au/boots/"&gt;
 &lt;link rel="alternate" hreflang="x-default" href="https://example.com/boots/"&gt;</pre>
-<p>The same block goes on the US, UK, and Australian pages. The annotations can also live in the XML sitemap, which is easier to maintain on large sites, or in HTTP headers for files such as PDFs. Pick one method. Mixing them invites the two copies to drift apart, and a set that disagrees with itself is ignored.</p>
+<p>The same block goes on the US, UK, and Australian pages. The annotations can also live in the <a href="https://christopherabraham.com/guides/xml-sitemaps/">XML sitemap</a>, which is easier to maintain on large sites, or in HTTP headers for files such as PDFs. Pick one method. Mixing them invites the two copies to drift apart, and a set that disagrees with itself is ignored.</p>
 
 <h2 id="section-the-rules-that-void-it" tabindex="-1">The rules that void it</h2>
 <ul>
@@ -958,7 +958,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p>Bing gives hreflang less weight and looks more at the <code>content-language</code> meta tag and the page's <code>lang</code> attribute. Set <code>&lt;html lang="en-GB"&gt;</code> on UK pages, and so on, so both engines get a clear signal.</p>
 
 <h2 id="section-checking-it" tabindex="-1">Checking it</h2>
-<p>Search Console retired its International Targeting report in 2022, so checking falls to crawlers. Screaming Frog and Sitebulb both validate hreflang sets, flag missing return links and non-canonical targets, and export the errors by page. After that, search from each country with a VPN or with Google's country settings and confirm the right page appears. Spot check a few sets by hand as well: open the source of each version and confirm the block of annotations is identical on every page in the set.</p>
+<p><a href="https://christopherabraham.com/services/search-console/">Search Console</a> retired its International Targeting report in 2022, so checking falls to crawlers. Screaming Frog and Sitebulb both validate hreflang sets, flag missing return links and non-canonical targets, and export the errors by page. After that, search from each country with a VPN or with Google's country settings and confirm the right page appears. Spot check a few sets by hand as well: open the source of each version and confirm the block of annotations is identical on every page in the set.</p>
 
 <p class="related">I sort out international setups as part of <a href="../../services/technical-seo/">technical SEO</a> and <a href="../../services/ecommerce/">ecommerce SEO</a> engagements, for clients across the English-speaking world.</p>
 <aside class="help-box" aria-label="Get help">

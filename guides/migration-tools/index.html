@@ -917,8 +917,8 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <h2 id="section-job-1-list-every-url-that-matters" tabindex="-1">Job 1: list every URL that matters</h2>
 <p>The inventory is the foundation, and it comes from several tools at once, since no single source sees everything.</p>
 <ul>
-  <li><strong>A crawler.</strong> Screaming Frog SEO Spider, Sitebulb, or a similar desktop crawler finds every URL linked from the site. Screaming Frog's free version stops at 500 URLs; a licence removes the limit.</li>
-  <li><strong>Google Search Console.</strong> The Performance report, exported by page over the last twelve to sixteen months, lists the URLs that actually earn impressions, including ones no longer linked from anywhere.</li>
+  <li><strong>A crawler.</strong> <a href="https://christopherabraham.com/guides/screaming-frog-licence/">Screaming Frog</a> SEO Spider, Sitebulb, or a similar desktop crawler finds every URL linked from the site. Screaming Frog's free version stops at 500 URLs; a licence removes the limit.</li>
+  <li><strong>Google <a href="https://christopherabraham.com/services/search-console/">Search Console</a>.</strong> The Performance report, exported by page over the last twelve to sixteen months, lists the URLs that actually earn impressions, including ones no longer linked from anywhere.</li>
   <li><strong>Analytics.</strong> Landing pages from GA4 or whatever you run, for the URLs people arrive on from every channel.</li>
   <li><strong>A backlink tool.</strong> Ahrefs, Semrush, or Majestic for the URLs other sites link to, which carry value even if they earn no traffic.</li>
   <li><strong>The XML sitemaps</strong> and, if you can get them, <strong>server logs.</strong></li>
@@ -926,11 +926,11 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p>Merge them into one spreadsheet with a row per URL and columns for clicks, links, and sessions. That's the list everything else is tested against.</p>
 
 <h2 id="section-job-2-build-and-store-the-redirect-map" tabindex="-1">Job 2: build and store the redirect map</h2>
-<p>The map pairs each old URL with its closest new equivalent. A spreadsheet is fine for drafting. The finished map belongs wherever the new site serves redirects: the server configuration, the host's redirect rules file on Netlify, Vercel, or Cloudflare, or the framework's own configuration. In Next.js, for example, redirects live in <code>next.config.js</code>, and each rule's <code>permanent</code> flag decides between a 308 and a 307. Keeping the map in version control means it gets reviewed, and nobody loses it.</p>
+<p>The map pairs each old URL with its closest new equivalent. A spreadsheet is fine for drafting. The finished map belongs wherever the new site serves redirects: the server configuration, the host's <a href="https://christopherabraham.com/guides/redirect-rules/">redirect rules</a> file on Netlify, Vercel, or Cloudflare, or the framework's own configuration. In Next.js, for example, redirects live in <code>next.config.js</code>, and each rule's <code>permanent</code> flag decides between a 308 and a 307. Keeping the map in version control means it gets reviewed, and nobody loses it.</p>
 <p>For large sites, pattern rules cover whole sections in one line, and exceptions handle the pages that don't fit the pattern. Test the patterns before launch, because one bad regex can redirect thousands of pages to the wrong place.</p>
 
 <h2 id="section-job-3-compare-staging-with-the-live-site" tabindex="-1">Job 3: compare staging with the live site</h2>
-<p>Before launch, crawl both the live site and the staging site with the same settings, then compare them. Screaming Frog's crawl comparison does this with URL Mapping, which uses a regex to pair the staging hostname's URLs with the live ones. You see, template by template, which titles, descriptions, headings, canonicals, structured data, and internal links changed. It needs a licence and database storage mode.</p>
+<p>Before launch, crawl both the live site and the staging site with the same settings, then compare them. Screaming Frog's crawl comparison does this with URL Mapping, which uses a regex to pair the staging hostname's URLs with the live ones. You see, template by template, which titles, descriptions, headings, canonicals, <a href="https://gerris.ai/guides/schema-markup-for-ai-search/">structured data</a>, and internal links changed. It needs a licence and database storage mode.</p>
 <p>Check the staging site's robots.txt and meta robots tags at the same time. Staging is supposed to be blocked from search. Production isn't, and the block coming across at launch is one of the most common migration disasters.</p>
 
 <h2 id="section-job-4-test-every-redirect-on-launch-day" tabindex="-1">Job 4: test every redirect on launch day</h2>

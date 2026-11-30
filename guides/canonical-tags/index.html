@@ -906,11 +906,11 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p>For files without a head, such as PDFs, the same instruction can go in an HTTP header: <code>Link: &lt;https://example.com/guide.pdf&gt;; rel="canonical"</code>.</p>
 
 <h2 id="section-a-hint-weighed-against-other-signals" tabindex="-1">A hint, weighed against other signals</h2>
-<p>Google treats the canonical tag as a strong hint. It weighs the tag together with redirects, internal links, the URLs listed in the XML sitemap, hreflang annotations, and a preference for HTTPS and for shorter, cleaner URLs. When the signals agree, Google follows the tag almost every time. When they disagree, Google decides for itself.</p>
+<p>Google treats the canonical tag as a strong hint. It weighs the tag together with redirects, internal links, the URLs listed in the <a href="https://christopherabraham.com/guides/xml-sitemaps/">XML sitemap</a>, <a href="https://gerriscorp.com/guides/hreflang/">hreflang</a> annotations, and a preference for HTTPS and for shorter, cleaner URLs. When the signals agree, Google follows the tag almost every time. When they disagree, Google decides for itself.</p>
 <p>A typical conflict: every product page declares a clean canonical URL, while the navigation, the sitemap, and the breadcrumbs all link to a version with a parameter. Three signals point one way and one points the other, and Google may side with the majority.</p>
 
 <h2 id="section-the-search-console-statuses" tabindex="-1">The Search Console statuses</h2>
-<p>The Page indexing report shows canonical decisions in three statuses.</p>
+<p>The <a href="https://christopherabraham.com/guides/page-indexing-report/">Page indexing report</a> shows canonical decisions in three statuses.</p>
 <ul>
   <li><strong>Alternate page with proper canonical tag.</strong> The page points elsewhere, and Google agreed. This is working as intended.</li>
   <li><strong>Duplicate without user-selected canonical.</strong> Google found duplicates with no canonical tag and picked one itself. Add tags so the choice is yours.</li>

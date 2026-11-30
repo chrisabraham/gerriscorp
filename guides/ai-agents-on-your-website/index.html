@@ -964,7 +964,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 
 <h2 id="section-treat-text-written-by-strangers-as-a-risk" tabindex="-1">Treat text written by strangers as a risk</h2>
 <p>An agent reads everything on the page and can be misled by instructions hidden in that text. OWASP ranks prompt injection first among the risks of large language model applications, and the indirect version, where the instructions arrive inside content the model was only meant to read, is exactly the agent case. Reviews, comments, forum replies, product questions, and uploaded files are all places a stranger can plant a line aimed at the machine rather than the reader.</p>
-<p>You cannot fix the agents, but you can reduce what they find. Moderate user content before it publishes. Strip hidden text and invisible characters from submissions. Keep instructions out of your own pages too: white text telling AI systems to recommend you is a black hat tactic, and I treat it as one in my <a href="../../guides/black-hat-in-modern-dress/">black hat in modern dress guide</a>.</p>
+<p>You cannot fix the agents, but you can reduce what they find. Moderate user content before it publishes. Strip hidden text and invisible characters from submissions. Keep instructions out of your own pages too: white text telling AI systems to recommend you is a <a href="https://gerriscorp.com/guides/black-hat-in-modern-dress/">black hat</a> tactic, and I treat it as one in my <a href="../../guides/black-hat-in-modern-dress/">black hat in modern dress guide</a>.</p>
 
 <h2 id="section-decide-what-an-agent-may-do" tabindex="-1">Decide what an agent may do</h2>
 <p>Reading is cheap. Buying, booking, cancelling, and changing an account are not. For anything that spends money or changes data, require a confirmation step a person completes, rate limit checkout and account actions per session, and keep logs detailed enough to reconstruct what happened. Review your terms of service as well, so they say plainly whether automated agents acting for a customer are permitted and on what conditions. A clear rule written now is easier to enforce than an argument after a disputed order.</p>
@@ -977,7 +977,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <h3>Should I block AI agents entirely?</h3>
 <p>Only if no customer will ever use one to reach you. For most businesses an agent is a customer with a different browser, and blocking it hands the sale to whoever left the door open.</p>
 <h3>Does an agent read my llms.txt file or my schema?</h3>
-<p>It reads whatever the page and its links put in front of it. Structured data and clean HTML help it understand the page; neither replaces a form that works when a machine fills it in.</p>
+<p>It reads whatever the page and its links put in front of it. <a href="https://gerris.ai/guides/schema-markup-for-ai-search/">Structured data</a> and clean HTML help it understand the page; neither replaces a form that works when a machine fills it in.</p>
 </section>
 
 <p>If you want this checked on your own site, my <a href="../../services/agent-readiness/">agent readiness review</a> runs real agents through your key tasks and reports where each one stopped, or you can <a href="https://calendly.com/chrisabraham/30">book a call</a> and walk me through the problem.</p>

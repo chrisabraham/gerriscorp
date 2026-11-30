@@ -944,12 +944,12 @@ gtag('consent', 'default', {
 <ul>
   <li><strong>The default is set after the tag loads.</strong> The first hit goes out with no consent state, often with cookies set. Order matters.</li>
   <li><strong>Two sources of truth.</strong> A banner plugin and a hand-coded snippet both set defaults, with different values.</li>
-  <li><strong>The banner blocks the page.</strong> A consent script that loads synchronously in the head, or a banner that pushes the layout, hurts Core Web Vitals. Load it asynchronously and show it as an overlay.</li>
+  <li><strong>The banner blocks the page.</strong> A consent script that loads synchronously in the head, or a banner that pushes the layout, hurts <a href="https://christopherabraham.com/guides/core-web-vitals/">Core Web Vitals</a>. Load it asynchronously and show it as an overlay.</li>
   <li><strong>Hard-coded tags outside the consent setup.</strong> An old Universal Analytics snippet, a Facebook pixel, or a heatmap script still firing regardless of the visitor's choice.</li>
 </ul>
 
 <h2 id="section-what-to-expect-in-the-reports" tabindex="-1">What to expect in the reports</h2>
-<p>After a consent banner goes live in Europe, GA4's European sessions usually fall, sometimes sharply, because declined visitors are no longer counted as users. That's the system working. Search Console doesn't use cookies, so its click counts are unaffected, and comparing the two separates a consent effect from a real traffic loss.</p>
+<p>After a consent banner goes live in Europe, GA4's European sessions usually fall, sometimes sharply, because declined visitors are no longer counted as users. That's the system working. <a href="https://christopherabraham.com/services/search-console/">Search Console</a> doesn't use cookies, so its click counts are unaffected, and comparing the two separates a consent effect from a real traffic loss.</p>
 
 <p class="related">Analytics setup and repair is part of <a href="../../services/analytics/">GA4 and analytics work</a>. For a consent problem that hid half a site's traffic, see the <a href="../../case-studies/consent-blocking/">consent blocking case study</a>.</p>
 <aside class="help-box" aria-label="Get help">

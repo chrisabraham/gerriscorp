@@ -894,7 +894,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <main id="main">
 <h1>How to add SEO regression tests to your website's build</h1>
 <p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-13">October 13, 2026</time></p>
-<p class="lead">Most SEO damage on a coded website arrives in an ordinary pull request. Someone refactors a layout, and the canonical tag disappears from 4,000 pages. A content import runs, and every description is blank. Nobody notices for a month, because nobody was looking. A short set of automated checks, run on every build, looks every time. Here is what to test and how to wire it in.</p>
+<p class="lead">Most SEO damage on a coded website arrives in an ordinary pull request. Someone refactors a layout, and the <a href="https://gerriscorp.com/guides/canonical-tags/">canonical tag</a> disappears from 4,000 pages. A content import runs, and every description is blank. Nobody notices for a month, because nobody was looking. A short set of automated checks, run on every build, looks every time. Here is what to test and how to wire it in.</p>
 
 <details class="guide-contents">
   <summary>On this page</summary>
@@ -934,12 +934,12 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <ul>
   <li>Every JSON-LD block parses as valid JSON.</li>
   <li>Each template emits the types it should, such as Product on product pages and Article on posts.</li>
-  <li>Key values match the visible page. Google's guidelines say structured data should represent the main content of the page and describe content the user can see, so a price or a name in the JSON-LD that differs from the page is a real fault.</li>
+  <li>Key values match the visible page. Google's guidelines say <a href="https://gerris.ai/guides/schema-markup-for-ai-search/">structured data</a> should represent the main content of the page and describe content the user can see, so a price or a name in the JSON-LD that differs from the page is a real fault.</li>
 </ul>
 <h3>Headings and markup</h3>
 <ul>
   <li>Exactly one H1 per page.</li>
-  <li>The HTML parses with balanced tags and no invalid nesting, which also heads off a class of React hydration errors.</li>
+  <li>The HTML parses with balanced tags and no invalid nesting, which also heads off a class of React <a href="https://gerriscorp.com/guides/hydration-errors/">hydration errors</a>.</li>
 </ul>
 <h3>Links</h3>
 <ul>
@@ -977,7 +977,7 @@ sys.exit(1 if problems else 0)</code></pre>
 </ol>
 
 <h2 id="section-what-tests-can-t-tell-you" tabindex="-1">What tests can't tell you</h2>
-<p>Build checks prove the HTML you ship meets your rules. They can't tell you how Google ranks it, whether a title persuades anyone to click, or what an AI assistant says about you. Pair them with a crawl of the live site after each release and with Search Console, and keep a person reading the pages.</p>
+<p>Build checks prove the HTML you ship meets your rules. They can't tell you how Google ranks it, whether a title persuades anyone to click, or what an AI assistant says about you. Pair them with a crawl of the live site after each release and with <a href="https://christopherabraham.com/services/search-console/">Search Console</a>, and keep a person reading the pages.</p>
 
 <p class="related">I write these checks into client repositories as part of <a href="../../services/seo-engineering/">SEO engineering</a>. For the Next.js specifics they should cover, see the <a href="../../guides/nextjs-seo/">Next.js SEO checklist</a>, and for safe repository setup, <a href="../../guides/repository-access/">giving an outside SEO access</a>.</p>
 <aside class="help-box" aria-label="Get help">

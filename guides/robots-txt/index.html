@@ -922,7 +922,7 @@ Sitemap: https://example.com/sitemap.xml</pre>
 <p>Google ignores <code>Crawl-delay</code>; Bing honors it. Google also stopped supporting <code>Noindex</code> lines in robots.txt in 2019.</p>
 
 <h2 id="section-blocking-crawling-is-different-from-blocking-indexing" tabindex="-1">Blocking crawling is different from blocking indexing</h2>
-<p>This is the most expensive misunderstanding. Disallow stops a crawler from fetching a page. It doesn't stop the URL from being indexed. If other pages link to a blocked URL, Google can index the address alone, with no content, and Search Console reports it as "Indexed, though blocked by robots.txt."</p>
+<p>This is the most expensive misunderstanding. Disallow stops a crawler from fetching a page. It doesn't stop the URL from being indexed. If other pages link to a blocked URL, Google can index the address alone, with no content, and <a href="https://christopherabraham.com/services/search-console/">Search Console</a> reports it as "Indexed, though blocked by robots.txt."</p>
 <p>To keep a page out of results, let it be crawled and give it a <code>noindex</code> robots meta tag or an <code>X-Robots-Tag: noindex</code> header. Google has to fetch the page to see that instruction, so a page that's both disallowed and noindexed stays in the index, because the noindex is never read. For content that must stay private, use a login. robots.txt is public, and listing secret paths in it advertises them.</p>
 
 <h2 id="section-status-codes-matter" tabindex="-1">Status codes matter</h2>
@@ -935,7 +935,7 @@ Sitemap: https://example.com/sitemap.xml</pre>
 
 <h2 id="section-ai-crawlers" tabindex="-1">AI crawlers</h2>
 <p>Each AI company publishes the user agents it uses, and each honors robots.txt. They split into crawlers that gather training data, such as GPTBot, ClaudeBot, and CCBot, and crawlers that fetch pages for live answers, such as OAI-SearchBot, Claude-SearchBot, and PerplexityBot. Google-Extended and Applebot-Extended are tokens rather than separate crawlers: they control whether content fetched by Googlebot and Applebot may be used for AI models, and blocking them leaves ordinary search crawling alone. The <a href="../../guides/ai-assistants/">AI assistants guide</a> lists which crawler feeds which product.</p>
-<p>This site lets every AI crawler read everything, and keeps the Markdown copies of its pages out of traditional search engines, so they never compete with the HTML pages. Because a crawler follows only its own group, naming the search engines in one group and the AI crawlers in another gives each its own rules:</p>
+<p>This site lets every AI crawler read everything, and keeps the Markdown copies of its pages out of traditional search engines, so they never compete with the HTML pages. Because a crawler follows only its own group, naming the search engines in one group and the <a href="https://gerris.ai/guides/which-ai-crawlers-should-you-allow/">AI crawlers</a> in another gives each its own rules:</p>
 <pre>User-agent: Googlebot
 User-agent: Bingbot
 Allow: /
@@ -955,7 +955,7 @@ Allow: /</pre>
 </ul>
 
 <h2 id="section-testing-changes" tabindex="-1">Testing changes</h2>
-<p>Search Console's robots.txt report shows the version Google last fetched, when it fetched it, and any parsing errors. Before changing a live file, test the proposed rules against a list of important URLs with a parser that follows Google's rules, such as Google's open-source robots.txt library or a crawler like Screaming Frog with a custom robots.txt. Then confirm the change in Search Console after Google picks it up.</p>
+<p>Search Console's robots.txt report shows the version Google last fetched, when it fetched it, and any parsing errors. Before changing a live file, test the proposed rules against a list of important URLs with a parser that follows Google's rules, such as Google's open-source robots.txt library or a crawler like <a href="https://christopherabraham.com/guides/screaming-frog-licence/">Screaming Frog</a> with a custom robots.txt. Then confirm the change in Search Console after Google picks it up.</p>
 
 <p class="related">robots.txt is part of every <a href="../../services/crawler-visibility/">crawler visibility audit</a> and every <a href="../../services/technical-seo/">technical SEO</a> engagement I run.</p>
 <aside class="help-box" aria-label="Get help">
