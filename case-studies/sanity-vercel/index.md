@@ -11,7 +11,7 @@ A junk removal company's website ran on a modern stack: Sanity for content, Verc
 - Duplicate titles and meta descriptions across many pages.
 - Heading structure problems.
 - Soft 404s: missing pages returning a success status.
-- Missing or inconsistent canonical and structured data signals.
+- Missing or inconsistent canonical and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) signals.
 
 ## Who did what
 
@@ -25,7 +25,7 @@ It also means changes are reviewable: every edit has a commit, a reviewer, and a
 
 ## How it was checked
 
-Crawls before and after the prerendering change, raw HTML fetched from production, Search Console's live test, and a review of titles, descriptions, canonicals, and status codes across the site.
+Crawls before and after the prerendering change, raw HTML fetched from production, [Search Console](https://christopherabraham.com/services/search-console/)'s live test, and a review of titles, descriptions, canonicals, and status codes across the site.
 
 ## Status
 

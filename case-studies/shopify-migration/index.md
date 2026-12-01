@@ -8,7 +8,7 @@ A family-owned specialty store moved from Squarespace to Shopify. The new store 
 
 ## My role
 
-A four-part audit, then hands-on product optimization and structured data work in the store's theme.
+A four-part audit, then hands-on product optimization and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) work in the store's theme.
 
 ## What the audit found
 - Duplicate product URLs: old Squarespace-style paths and Shopify's own paths competing in Google for the same products.
@@ -16,7 +16,7 @@ A four-part audit, then hands-on product optimization and structured data work i
 - A duplicate FAQ page.
 - Organic traffic dominated by misspellings of the brand name, a sign the store wasn't being found for what it sells.
 - Broken product meta descriptions and default metadata inherited from the theme.
-- A spammy backlink profile, poor mobile speed, and weak visibility in AI assistants.
+- A spammy backlink profile, poor mobile speed, and weak visibility in [AI assistants](https://gerriscorp.com/guides/ai-assistants/).
 
 ## What I did
 

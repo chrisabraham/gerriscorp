@@ -4,7 +4,7 @@
 
 # Therapy practice: a suspended Google Business Profile reinstated
 
-A hypnotherapy practice in British Columbia had its Google Business Profile suspended. For a practice that depends on local clients finding it, that meant the business had effectively disappeared from Google Maps.
+A hypnotherapy practice in British Columbia had its [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/) suspended. For a practice that depends on local clients finding it, that meant the business had effectively disappeared from Google Maps.
 
 ## My role
 

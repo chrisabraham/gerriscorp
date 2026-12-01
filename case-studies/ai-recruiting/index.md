@@ -8,7 +8,7 @@ An AI research company wanted to recruit engineers in Palo Alto and the wider Ba
 
 ## My role
 
-AI search visibility audit and recommendations, hired for a defined engagement.
+[AI search visibility](https://gerris.ai/guides/how-to-measure-ai-search-visibility/) audit and recommendations, hired for a defined engagement.
 
 ## What I examined
 - How the company appeared, or didn't, in AI answers to the questions engineers ask about jobs, companies, and compensation.
@@ -18,7 +18,7 @@ AI search visibility audit and recommendations, hired for a defined engagement.
 
 ## What I delivered
 - Recruiting-focused recommendations for the careers pages and FAQs, written around the questions candidates ask.
-- Metadata and structured data recommendations for the careers and company pages.
+- Metadata and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) recommendations for the careers and company pages.
 - Positioning built on the company's approved compensation information, so AI answers could quote accurate figures.
 - Suggestions for supporting third-party references that AI systems treat as evidence.
 

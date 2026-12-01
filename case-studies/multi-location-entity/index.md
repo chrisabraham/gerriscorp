@@ -8,13 +8,13 @@ A custom closet and wardrobe company with locations in several states ran everyt
 
 ## My role
 
-A fixed-price, milestone-based engagement delivering recommendations and developer-ready structured data.
+A fixed-price, milestone-based engagement delivering recommendations and developer-ready [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/).
 
 ## What I delivered
 
 ### Entity clarification
 
-A clear separation of the parent brand from the original location, so search engines and AI assistants understand which is the company and which is one of its showrooms. The structured data states the relationship explicitly, with the locations as branches of the parent organization.
+A clear separation of the parent brand from the original location, so search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) understand which is the company and which is one of its showrooms. The structured data states the relationship explicitly, with the locations as branches of the parent organization.
 
 ### Home page and product schema
 
@@ -22,7 +22,7 @@ JSON-LD for the organization and its products, ready for the developer to instal
 
 ### Location pages tied to Google Business Profiles
 
-Recommendations for location pages that match each Google Business Profile, so every profile links to a page about that specific location rather than the home page.
+Recommendations for location pages that match each [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/), so every profile links to a page about that specific location rather than the home page.
 
 ### Profiles versus town pages
 
