@@ -6214,7 +6214,8 @@
     "guides/migration-checklist",
     "case-studies/netlify-migration",
     "case-studies/shopify-migration",
-    "guides/freeze-old-website"
+    "guides/freeze-old-website",
+    "guides/dont-rebuild-your-website"
    ],
    "subs": {
     "kinds of migration": [
@@ -8405,6 +8406,7 @@
   "guides/domain-account-security",
   "guides/european-accessibility-act",
   "guides/freeze-old-website",
+  "guides/dont-rebuild-your-website",
   "guides/github-pages-website",
   "guides/private-transcription-linux",
   "guides/restore-drills",

@@ -841,7 +841,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
    "dateModified": "2026-10-15",
    "image": "https://gerriscorp.com/cards/guides-core-web-vitals-mcp.png",
    "inLanguage": "en-US",
-   "wordCount": 1078,
+   "wordCount": 1079,
    "citation": [
     {
      "@type": "CreativeWork",
@@ -905,7 +905,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     <li><a href="../../contact/">Contact</a></li>
   </ul>
 </nav>
-<p class="crumbs"><a href="../../">Home</a> › <a href="../../guides/">Guides</a> › <a href="https://christopherabraham.com/guides/core-web-vitals/">Core Web Vitals</a> with MCP</p>
+<p class="crumbs"><a href="../../">Home</a> › <a href="../../guides/">Guides</a> › Core Web Vitals with MCP</p>
 <main id="main">
 <h1>Diagnosing Core Web Vitals with MCP and an AI coding assistant</h1>
 <p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-13">October 13, 2026</time> · Updated <time datetime="2026-10-15">October 15, 2026</time></p>
@@ -926,7 +926,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 </details>
 
 <h2 id="section-the-three-numbers-you-re-chasing" tabindex="-1">The three numbers you're chasing</h2>
-<p>Core Web Vitals measure loading, responsiveness, and visual stability. Google's web.dev thresholds for a good experience are a Largest Contentful Paint within 2.5 seconds, an Interaction to Next Paint of 200 milliseconds or less, and a Cumulative Layout Shift of 0.1 or less, measured at the 75th percentile of page loads on mobile and desktop separately. A page passes when it meets all three. The <a href="../../guides/core-web-vitals/">Core Web Vitals guide</a> explains each metric and its usual causes; this guide is about the tooling.</p>
+<p><a href="https://christopherabraham.com/guides/core-web-vitals/">Core Web Vitals</a> measure loading, responsiveness, and visual stability. Google's web.dev thresholds for a good experience are a Largest Contentful Paint within 2.5 seconds, an Interaction to Next Paint of 200 milliseconds or less, and a Cumulative Layout Shift of 0.1 or less, measured at the 75th percentile of page loads on mobile and desktop separately. A page passes when it meets all three. The <a href="../../guides/core-web-vitals/">Core Web Vitals guide</a> explains each metric and its usual causes; this guide is about the tooling.</p>
 
 <h2 id="section-what-mcp-adds" tabindex="-1">What MCP adds</h2>
 <p>MCP is a standard way for an AI assistant to call outside tools. An MCP server wraps a tool, such as a browser or a crawler, and the assistant can ask it to do things and read back the results. In Claude Code, you register a server with <code>claude mcp add</code>, and its tools become available in the session. The assistant still needs you to tell it what to look at and to check its conclusions, but the tedious loop of test, read, and search the code collapses into one conversation.</p>
