@@ -22,13 +22,13 @@ For files without a head, such as PDFs, the same instruction can go in an HTTP h
 
 ## A hint, weighed against other signals
 
-Google treats the canonical tag as a strong hint. It weighs the tag together with redirects, internal links, the URLs listed in the XML sitemap, hreflang annotations, and a preference for HTTPS and for shorter, cleaner URLs. When the signals agree, Google follows the tag almost every time. When they disagree, Google decides for itself.
+Google treats the canonical tag as a strong hint. It weighs the tag together with redirects, internal links, the URLs listed in the [XML sitemap](https://christopherabraham.com/guides/xml-sitemaps/), [hreflang](https://gerriscorp.com/guides/hreflang/) annotations, and a preference for HTTPS and for shorter, cleaner URLs. When the signals agree, Google follows the tag almost every time. When they disagree, Google decides for itself.
 
 A typical conflict: every product page declares a clean canonical URL, while the navigation, the sitemap, and the breadcrumbs all link to a version with a parameter. Three signals point one way and one points the other, and Google may side with the majority.
 
 ## The Search Console statuses
 
-The Page indexing report shows canonical decisions in three statuses.
+The [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) shows canonical decisions in three statuses.
 - **Alternate page with proper canonical tag.** The page points elsewhere, and Google agreed. This is working as intended.
 - **Duplicate without user-selected canonical.** Google found duplicates with no canonical tag and picked one itself. Add tags so the choice is yours.
 - **Duplicate, Google chose different canonical than user.** You named one URL and Google picked another. Look for conflicting signals, or for pages that are more different than you think.

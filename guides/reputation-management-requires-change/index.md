@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published November 14, 2026
 
-Online reputation management can change what a search for your name turns up. It can push bad results down, crowd them out with accurate material, and build a record that ranks above the damage. It cannot outrun the behavior that caused the problem. If the behavior continues, new complaints and fresh articles keep arriving, and each round of cleanup buys less than the round before it. I have argued in print since 2013 that the money only works after the client changes. This guide explains what the work can do, what it cannot do, and the order to do things in.
+[Online reputation management](https://gerriscorp.com/services/reputation/) can change what a search for your name turns up. It can push bad results down, crowd them out with accurate material, and build a record that ranks above the damage. It cannot outrun the behavior that caused the problem. If the behavior continues, new complaints and fresh articles keep arriving, and each round of cleanup buys less than the round before it. I have argued in print since 2013 that the money only works after the client changes. This guide explains what the work can do, what it cannot do, and the order to do things in.
 
 ## What reputation management can do
 

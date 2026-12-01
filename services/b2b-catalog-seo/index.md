@@ -10,7 +10,7 @@ Your best customer may be searching for a specific component, a material, or a c
 
 This is for businesses whose catalog supports a considered purchase: industrial components, technical equipment, specialist materials, or products sold through quotations and repeat accounts. It is especially useful when a site has thousands of items but weak specifications, inaccessible product information, or traffic that rarely becomes a suitable inquiry.
 
-A retail checkout and a supplier qualification process need different content. I review how your customers buy before recommending more pages. Sales conversations, product documentation, Search Console, and a sample crawl establish whether the immediate problem is discovery, missing information, or the route into sales.
+A retail checkout and a supplier qualification process need different content. I review how your customers buy before recommending more pages. Sales conversations, product documentation, [Search Console](https://christopherabraham.com/services/search-console/), and a sample crawl establish whether the immediate problem is discovery, missing information, or the route into sales.
 
 ## What the diagnostic covers
 - Product family and part number discovery, including important identifiers and variant distinctions.

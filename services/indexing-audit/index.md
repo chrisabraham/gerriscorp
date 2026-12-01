@@ -4,13 +4,13 @@
 
 # Indexing audit
 
-A page Google will not index might as well not exist. The indexing audit establishes why Google is refusing your pages, proves the cause with evidence from your own data, and returns the fixes in the order to apply them. The fee is $750 flat, invoiced in advance, and the audit is the whole deliverable.
+A page Google will not index might as well not exist. The [indexing audit](https://christopherabraham.com/services/indexing-audit/) establishes why Google is refusing your pages, proves the cause with evidence from your own data, and returns the fixes in the order to apply them. The fee is $750 flat, invoiced in advance, and the audit is the whole deliverable.
 
 ## What the audit examines
 - **A full crawl of the site,** template by template: word counts, duplication, status codes, canonical choices, and the internal links each page type actually receives.
-- **Search Console and Bing Webmaster Tools diagnosis:** the Page indexing report grouped by cause and by template, crawl stats, and the dates the counts started moving.
-- **The instructions your site hands to crawlers:** robots.txt, sitemap files, canonical tags, and internal linking, checked against the indexing you actually want.
-- **A backlink audit:** the links pointing at the site sorted into genuine, irrelevant, and spam, with a disavow file prepared when the evidence supports one.
+- **[Search Console](https://christopherabraham.com/services/search-console/) and Bing Webmaster Tools diagnosis:** the [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) grouped by cause and by template, crawl stats, and the dates the counts started moving.
+- **The instructions your site hands to crawlers:** robots.txt, sitemap files, canonical tags, and [internal linking](https://christopherabraham.com/guides/internal-linking/), checked against the indexing you actually want.
+- **A backlink audit:** the links pointing at the site sorted into genuine, irrelevant, and spam, with a [disavow](https://christopherabraham.com/guides/disavow-links/) file prepared when the evidence supports one.
 - **Structure for AI search:** how the important pages should be chunked and marked up so answer engines can read, understand, and cite them.
 
 ## What you get

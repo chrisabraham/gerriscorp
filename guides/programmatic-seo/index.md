@@ -6,13 +6,13 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published November 2, 2026
 
-Programmatic SEO publishes pages from a database instead of an editor: one template, thousands of rows of structured data, and a page for every row, each aimed at a long-tail search. Built on real data, it produces some of the most useful pages on the web. Built on swapped variables and nothing else, it produces pages Google crawls once and refuses to index.
+Programmatic SEO publishes pages from a database instead of an editor: one template, thousands of rows of [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and a page for every row, each aimed at a long-tail search. Built on real data, it produces some of the most useful pages on the web. Built on swapped variables and nothing else, it produces pages Google crawls once and refuses to index.
 
 ## What is programmatic SEO?
 
 Programmatic SEO is a publishing method with two working parts. The first is a data layer: a structured table of entities, such as products, properties, places, routes, or practitioners, where every row carries that entity's attributes. The second is a template layer: page designs that render one row each, under a predictable URL pattern. Point the templates at the table and the site gains a page for every row, each one matched to a query pattern such as {product} price, {service} in {city}, or {city} to {city} flights.
 
-Every content management system renders templates, so templating alone is not the method. Programmatic SEO begins when the database decides how many pages exist and which searches each page targets. A single build can create a few hundred pages or a few million, and nothing in the build checks whether each page deserves to exist. That check is the whole job, and it belongs to the people publishing, because Google performs its own version of it later and publishes the verdict in Search Console.
+Every content management system renders templates, so templating alone is not the method. Programmatic SEO begins when the database decides how many pages exist and which searches each page targets. A single build can create a few hundred pages or a few million, and nothing in the build checks whether each page deserves to exist. That check is the whole job, and it belongs to the people publishing, because Google performs its own version of it later and publishes the verdict in [Search Console](https://christopherabraham.com/services/search-console/).
 
 ## Where does programmatic SEO work?
 
@@ -27,9 +27,9 @@ The test takes ten seconds. Hide the names, read two pages from the set side by 
 ## Why do programmatic pages fail to get indexed?
 
 Indexing is a selection, and a template set that differs only in swapped variables gives Google nothing to select. The failure modes stack:
-- **Near duplication.** Google crawls a sample of the set, compares the pages, and finds the same text arranged around different names and numbers. The rest of the set waits in "Discovered, currently not indexed" or falls into "Crawled, currently not indexed," the status the [guide to Crawled, currently not indexed](https://gerriscorp.com/guides/crawled-not-indexed/) takes apart.
+- **Near duplication.** Google crawls a sample of the set, compares the pages, and finds the same text arranged around different names and numbers. The rest of the set waits in "Discovered, currently [not indexed](https://christopherabraham.com/services/indexing/)" or falls into "Crawled, currently not indexed," the status the [guide to Crawled, currently not indexed](https://gerriscorp.com/guides/crawled-not-indexed/) takes apart.
 - **No unique value per URL.** An indexed page has to be a good answer to something. A page whose only unique tokens are a city and a product name answers nothing its siblings fail to answer.
-- **Weak internal linking.** Generated sets often sit deep in the site, reachable only through paginated archives or a sitemap file. Pages that nothing links to read as pages nobody values, and crawlers budget their visits accordingly.
+- **Weak [internal linking](https://christopherabraham.com/guides/internal-linking/).** Generated sets often sit deep in the site, reachable only through paginated archives or a sitemap file. Pages that nothing links to read as pages nobody values, and crawlers budget their visits accordingly.
 - **Crawl waste.** Combinations, parameters, and sort orders multiply URLs far beyond the entity count, and Googlebot spends visits on variants while new or changed real pages wait. The [faceted navigation guide](https://gerriscorp.com/guides/faceted-navigation/) covers the catalog version of this trap.
 - **Site-level drag.** Thousands of weak URLs feed the quality signals Google computes for the whole domain and the crawl rate it grants. A flood in one template can slow indexing for pages that were never part of the flood.
 
@@ -50,7 +50,7 @@ Work at the level of the template and the dataset, never page by page. A set of 
 6. **Prune what cannot justify itself.** Delete the combinations nobody searches for, consolidate near-duplicates into the strongest URL with redirects, and noindex the variants visitors need but engines do not, such as sort orders and filter states. Pages nothing links to and nobody needs can go with a 410. A smaller set in which every page carries real facts recrawls faster and indexes better than a large set diluted by filler.
 7. **Earn real links.** Publish the interesting edges of the dataset: rankings, research, tools, and local data that journalists, partners, and customers cite. Links into the hubs lift the whole set, while a large inventory with no links pointing at it asks Google to take the site's word for its importance.
 
-Measure the result by template in Search Console's Page indexing report. Movement shows over weeks as Google recrawls the set, and on a pruned site the strongest pages usually get picked up first.
+Measure the result by template in Search Console's [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/). Movement shows over weeks as Google recrawls the set, and on a pruned site the strongest pages usually get picked up first.
 
 ## Questions about programmatic SEO
 

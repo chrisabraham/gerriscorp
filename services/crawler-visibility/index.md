@@ -4,7 +4,7 @@
 
 # Content the crawler never sees
 
-The page looks complete in a browser. Googlebot and the AI crawlers get a shell. There are no crawl errors anywhere, only a growing pile of pages marked "Crawled, currently not indexed" and traffic that won't come back. This is the diagnosis I'm best known for.
+The page looks complete in a browser. Googlebot and the [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) get a shell. There are no crawl errors anywhere, only a growing pile of pages marked "Crawled, currently [not indexed](https://christopherabraham.com/services/indexing/)" and traffic that won't come back. This is the diagnosis I'm best known for.
 
 ## One failure, many stacks
 
@@ -12,7 +12,7 @@ The same class of failure keeps turning up on completely different technology. I
 
 ### Magento with Hyvä: content mounted on scroll
 
-Product specifications, FAQs, and reviews were wrapped in Alpine.js directives that only rendered them once a shopper scrolled down. Crawler extraction on the store's most valuable product pages fell to a few hundred words, and exactly those pages piled up in Search Console's not-indexed report. [Read the Magento case study](https://gerriscorp.com/case-studies/ecommerce-rendering/).
+Product specifications, FAQs, and reviews were wrapped in Alpine.js directives that only rendered them once a shopper scrolled down. Crawler extraction on the store's most valuable product pages fell to a few hundred words, and exactly those pages piled up in [Search Console](https://christopherabraham.com/services/search-console/)'s not-indexed report. [Read the Magento case study](https://gerriscorp.com/case-studies/ecommerce-rendering/).
 
 ### WordPress media site: consent management blocking the page
 

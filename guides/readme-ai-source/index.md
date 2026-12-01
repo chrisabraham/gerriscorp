@@ -6,13 +6,13 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 14, 2026
 
-If your website is built from a public GitHub repository, its README file is a public page, and AI assistants with web search read it. In October 2026 I asked Claude what gerriscorp.com was. Its answer quoted this site's own repository, and it described the site as a preview that hadn't launched, because the README still carried the setup notes I wrote before launch. The site had been live for nine days. The fix took ten minutes.
+If your website is built from a public GitHub repository, its README file is a public page, and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) with web search read it. In October 2026 I asked Claude what gerriscorp.com was. Its answer quoted this site's own repository, and it described the site as a preview that hadn't launched, because the README still carried the setup notes I wrote before launch. The site had been live for nine days. The fix took ten minutes.
 
 ## Why a README gets read
 
 GitHub shows a repository's README on its front page, so the file is public web content like any other. When an assistant searches for a site or a company and the repository ranks for that name, the README is often the most direct description it can find: who built the site, what it is for, and what state it is in. Developers write READMEs for other developers, in the present tense, and then stop updating them. An assistant can't tell a launch checklist from a status report.
 
-Static sites on GitHub Pages, Netlify, and Vercel all tend to sit in public repositories. Agencies, open-source projects, and companies with developer documentation have the same exposure: every public repository that names the company is a page that can describe it.
+Static sites on [GitHub Pages](https://gerris.ai/services/github-pages-websites/), Netlify, and Vercel all tend to sit in public repositories. Agencies, open-source projects, and companies with developer documentation have the same exposure: every public repository that names the company is a page that can describe it.
 
 ## What to put at the top
 

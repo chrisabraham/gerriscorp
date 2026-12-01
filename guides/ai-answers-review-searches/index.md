@@ -8,11 +8,11 @@ By [Chris Abraham](https://gerriscorp.com/about/) · Published October 23, 2026 
 
 Somebody in your service area is, right now, asking Google a question like "best [your trade] near me" or "who should I call for [your service]." A year ago they got a list of businesses and made their own shortlist. Today they get a written answer: two or three names, a sentence about each, and a recommendation. If your name is missing from that paragraph, the shortlist was made without you.
 
-The shift is already measured. [Search Engine Land](https://searchengineland.com/google-ai-overviews-nearly-double-commercial-keywords-498078), reporting Semrush's tracking of 400 US desktop commercial keywords, found that Google's AI Overviews appeared for 88% of them in August 2026, nearly double the share in September 2025. Review searches, exactly the "best," "top-rated," and "near me" questions above, moved the furthest. The searches that end in a phone call are the searches the machines took over first.
+The shift is already measured. [Search Engine Land](https://searchengineland.com/google-ai-overviews-nearly-double-commercial-keywords-498078), reporting Semrush's tracking of 400 US desktop commercial keywords, found that Google's [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) appeared for 88% of them in August 2026, nearly double the share in September 2025. Review searches, exactly the "best," "top-rated," and "near me" questions above, moved the furthest. The searches that end in a phone call are the searches the machines took over first.
 
 ## What the answer says about a business nobody is tending
 
-An AI answer is only as good as the record it is built from: your website, your Google Business Profile, your listings, and your reviews, reconciled by a system that cannot call you to check. When that record is untended, the answer still arrives, and it arrives wrong in predictable ways:
+An AI answer is only as good as the record it is built from: your website, your [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/), your listings, and your reviews, reconciled by a system that cannot call you to check. When that record is untended, the answer still arrives, and it arrives wrong in predictable ways:
 - **It names a competitor** whose facts happen to agree with each other across sources, because agreement is what the system reads as truth.
 - **It describes the business you used to be**, services you dropped, a location you closed, hours you changed, because old listings never die on their own.
 - **It blends you with somebody else**: a similarly named business across town or across the country, your details and theirs averaged into a company that does not exist.

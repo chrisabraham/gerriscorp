@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026
 
-A page can look complete in a browser and nearly empty to a crawler. When the important content depends on JavaScript, search engines may see less of it, later, and AI crawlers may not see it at all.
+A page can look complete in a browser and nearly empty to a crawler. When the important content depends on JavaScript, search engines may see less of it, later, and [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) may not see it at all.
 
 ## How crawlers handle JavaScript
 
@@ -34,11 +34,11 @@ Turn off JavaScript in your browser's developer tools and reload. What remains i
 
 ### 4. Ask Google directly
 
-In Search Console, run URL Inspection on the page, click "Test live URL," then "View tested page" and the HTML tab. That's the HTML Google rendered. If your content is missing there, Google doesn't have it.
+In [Search Console](https://christopherabraham.com/services/search-console/), run URL Inspection on the page, click "Test live URL," then "View tested page" and the HTML tab. That's the HTML Google rendered. If your content is missing there, Google doesn't have it.
 
 ### 5. Crawl both ways
 
-Crawl a sample of pages in Screaming Frog with JavaScript rendering off, then on, and compare word counts by template. In one diagnosis I ran, category pages yielded thousands of words while flagship product pages yielded 250 to 400 words despite weighing more than a megabyte, which pointed straight at the product template.
+Crawl a sample of pages in [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/) with JavaScript rendering off, then on, and compare word counts by template. In one diagnosis I ran, category pages yielded thousands of words while flagship product pages yielded 250 to 400 words despite weighing more than a megabyte, which pointed straight at the product template.
 
 ## Common causes
 - **Client-side rendering.** Single-page apps that send an empty HTML shell and build the page in the browser.
@@ -53,7 +53,7 @@ Crawl a sample of pages in Screaming Frog with JavaScript rendering off, then on
 - **Render on the server.** Server-side rendering or static generation puts the content in the initial HTML. Next.js, Nuxt, SvelteKit, Astro, and similar frameworks do this well when pages are configured for it.
 - **Keep content in the HTML and hide it with CSS.** In Alpine.js, `x-show` keeps an element in the DOM and only toggles visibility, while `x-if` removes it entirely until the condition is true. Use animation as progressive enhancement on content that's already present.
 - **Use real links and paginated URLs** for navigation and long lists.
-- **Put titles, canonicals, and structured data in the server's HTML**, and keep them unchanged after load.
+- **Put titles, canonicals, and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) in the server's HTML**, and keep them unchanged after load.
 - **Avoid dynamic rendering** as a long-term answer. Google describes serving crawlers a separately rendered version as a workaround, and server rendering is the durable fix.
 
 ## Writing the ticket

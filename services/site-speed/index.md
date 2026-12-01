@@ -8,7 +8,7 @@ Fast pages rank better, convert better, and get crawled more. I find what's actu
 
 ## Core Web Vitals
 
-Google measures page experience with three Core Web Vitals, scored from real Chrome users at the 75th percentile:
+Google measures page experience with three [Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/), scored from real Chrome users at the 75th percentile:
 | Metric | Measures | Good |
 | --- | --- | --- |
 | Largest Contentful Paint (LCP) | How fast the main content appears | 2.5 seconds or less |
@@ -31,11 +31,11 @@ A CDN puts copies of your site close to every visitor and absorbs load and attac
 - Caching configured with Cache Rules, including full-page caching where it's safe, and Tiered Cache for sites with global traffic.
 - Automatic Platform Optimization for WordPress sites that benefit from it.
 - Compression, HTTP/3, and Early Hints switched on, and image optimization through Polish or Cloudflare Images.
-- Redirects moved to Redirect Rules and Bulk Redirects, so they run at the edge and survive CMS changes. Cloudflare is retiring the older Page Rules, and I migrate them.
-- Crawler Hints turned on, which notifies search engines of changes through IndexNow.
-- Bot and AI crawler settings checked. Cloudflare now blocks many AI crawlers by default on newer setups, which can quietly keep you out of AI search. I set them deliberately.
+- Redirects moved to [Redirect Rules](https://christopherabraham.com/guides/redirect-rules/) and Bulk Redirects, so they run at the edge and survive CMS changes. Cloudflare is retiring the older Page Rules, and I migrate them.
+- Crawler Hints turned on, which notifies search engines of changes through [IndexNow](https://gerris.ai/guides/what-is-indexnow/).
+- Bot and AI crawler settings checked. Cloudflare now blocks many [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) by default on newer setups, which can quietly keep you out of AI search. I set them deliberately.
 
-I also work with Netlify, GitHub Pages, and other hosts' built-in CDNs.
+I also work with Netlify, [GitHub Pages](https://gerris.ai/services/github-pages-websites/), and other hosts' built-in CDNs.
 
 ## What you get
 - A speed diagnosis from field data and lab tests, with the causes ranked by impact.

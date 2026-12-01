@@ -28,13 +28,13 @@ You get a written report with each task, each agent, and the result, the evidenc
 
 ## How this connects to the rest of my work
 
-Agent readiness overlaps with [accessibility remediation](https://gerriscorp.com/services/accessibility/), because a page a screen reader can operate is usually a page an agent can operate. It also overlaps with [crawler visibility](https://gerriscorp.com/services/crawler-visibility/), which deals with content that search and AI crawlers never see. The difference is the verb. Crawlers read. Agents act, and acting is where the money is.
+Agent readiness overlaps with [accessibility remediation](https://gerriscorp.com/services/accessibility/), because a page a screen reader can operate is usually a page an agent can operate. It also overlaps with [crawler visibility](https://gerriscorp.com/services/crawler-visibility/), which deals with content that search and [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) never see. The difference is the verb. Crawlers read. Agents act, and acting is where the money is.
 
 ## Before an agent readiness review
 
 ### Do you need production access?
 
-For testing, I need only what a customer has. For fixes, I need the firewall or CDN dashboard and either repository access or a developer who can apply the changes.
+For testing, I need only what a customer has. For fixes, I need the firewall or CDN dashboard and either [repository access](https://gerriscorp.com/guides/repository-access/) or a developer who can apply the changes.
 
 ### Will this open my site to scrapers?
 

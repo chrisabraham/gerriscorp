@@ -14,7 +14,7 @@ A redirect tells browsers and search engines that a page has moved. Done well, i
 | 301 | Moved permanently | Almost every move: renamed pages, merged pages, domain changes, HTTP to HTTPS |
 | 308 | Moved permanently, and the request method stays the same | The same jobs as a 301; some servers and APIs prefer it |
 | 302 or 307 | Moved temporarily | A page that will come back: a short promotion, maintenance, a geographic or login handoff |
-| Meta refresh at zero seconds | An HTML instruction to load another page | Hosts that can't send server redirects, such as GitHub Pages |
+| Meta refresh at zero seconds | An HTML instruction to load another page | Hosts that can't send server redirects, such as [GitHub Pages](https://gerris.ai/services/github-pages-websites/) |
 | JavaScript redirect | A script that changes the location | A last resort; it only works once the page renders |
 
 Google treats 301 and 308 as strong signals that the new URL should replace the old one in its index. A temporary redirect is a weaker signal, though Google may eventually treat a 302 that never goes away as permanent. An instant meta refresh is read as a permanent move too, which is how this site handles the hundreds of old gerriscorp.com addresses it inherited: GitHub Pages can't send a real 301, so each old path holds a tiny page that forwards immediately and names the new page as its canonical.
@@ -31,10 +31,10 @@ Send old pages to relevant pages, and keep the home page for the home page. Goog
 
 ## Where the old URLs come from
 
-Build the list from every source you have, because no single one is complete. Crawl the current site with a tool such as Screaming Frog. Export pages from Search Console's Performance report and from analytics landing pages. Pull linked pages from a backlink tool. For an old site that's already gone, the Internet Archive's Wayback Machine keeps a record of URLs it captured, which is how I recovered more than six hundred old paths for this domain.
+Build the list from every source you have, because no single one is complete. Crawl the current site with a tool such as [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/). Export pages from [Search Console](https://christopherabraham.com/services/search-console/)'s Performance report and from analytics landing pages. Pull linked pages from a backlink tool. For an old site that's already gone, the Internet Archive's Wayback Machine keeps a record of URLs it captured, which is how I recovered more than six hundred old paths for this domain.
 
 ## Where to implement them
-- **At the edge.** Cloudflare's Redirect Rules and Bulk Redirects answer before the request ever reaches your server, which is fast and survives a change of host or platform.
+- **At the edge.** Cloudflare's [Redirect Rules](https://christopherabraham.com/guides/redirect-rules/) and Bulk Redirects answer before the request ever reaches your server, which is fast and survives a change of host or platform.
 - **On the web server.** Apache uses `Redirect 301` or `RewriteRule` in the configuration or `.htaccess`; Nginx uses `return 301` inside a `location` block.
 - **In the platform.** WordPress handles them with a plugin such as Redirection or the redirect manager in Rank Math. Shopify has a URL redirects screen in the admin, and it only applies a redirect when the old path would otherwise return a 404. Squarespace, Wix, and Webflow each have a redirects panel in their settings.
 - **In the framework.** Next.js, Netlify, and Vercel take redirects in a configuration file that ships with the code, which keeps them under version control.

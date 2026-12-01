@@ -6,7 +6,7 @@
 
 For companies with a website, a developer or two, a few vendors, and nobody in charge of how it all fits together. I take that job part time.
 
-Plenty of businesses reach the same point. The site runs on a platform someone chose years ago. A freelance developer fixes things when asked. An agency handles marketing. Hosting, DNS, email, analytics, and Search Console logins are scattered across former employees' inboxes. Every problem turns into a week of emails because nobody can see the whole picture. A fractional technical lead is the one experienced person who can.
+Plenty of businesses reach the same point. The site runs on a platform someone chose years ago. A freelance developer fixes things when asked. An agency handles marketing. Hosting, DNS, email, analytics, and [Search Console](https://christopherabraham.com/services/search-console/) logins are scattered across former employees' inboxes. Every problem turns into a week of emails because nobody can see the whole picture. A fractional technical lead is the one experienced person who can.
 
 ## What I take responsibility for
 - **The inventory.** What exists, where it runs, who controls each account, what it costs, and what's missing: repositories, CMS, hosting, DNS, email, analytics, Search Console, CDN, and vendors.
@@ -28,7 +28,7 @@ Owner-led and founder-led companies, marketing teams without engineering leaders
 
 ## What I bring
 
-More than thirty years of building and running websites. Twenty years of WordPress and solid working knowledge of Shopify, Magento, Umbraco, Drupal, Squarespace, Wix, Webflow, and React applications. Linux servers I provision and harden myself. Git and pull-request workflows. Cloudflare, DNS, and email authentication. Deep technical SEO, which is often how clients first find me. And the habit of writing everything down, so the project survives anyone's absence, including mine.
+More than thirty years of building and running websites. Twenty years of WordPress and solid working knowledge of Shopify, Magento, Umbraco, Drupal, Squarespace, Wix, Webflow, and React applications. Linux servers I provision and harden myself. Git and pull-request workflows. Cloudflare, DNS, and [email authentication](https://gerriscorp.com/guides/email-authentication/). Deep [technical SEO](https://gerriscorp.com/services/technical-seo/), which is often how clients first find me. And the habit of writing everything down, so the project survives anyone's absence, including mine.
 
 ## Common questions
 

@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published November 3, 2026
 
-A working setup for a business website that costs about $10 a year: domain at wholesale from Cloudflare, files in GitHub, GitHub Pages hosting free, DNS pointed once, and an AI chat doing the typing.
+A working setup for a business website that costs about $10 a year: domain at wholesale from Cloudflare, files in GitHub, [GitHub Pages](https://gerris.ai/services/github-pages-websites/) hosting free, DNS pointed once, and an AI chat doing the typing.
 
 Most small-business websites are rented from a platform at $200 to $480 a year, and the rental buys a site the business does not own and cannot move. The setup below is the one Gerris runs for its own web properties: plain files, free hosting, a domain at wholesale, and ownership sitting in the client's accounts from day one. It suits brochure sites, consultancies, professional practices, and content sites. Its limits are stated plainly at the end.
 
@@ -43,13 +43,13 @@ Images are handled the same way: the AI generates or processes the image, the fi
 - HTTPS certificate: $0, self-renewing.
 - Optional AI subscription: buys content work, not hosting.
 
-Against that, a website builder at $17 to $40 a month totals $200 to $480 a year and the site cannot leave the platform. Managed WordPress hosting costs a similar band and adds maintenance hours. The GitHub arrangement also changes the risk profile: the site is plain HTML in an account the business owns, so a host failure or a vendor dispute is an inconvenience measured in hours, not a rebuild.
+Against that, a [website builder](https://christopherabraham.com/services/website-builder-seo/) at $17 to $40 a month totals $200 to $480 a year and the site cannot leave the platform. Managed WordPress hosting costs a similar band and adds maintenance hours. The GitHub arrangement also changes the risk profile: the site is plain HTML in an account the business owns, so a host failure or a vendor dispute is an inconvenience measured in hours, not a rebuild.
 
 ## Where does this setup stop working?
 
 State the edges before a client hits them:
 - **Commerce.** No built-in store or checkout. Use a hosted payment link or checkout (Stripe, PayPal) or a dedicated store platform, linked from the site.
-- **Forms.** A static site cannot receive submissions; a helper service such as Formspree or Basin forwards them by email.
+- **Forms.** A [static site](https://christopherabraham.com/services/static-sites/) cannot receive submissions; a helper service such as Formspree or Basin forwards them by email.
 - **Dynamic features.** Logins, dashboards, live inventory, and web applications need server hosting and a developer.
 - **Design ceiling.** A template-driven build is clean and fast; a brand competing on bespoke visual design may still need a designer.
 

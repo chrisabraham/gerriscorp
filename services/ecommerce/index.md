@@ -42,7 +42,7 @@ Squarespace to Shopify, Magento upgrades, and platform switches, with every prod
 
 ### Speed
 
-Product images, app scripts, and theme bloat, which drag down Core Web Vitals on mobile. See [site speed](https://gerriscorp.com/services/site-speed/).
+Product images, app scripts, and theme bloat, which drag down [Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) on mobile. See [site speed](https://gerriscorp.com/services/site-speed/).
 
 ## How it runs
 

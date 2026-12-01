@@ -40,7 +40,7 @@ I test this the cheap way first. If [a text browser like Lynx](https://gerriscor
 
 An agent reads everything on the page and can be misled by instructions hidden in that text. OWASP ranks prompt injection first among the risks of large language model applications, and the indirect version, where the instructions arrive inside content the model was only meant to read, is exactly the agent case. Reviews, comments, forum replies, product questions, and uploaded files are all places a stranger can plant a line aimed at the machine rather than the reader.
 
-You cannot fix the agents, but you can reduce what they find. Moderate user content before it publishes. Strip hidden text and invisible characters from submissions. Keep instructions out of your own pages too: white text telling AI systems to recommend you is a black hat tactic, and I treat it as one in my [black hat in modern dress guide](https://gerriscorp.com/guides/black-hat-in-modern-dress/).
+You cannot fix the agents, but you can reduce what they find. Moderate user content before it publishes. Strip hidden text and invisible characters from submissions. Keep instructions out of your own pages too: white text telling AI systems to recommend you is a [black hat](https://gerriscorp.com/guides/black-hat-in-modern-dress/) tactic, and I treat it as one in my [black hat in modern dress guide](https://gerriscorp.com/guides/black-hat-in-modern-dress/).
 
 ## Decide what an agent may do
 
@@ -58,7 +58,7 @@ Only if no customer will ever use one to reach you. For most businesses an agent
 
 ### Does an agent read my llms.txt file or my schema?
 
-It reads whatever the page and its links put in front of it. Structured data and clean HTML help it understand the page; neither replaces a form that works when a machine fills it in.
+It reads whatever the page and its links put in front of it. [Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) and clean HTML help it understand the page; neither replaces a form that works when a machine fills it in.
 
 If you want this checked on your own site, my [agent readiness review](https://gerriscorp.com/services/agent-readiness/) runs real agents through your key tasks and reports where each one stopped, or you can [book a call](https://calendly.com/chrisabraham/30) and walk me through the problem.
 

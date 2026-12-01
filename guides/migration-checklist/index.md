@@ -9,7 +9,7 @@ By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026
 Migrations lose traffic for predictable reasons: URLs that weren't mapped, redirects that weren't tested, templates that changed what crawlers see, and nobody watching afterward. This checklist covers each stage.
 
 ## Before you start
-- Record a baseline: organic sessions and conversions by landing page from analytics, and clicks, impressions, and indexed pages from Search Console. Export them, because you'll compare against them for months.
+- Record a baseline: organic sessions and conversions by landing page from analytics, and clicks, impressions, and indexed pages from [Search Console](https://christopherabraham.com/services/search-console/). Export them, because you'll compare against them for months.
 - Decide the launch window. Avoid your busiest season.
 - Make sure Search Console and Bing Webmaster Tools are verified for both the old and new sites, and that you'll keep access to the old domain if it's changing.
 
@@ -33,8 +33,8 @@ Combine every source, because each one misses something:
 ## Review the new site before launch
 - Crawl staging and compare titles, descriptions, headings, canonicals, and word counts with the old site, template by template.
 - Check that the main content is in the server's HTML, so it doesn't depend on JavaScript.
-- Check structured data, internal links, image alt text, and hreflang if you have more than one language.
-- Test Core Web Vitals on the new templates.
+- Check [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), internal links, image alt text, and [hreflang](https://gerriscorp.com/guides/hreflang/) if you have more than one language.
+- Test [Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) on the new templates.
 - Keep staging blocked from search with authentication or noindex, and write down exactly how, so it can be removed at launch.
 
 ## Launch day
@@ -65,7 +65,7 @@ Map each old site's pages to their best home on the new one, and keep every old 
 
 ### Moving to a JavaScript framework
 
-Check that the new templates render their content on the server. A migration from a traditional CMS to a client-rendered app is a common way to lose content from Google and AI crawlers. See the [JavaScript SEO guide](https://gerriscorp.com/guides/javascript-seo/).
+Check that the new templates render their content on the server. A migration from a traditional CMS to a client-rendered app is a common way to lose content from Google and [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/). See the [JavaScript SEO guide](https://gerriscorp.com/guides/javascript-seo/).
 
 ## What to expect
 

@@ -14,7 +14,7 @@ A permanent redirect from one URL to another. Search engines transfer the old UR
 **Acceptance criteria**
 The plain statements a finished change has to satisfy before anyone calls it done, written before the work starts. They turn a request into something a developer can build and a reviewer can check.
 
-**AEO (answer engine optimization)**
+**AEO ([answer engine optimization](https://gerris.ai/guides/what-is-answer-engine-optimization/))**
 Shaping content so it directly answers the questions people ask, in a form that search features and AI assistants can quote.
 
 **AGENTS.md**
@@ -110,10 +110,10 @@ The FTC's guidance on testimonials and influencer posts, 16 CFR Part 255, last r
 **Entity**
 A distinct thing that search engines and AI systems keep as its own record: a person, a business, a place, or a product, with facts and profiles attached to it. Facts that agree across a site, its listings, and its profiles are how machines stay sure which entity a page describes.
 
-**European Accessibility Act**
+**[European Accessibility Act](https://gerriscorp.com/guides/european-accessibility-act/)**
 EU Directive 2019/882, applied since June 28, 2025, requiring accessible e-commerce, banking, e-books, and other consumer services, including from sellers outside the EU. See [the EAA guide](https://gerriscorp.com/guides/european-accessibility-act/).
 
-**Faceted navigation**
+**[Faceted navigation](https://gerriscorp.com/guides/faceted-navigation/)**
 The filter links on a catalog or listing site that combine choices such as size, color, and price into new URLs. Every combination can become a page, so the crawl needs rules; see [faceted navigation SEO](https://gerriscorp.com/guides/faceted-navigation/).
 
 **Force push**
@@ -122,7 +122,7 @@ A Git push that overwrites the shared branch even when it holds commits the push
 **GA4 (Google Analytics 4)**
 Google's current analytics system, which records visits, searches, and conversions as events. It replaced Universal Analytics, and most measurement questions on a business site now start with its reports.
 
-**GEO (generative engine optimization)**
+**GEO ([generative engine optimization](https://gerris.ai/guides/what-is-generative-engine-optimization/))**
 Making a business and its content easy for AI systems to find, understand, and cite in generated answers.
 
 **Git**
@@ -131,7 +131,7 @@ The version control system almost every software team uses. It records each chan
 **GitHub Pages**
 GitHub's hosting for static websites, which serves a site straight from a repository at no charge. This site runs on it; see [a real business website for the price of a domain name](https://gerriscorp.com/guides/github-pages-website/).
 
-**Google Business Profile**
+**[Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/)**
 The free Google listing that controls how a business appears in local search results and on Google Maps: address, hours, photos, reviews, and services. See [Google Business Profile hard cases](https://gerriscorp.com/services/google-business-profile/).
 
 **Google Search Console**

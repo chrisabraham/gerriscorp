@@ -4,20 +4,20 @@
 
 # Google Search Console setup, cleanup, and indexing fixes
 
-Search Console is the closest thing to a direct line into how Google sees your site. Most businesses have it set up badly or never look at it. I set it up properly and act on what it says.
+[Search Console](https://christopherabraham.com/services/search-console/) is the closest thing to a direct line into how Google sees your site. Most businesses have it set up badly or never look at it. I set it up properly and act on what it says.
 
 ## Setup done right
 - A Domain property verified by DNS, so every subdomain and protocol is covered, plus URL-prefix properties where they help.
 - The right people with the right permission levels, and former agencies and staff removed.
 - XML sitemaps submitted and checked against what's actually indexable.
-- Bing Webmaster Tools set up as well, because Bing's index feeds Microsoft Copilot and other AI assistants. It imports directly from Search Console.
+- Bing Webmaster Tools set up as well, because Bing's index feeds Microsoft Copilot and other [AI assistants](https://gerriscorp.com/guides/ai-assistants/). It imports directly from Search Console.
 - Search Console linked to GA4 where it's useful.
 
 ## Reading the reports
 
 ### Page indexing
 
-The report that explains why pages aren't in Google: "Crawled, currently not indexed," "Discovered, currently not indexed," "Duplicate without user-selected canonical," "Alternate page with proper canonical tag," "Page with redirect," "Not found (404)," "Soft 404," and "Blocked by robots.txt." Each status has different causes and different fixes. The guide to ["Crawled, currently not indexed"](https://gerriscorp.com/guides/crawled-not-indexed/) covers the most misunderstood one.
+The report that explains why pages aren't in Google: "Crawled, currently not indexed," "Discovered, currently not indexed," "Duplicate without user-selected canonical," "Alternate page with proper [canonical tag](https://gerriscorp.com/guides/canonical-tags/)," "Page with redirect," "Not found (404)," "Soft 404," and "Blocked by robots.txt." Each status has different causes and different fixes. The guide to ["Crawled, currently not indexed"](https://gerriscorp.com/guides/crawled-not-indexed/) covers the most misunderstood one.
 
 ### Performance
 
@@ -29,7 +29,7 @@ The live test shows the HTML Google rendered for a page, which is how I prove wh
 
 ### Core Web Vitals, HTTPS, and enhancements
 
-Field speed data by URL group, security problems, and structured data errors and warnings.
+Field speed data by URL group, security problems, and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) errors and warnings.
 
 ### Crawl stats
 
@@ -37,7 +37,7 @@ Found under Settings: how often Googlebot visits, what it fetches, and how fast 
 
 ## Cleanup and fixes
 
-I turn the reports into a list of real problems, ignore the noise, and fix the causes: redirects, canonicals, thin or duplicate pages, sitemap errors, blocked resources, and soft 404s. Then I request reindexing where it's worth it and watch the reports as Google recrawls.
+I turn the reports into a list of real problems, ignore the noise, and fix the causes: redirects, canonicals, thin or [duplicate pages](https://gerris.ai/guides/how-to-audit-a-website-for-duplicate-pages/), sitemap errors, blocked resources, and soft 404s. Then I request reindexing where it's worth it and watch the reports as Google recrawls.
 
 ## Common findings
 

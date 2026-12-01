@@ -13,7 +13,7 @@ Hired as the accountable lead for an initial SEO and migration audit, working wi
 ## What the audit is finding
 - Legacy URLs and redirects from the earlier migration, including links from other sites that now point at pages that no longer exist.
 - Conflicting versions of the same domains.
-- Duplicate and conflicting structured data.
+- Duplicate and conflicting [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/).
 - Business names and addresses that differ between sites, profiles, and directories.
 - Overlapping location pages competing with each other.
 - Product-page headings and outdated template content.
@@ -21,11 +21,11 @@ Hired as the accountable lead for an initial SEO and migration audit, working wi
 
 ## The plan
 
-The real judgment here is timing. Foundation work and anything that risks volatility, including Google Business Profile category changes that can trigger reverification, happens months before the season. Seasonal pages go live and get indexed early. A change freeze covers the peak, because nobody should deploy a site change in the busiest weeks of the year. A competitive local-search baseline makes progress measurable.
+The real judgment here is timing. Foundation work and anything that risks volatility, including [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/) category changes that can trigger reverification, happens months before the season. Seasonal pages go live and get indexed early. A change freeze covers the peak, because nobody should deploy a site change in the busiest weeks of the year. A competitive local-search baseline makes progress measurable.
 
 ## Coordination
 
-I'm organizing access across several sites and Google properties, preserving the historical Search Console data, and turning a complicated account into a short sequence of actions with an owner for each.
+I'm organizing access across several sites and Google properties, preserving the historical [Search Console](https://christopherabraham.com/services/search-console/) data, and turning a complicated account into a short sequence of actions with an owner for each.
 
 ## Status
 

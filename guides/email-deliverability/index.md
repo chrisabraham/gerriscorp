@@ -10,7 +10,7 @@ Invoices disappear, proposals land in junk folders, and customers say they never
 
 ## Start with one message's headers
 
-Send a message to a Gmail address you control, open it, and choose Show original. Gmail prints three verdicts at the top: SPF, DKIM, and DMARC, each with pass or fail, and the domain each one checked. In Outlook, the same information sits in the message properties under the `Authentication-Results` header. Read it before changing anything; it tells you which of the following sections applies.
+Send a message to a Gmail address you control, open it, and choose Show original. Gmail prints three verdicts at the top: SPF, DKIM, and [DMARC](https://gerriscorp.com/guides/email-authentication/), each with pass or fail, and the domain each one checked. In Outlook, the same information sits in the message properties under the `Authentication-Results` header. Read it before changing anything; it tells you which of the following sections applies.
 
 ## Authentication failures
 

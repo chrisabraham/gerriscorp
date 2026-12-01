@@ -10,7 +10,7 @@ A content brief is a one-page instruction that settles a page's question, its an
 
 ## The question, word for word
 
-Every brief starts with one question, written the way a buyer asks it. Take the wording from Search Console queries, sales call notes, or the questions in an AI visibility question set. "How do I fix Crawled, currently not indexed" is a brief. "Indexing issues" is a topic, and a page written from a topic answers nothing in particular.
+Every brief starts with one question, written the way a buyer asks it. Take the wording from [Search Console](https://christopherabraham.com/services/search-console/) queries, sales call notes, or the questions in an AI visibility question set. "How do I fix Crawled, currently [not indexed](https://christopherabraham.com/services/indexing/)" is a brief. "Indexing issues" is a topic, and a page written from a topic answers nothing in particular.
 
 Under the question, name who asks it and what they will decide after reading. A developer deciding whether a template is at fault needs a different page from a marketing director deciding whether to hire help, even when they type the same words.
 
@@ -28,7 +28,7 @@ Mark which evidence is first-party. Data from your own client work, anonymized, 
 
 ## The sections, each one self-contained
 
-Outline the sections as questions the reader will ask next, in the order they ask them. Each section opens with its own answer and makes sense if it is the only part quoted. Google says AI Overviews and AI Mode may run several related searches across subtopics to build a response, so a section that answers a sub-question cleanly can be the passage selected for that sub-search.
+Outline the sections as questions the reader will ask next, in the order they ask them. Each section opens with its own answer and makes sense if it is the only part quoted. Google says [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and AI Mode may run several related searches across subtopics to build a response, so a section that answers a sub-question cleanly can be the passage selected for that sub-search.
 
 ## The limits
 
@@ -36,11 +36,11 @@ A brief says what the page does not cover and where that material lives instead,
 
 ## The links, title, and description
 
-List the internal links the page must carry: up to the hub page for the subject, across to the pages a reader needs next, and from two or three existing pages that should now point to this one. Draft the title and meta description in the brief, inside the site's limits, because Google often uses the description for the snippet when it describes the page better than the page's own text. Structured data, where the page uses it, must match what the visible page says; Google's AI features guidance asks for exactly that.
+List the internal links the page must carry: up to the hub page for the subject, across to the pages a reader needs next, and from two or three existing pages that should now point to this one. Draft the title and meta description in the brief, inside the site's limits, because Google often uses the description for the snippet when it describes the page better than the page's own text. [Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), where the page uses it, must match what the visible page says; Google's AI features guidance asks for exactly that.
 
 ## The review before publishing
 
-Before a page goes live, someone other than the writer checks it against the brief: the answer is in the first lines, every claim has its source, the limits held, and every link resolves. AI drafting tools speed up the writing and change none of this. Google's guidance on generative AI content judges the result by its accuracy, quality, and relevance, and so does every reader who decides whether to trust you.
+Before a page goes live, someone other than the writer checks it against the brief: the answer is in the first lines, every claim has its source, the limits held, and every link resolves. AI drafting tools speed up the writing and change none of this. Google's guidance on generative [AI content](https://christopherabraham.com/guides/ai-content-seo/) judges the result by its accuracy, quality, and relevance, and so does every reader who decides whether to trust you.
 
 ## Where I fit
 

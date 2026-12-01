@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026
 
-When someone asks ChatGPT, Claude, Gemini, Perplexity, or Google's AI Overviews about your company, the answer comes from two places: what the model learned in training, and what it finds by searching the web right then. You can influence both, and the second is where most of the action is.
+When someone asks ChatGPT, Claude, Gemini, Perplexity, or Google's [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) about your company, the answer comes from two places: what the model learned in training, and what it finds by searching the web right then. You can influence both, and the second is where most of the action is.
 
 ## Two sources of knowledge
 
@@ -26,7 +26,7 @@ Most assistants now search the web before answering questions about specific bus
 - **Perplexity** runs its own crawler, PerplexityBot, and its own index.
 - **Claude** searches the web through a search provider and fetches pages with Anthropic's crawlers.
 
-The practical lesson: being well indexed in both Google and Bing covers most of the AI landscape. Bing Webmaster Tools and IndexNow, which tells Bing and other engines about changed pages within minutes, matter more than they used to.
+The practical lesson: being well indexed in both Google and Bing covers most of the AI landscape. Bing Webmaster Tools and [IndexNow](https://gerris.ai/guides/what-is-indexnow/), which tells Bing and other engines about changed pages within minutes, matter more than they used to.
 
 ## The crawlers, and what each one is for
 | Company | Training | Search index | Fetches for a user |
@@ -36,7 +36,7 @@ The practical lesson: being well indexed in both Google and Bing covers most of 
 | Perplexity | (none listed) | PerplexityBot | Perplexity-User |
 | Google | Google-Extended (a robots.txt token) | Googlebot | Google's user-triggered fetchers |
 
-You can allow or block each in robots.txt. Blocking a training crawler keeps your future pages out of future models; blocking a search crawler keeps you out of that assistant's live answers. Google-Extended controls whether your content is used for Gemini, and it doesn't affect Google Search or AI Overviews, which follow Googlebot. Check your CDN, too: Cloudflare began blocking many AI crawlers by default on new setups in 2025, which can keep a business out of AI answers without anyone deciding that on purpose.
+You can allow or block each in robots.txt. Blocking a training crawler keeps your future pages out of future models; blocking a search crawler keeps you out of that assistant's live answers. Google-Extended controls whether your content is used for Gemini, and it doesn't affect Google Search or AI Overviews, which follow Googlebot. Check your CDN, too: Cloudflare began blocking many [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) by default on new setups in 2025, which can keep a business out of AI answers without anyone deciding that on purpose.
 
 ## What assistants favor when they write an answer
 - **Direct answers.** Pages that state the answer plainly near the top, in a sentence that still makes sense when quoted on its own.
@@ -50,9 +50,9 @@ You can allow or block each in robots.txt. Blocking a training crawler keeps you
 1. Ask the major assistants the ten questions your buyers ask, and write down the answers and the sources cited.
 2. Fix your own pages first: one clear page per service or product, with the facts stated plainly and an FAQ section with real answers.
 3. Make your facts consistent everywhere: name, description, location, founding date, leadership, services, prices where public.
-4. Add schema.org structured data for your organization, people, products, and services, matching the visible page.
+4. Add schema.org [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) for your organization, people, products, and services, matching the visible page.
 5. Check robots.txt and your CDN's bot settings for the AI crawlers you want.
-6. Submit your sitemap to Google Search Console and Bing Webmaster Tools, and turn on IndexNow.
+6. Submit your sitemap to Google [Search Console](https://christopherabraham.com/services/search-console/) and Bing Webmaster Tools, and turn on IndexNow.
 7. Consider an [llms.txt](https://gerriscorp.com/guides/glossary/#llms-txt) file. It's a proposed convention from 2024 that gives language models a plain summary of your site; adoption by AI companies is still uncertain, and it costs almost nothing.
 8. Repeat the same questions in a month and compare.
 

@@ -18,7 +18,7 @@ Search boxes and menus serve people who already know what they're looking for. A
 
 I read the site the way an indexer reads a book. Each page gets headings for the topics it treats, people and organizations it names, and the questions it answers, with subheadings where a topic splits, cross-references between synonyms, and the main discussion of each topic marked so readers go there first. The glossary collects the terms a newcomer would stumble on and defines each in a sentence or two, linking to the page that explains it in full.
 
-The index lives as structured data in your site's repository or content system, and the page is generated from it. A build check lists any new page that hasn't been indexed yet, so the index stays complete as content is added. This site carries an index and a glossary built this way, linked from the footer.
+The index lives as [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) in your site's repository or content system, and the page is generated from it. A build check lists any new page that hasn't been indexed yet, so the index stays complete as content is added. This site carries an index and a glossary built this way, linked from the footer.
 
 ## What you get
 - An A to Z index page covering every page on the site, with subheadings and cross-references.

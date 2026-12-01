@@ -22,7 +22,7 @@ The reasoning, with sources, is in my guide to [what Cloudflare's cache doesn't 
 
 ## Option two: leave WordPress
 
-A company site that changes a few times a year pays all of those costs to serve pages that hardly change. I move sites like that to static HTML on GitHub Pages behind Cloudflare: every URL kept or redirected, titles and descriptions carried over, structured data added, and rankings watched through the launch. I did the same for my own serialized novel, moving it off a broken Movable Type install with every original address intact, as described under [project rescue](https://gerriscorp.com/services/rescue/). My own sites run this way; the [colophon](https://gerriscorp.com/colophon/) shows how this one is built.
+A company site that changes a few times a year pays all of those costs to serve pages that hardly change. I move sites like that to static HTML on [GitHub Pages](https://gerris.ai/services/github-pages-websites/) behind Cloudflare: every URL kept or redirected, titles and descriptions carried over, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) added, and rankings watched through the launch. I did the same for my own serialized novel, moving it off a broken Movable Type install with every original address intact, as described under [project rescue](https://gerriscorp.com/services/rescue/). My own sites run this way; the [colophon](https://gerriscorp.com/colophon/) shows how this one is built.
 
 WordPress stays the right tool for stores, membership sites, and teams that publish daily through its editor. For those, option one is the plan.
 

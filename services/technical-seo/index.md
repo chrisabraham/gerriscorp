@@ -6,14 +6,14 @@
 
 A site lost traffic and nobody knows why. My job is to find the mechanism, prove it, and get it fixed.
 
-Technical SEO is the work that decides whether search engines and AI systems can find, render, understand, and trust your pages. It's the part of SEO I love most: on-page structure, site speed, 301 redirects, canonical tags, indexing, and Google Search Console. Most sites that underperform have a technical cause hiding in plain sight, and most of those causes leave evidence.
+Technical SEO is the work that decides whether search engines and AI systems can find, render, understand, and trust your pages. It's the part of SEO I love most: on-page structure, site speed, 301 redirects, canonical tags, indexing, and Google [Search Console](https://christopherabraham.com/services/search-console/). Most sites that underperform have a technical cause hiding in plain sight, and most of those causes leave evidence.
 
 ## When to call me
 - Organic traffic fell after a redesign, a platform change, a template update, a hosting move, or for no visible reason.
 - Search Console shows a growing pile of pages marked "Crawled, currently not indexed" or "Discovered, currently not indexed."
 - Important pages rank below thin ones, or Google picks a different URL than the one you want.
 - The site looks complete to people and nearly empty to crawlers.
-- Pages are slow on phones, or Core Web Vitals are failing.
+- Pages are slow on phones, or [Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) are failing.
 - Redirects have piled up over the years and nobody trusts them.
 
 ## What I check
@@ -24,7 +24,7 @@ What crawlers actually receive, compared with what a visitor sees. JavaScript fr
 
 ### Crawling and indexing
 
-Robots rules, XML sitemaps, canonical tags, status codes, parameters, pagination, duplicate URLs, and how Google's chosen canonical compares with yours. I read the Search Console page indexing report as a set of clues, then confirm each with URL Inspection and a crawl.
+Robots rules, XML sitemaps, canonical tags, status codes, parameters, pagination, duplicate URLs, and how Google's chosen canonical compares with yours. I read the Search Console [page indexing report](https://christopherabraham.com/guides/page-indexing-report/) as a set of clues, then confirm each with URL Inspection and a crawl.
 
 ### Redirects and broken links
 
@@ -32,7 +32,7 @@ Chains, loops, temporary redirects that should be permanent, redirects to irrele
 
 ### On-page structure
 
-Titles, meta descriptions, heading order, internal linking, image alt text, and whether each page says plainly what it's about.
+Titles, meta descriptions, heading order, [internal linking](https://christopherabraham.com/guides/internal-linking/), image alt text, and whether each page says plainly what it's about.
 
 ### Site speed and Core Web Vitals
 
@@ -61,7 +61,7 @@ I make the changes I have access to myself, in the CMS or the repository, and wo
 
 ## Tools
 
-Google Search Console, GA4, Screaming Frog, Semrush, Ahrefs, PageSpeed Insights and the Chrome UX Report, Cloudflare, browser developer tools, and the command line.
+Google Search Console, GA4, [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/), Semrush, Ahrefs, PageSpeed Insights and the Chrome UX Report, Cloudflare, browser developer tools, and the command line.
 
 ## Common questions
 

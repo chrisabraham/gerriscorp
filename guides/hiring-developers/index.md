@@ -10,7 +10,7 @@ Founders and marketing leads hire developers all the time without being able to 
 
 ## Own the accounts before you hire anyone
 
-Create a GitHub organization in your company's name, and keep the domain registrar, hosting, DNS, email, analytics, and Search Console in accounts your business controls. GitHub's organizations exist for exactly this: shared ownership with per person permissions. Developers get invited in and can be removed cleanly. The most expensive situation I see in rescue work is a business whose site lives in a former contractor's personal account.
+Create a GitHub organization in your company's name, and keep the domain registrar, hosting, DNS, email, analytics, and [Search Console](https://christopherabraham.com/services/search-console/) in accounts your business controls. GitHub's organizations exist for exactly this: shared ownership with per person permissions. Developers get invited in and can be removed cleanly. The most expensive situation I see in rescue work is a business whose site lives in a former contractor's personal account.
 
 ## Write the problem down
 
@@ -35,7 +35,7 @@ A pull request is a proposed change, shown line by line, with a description and 
 
 ## Manage the AI in the room
 
-Nearly every developer now works with AI assistants. In Stack Overflow's 2025 Developer Survey, 84 percent of respondents said they use or plan to use AI tools, yet more distrusted the accuracy of those tools (46 percent) than trusted it (33 percent). The most common frustration, cited by 66 percent, was AI solutions that are "almost right, but not quite."
+Nearly every developer now works with [AI assistants](https://gerriscorp.com/guides/ai-assistants/). In Stack Overflow's 2025 Developer Survey, 84 percent of respondents said they use or plan to use AI tools, yet more distrusted the accuracy of those tools (46 percent) than trusted it (33 percent). The most common frustration, cited by 66 percent, was AI solutions that are "almost right, but not quite."
 
 That gap is your hiring signal. The developer you want uses AI for speed and checks everything it writes: runs it, tests it, and can explain any line in their pull request. The developer to avoid pastes output they can't explain. Ask candidates to walk you through a recent change and why each part is there. If they can't, nobody can.
 
@@ -52,7 +52,7 @@ Junior developers are often quick, eager, and very good with new tools. They nee
 
 ## Where I fit
 
-I've spent decades on both sides of this table: writing Perl and PHP myself, then specifying, reviewing, and directing developers' work for clients, and now directing AI coding assistants the way a lead directs a team. I sit in on developer interviews as the technical interviewer, write the trial task and its acceptance criteria, review the pull requests, and mentor junior developers through their first months. When you need someone to own the whole picture part time, that's my [fractional technical lead](https://gerriscorp.com/services/technical-lead/) work; for specs and review alone, see [developer specs and QA](https://gerriscorp.com/services/developers/). My guide to [giving an outside expert repository access](https://gerriscorp.com/guides/repository-access/) covers the permissions side.
+I've spent decades on both sides of this table: writing Perl and PHP myself, then specifying, reviewing, and directing developers' work for clients, and now directing [AI coding assistants](https://gerriscorp.com/guides/ai-coding-assistants/) the way a lead directs a team. I sit in on developer interviews as the technical interviewer, write the trial task and its acceptance criteria, review the pull requests, and mentor junior developers through their first months. When you need someone to own the whole picture part time, that's my [fractional technical lead](https://gerriscorp.com/services/technical-lead/) work; for specs and review alone, see [developer specs and QA](https://gerriscorp.com/services/developers/). My guide to [giving an outside expert repository access](https://gerriscorp.com/guides/repository-access/) covers the permissions side.
 
 ## Want me to handle this for you?
 

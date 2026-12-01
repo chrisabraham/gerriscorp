@@ -6,17 +6,17 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 11, 2026 · Updated October 15, 2026
 
-On September 29, 2026, President Trump signed an executive order replacing "Artificial Intelligence" with "Super Intelligence" across the executive branch. Call it AI, SI, or a very fast intern; for anyone in SEO, the name matters less than what it does when you pair it with the other half of the equation: the code repository. Git plus a capable coding assistant is a real superpower. It takes you far outside the confines of being a Yoast monkey or a Screaming Frog jockey.
+On September 29, 2026, President Trump signed an executive order replacing "Artificial Intelligence" with "Super Intelligence" across the executive branch. Call it AI, SI, or a very fast intern; for anyone in SEO, the name matters less than what it does when you pair it with the other half of the equation: the code repository. Git plus a capable coding assistant is a real superpower. It takes you far outside the confines of being a Yoast monkey or a [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/) jockey.
 
 ## Half one: the repository
 
 Every serious website now lives in version control, almost always Git, which Linus Torvalds and the Linux kernel community built in 2005 after losing free use of their previous tool. Before Git, teams used CVS and then Subversion. Today the code sits on GitHub, GitLab, or Bitbucket, and every change arrives as a commit, gets proposed as a pull request, is reviewed, and can be rolled back.
 
-For SEO, that means the things you care about are files. Title patterns, canonical logic, hreflang, structured data, redirects, robots rules, sitemaps, internal linking modules, and lazy loading behavior are all written down somewhere in the repository. If you can't read it, you're guessing about it from the outside.
+For SEO, that means the things you care about are files. Title patterns, canonical logic, [hreflang](https://gerriscorp.com/guides/hreflang/), [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), redirects, robots rules, sitemaps, [internal linking](https://christopherabraham.com/guides/internal-linking/) modules, and lazy loading behavior are all written down somewhere in the repository. If you can't read it, you're guessing about it from the outside.
 
 ## Half two: super intelligence that reads code
 
-Coding assistants have moved past autocomplete. GitHub says Copilot can now answer questions about a repository, plan and make changes, run tests in a cloud environment, and review pull requests. Anthropic's Claude Code does the same from a terminal, and OpenAI Codex helps write, review, and debug code. Point one at a codebase and ask where the canonical tag comes from, and it will find the component, the function feeding it, and the edge case that breaks it, in minutes.
+Coding assistants have moved past autocomplete. GitHub says Copilot can now answer questions about a repository, plan and make changes, run tests in a cloud environment, and review pull requests. Anthropic's Claude Code does the same from a terminal, and OpenAI Codex helps write, review, and debug code. Point one at a codebase and ask where the [canonical tag](https://gerriscorp.com/guides/canonical-tags/) comes from, and it will find the component, the function feeding it, and the edge case that breaks it, in minutes.
 
 ## Why each half fails alone
 - **A repository without AI** is a wall of unfamiliar code. Most SEOs never get past the folder list, so they file a ticket and wait.

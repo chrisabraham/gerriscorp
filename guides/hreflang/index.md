@@ -46,7 +46,7 @@ Every version in the set lists every version, including itself:
 <link rel="alternate" hreflang="x-default" href="https://example.com/boots/">
 ```
 
-The same block goes on the US, UK, and Australian pages. The annotations can also live in the XML sitemap, which is easier to maintain on large sites, or in HTTP headers for files such as PDFs. Pick one method. Mixing them invites the two copies to drift apart, and a set that disagrees with itself is ignored.
+The same block goes on the US, UK, and Australian pages. The annotations can also live in the [XML sitemap](https://christopherabraham.com/guides/xml-sitemaps/), which is easier to maintain on large sites, or in HTTP headers for files such as PDFs. Pick one method. Mixing them invites the two copies to drift apart, and a set that disagrees with itself is ignored.
 
 ## The rules that void it
 - **Missing return links.** If the UK page names the US page and the US page doesn't name the UK page back, Google ignores the pair. This is the most common failure.
@@ -69,7 +69,7 @@ Bing gives hreflang less weight and looks more at the `content-language` meta ta
 
 ## Checking it
 
-Search Console retired its International Targeting report in 2022, so checking falls to crawlers. Screaming Frog and Sitebulb both validate hreflang sets, flag missing return links and non-canonical targets, and export the errors by page. After that, search from each country with a VPN or with Google's country settings and confirm the right page appears. Spot check a few sets by hand as well: open the source of each version and confirm the block of annotations is identical on every page in the set.
+[Search Console](https://christopherabraham.com/services/search-console/) retired its International Targeting report in 2022, so checking falls to crawlers. Screaming Frog and Sitebulb both validate hreflang sets, flag missing return links and non-canonical targets, and export the errors by page. After that, search from each country with a VPN or with Google's country settings and confirm the right page appears. Spot check a few sets by hand as well: open the source of each version and confirm the block of annotations is identical on every page in the set.
 
 I sort out international setups as part of [technical SEO](https://gerriscorp.com/services/technical-seo/) and [ecommerce SEO](https://gerriscorp.com/services/ecommerce/) engagements, for clients across the English-speaking world.
 

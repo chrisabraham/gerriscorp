@@ -30,7 +30,7 @@ You get a findings report, a record of every fix with the date it went live, and
 
 ## Who needs this
 
-US businesses facing ADA demand letters or wanting to avoid them, which is covered in my guide to [ADA website compliance](https://gerriscorp.com/guides/ada-website-compliance/). Companies selling to consumers in the European Union, which has enforced the European Accessibility Act since June 28, 2025, covered in my [European Accessibility Act guide](https://gerriscorp.com/guides/european-accessibility-act/). And any organization that wants more of its visitors to complete what they came to do.
+US businesses facing ADA demand letters or wanting to avoid them, which is covered in my guide to [ADA website compliance](https://gerriscorp.com/guides/ada-website-compliance/). Companies selling to consumers in the European Union, which has enforced the [European Accessibility Act](https://gerriscorp.com/guides/european-accessibility-act/) since June 28, 2025, covered in my [European Accessibility Act guide](https://gerriscorp.com/guides/european-accessibility-act/). And any organization that wants more of its visitors to complete what they came to do.
 
 ## The search dividend
 

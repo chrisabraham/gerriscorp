@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 14, 2026
 
-A citation gap is a page that AI assistants cite when they answer your buyers' questions, which names your competitors and leaves you out. Finding them is mechanical: ask the questions, collect every cited URL, sort the sources by type, and mark the ones where a competitor appears and you don't. The result is a ranked list of places to be, and it replaces guessing about which publications "AI trusts" with the actual pages it used.
+A citation gap is a page that [AI assistants](https://gerriscorp.com/guides/ai-assistants/) cite when they answer your buyers' questions, which names your competitors and leaves you out. Finding them is mechanical: ask the questions, collect every cited URL, sort the sources by type, and mark the ones where a competitor appears and you don't. The result is a ranked list of places to be, and it replaces guessing about which publications "AI trusts" with the actual pages it used.
 
 ## Collect the sources, not only the answers
 

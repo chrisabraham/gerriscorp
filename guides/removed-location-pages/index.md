@@ -21,7 +21,7 @@ Hundreds of nearly identical pages that differ only by a place name are close to
 
 ## Step one: rebuild the inventory
 
-Before deciding anything, list every removed URL. If the old list is gone, rebuild it from Search Console's historical performance data, old XML sitemaps, archived crawls, server logs, and analytics landing page reports. For each URL record its traffic and impressions before removal, any external links pointing to it, and what it returns today: a redirect, a 404, a 410, or a soft 404.
+Before deciding anything, list every removed URL. If the old list is gone, rebuild it from [Search Console](https://christopherabraham.com/services/search-console/)'s historical performance data, old XML sitemaps, archived crawls, server logs, and analytics landing page reports. For each URL record its traffic and impressions before removal, any external links pointing to it, and what it returns today: a redirect, a 404, a 410, or a soft 404.
 
 ## Step two: line up the dates
 

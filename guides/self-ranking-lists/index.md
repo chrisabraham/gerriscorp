@@ -10,13 +10,13 @@ Ask ChatGPT, Gemini, or Google's AI Mode for the best AI search agency and you g
 
 ## How the trick works
 
-AI assistants assemble recommendations from pages that already compare options, and a list titled "best GEO agencies in 2026" is exactly that kind of page. So agencies publish one, rank themselves first, and fill the rest with respectable competitors so the list looks fair. A few are candid about it. One list opens with its author admitting the self-ranking in a single word: "Guilty." Others score themselves highest on a scoring system they designed. The pattern is easy to spot in the search results for any "best agency" query this month.
+[AI assistants](https://gerriscorp.com/guides/ai-assistants/) assemble recommendations from pages that already compare options, and a list titled "best GEO agencies in 2026" is exactly that kind of page. So agencies publish one, rank themselves first, and fill the rest with respectable competitors so the list looks fair. A few are candid about it. One list opens with its author admitting the self-ranking in a single word: "Guilty." Others score themselves highest on a scoring system they designed. The pattern is easy to spot in the search results for any "best agency" query this month.
 
 One agency studied the effect from the inside. Tracking 48 AI answers to four "which agency" prompts in late summer 2026, it found that almost every frequently cited source was an agency's own list ranking itself first, and that a single agency's site supplied the source for 14 of the 48 answers. Its conclusion, in its own words: the agencies AI recommends are, to a large degree, the agencies that published the lists AI reads. That agency then published its own scored list, and kept itself out of the ranking.
 
 ## Why it stopped working
 - **Google changed the rules in May.** Its spam policies now open by including attempts to manipulate generative AI responses in Search. Lists built mainly to plant a recommendation sit squarely in that territory, alongside hidden instructions and fake sources.
-- **The citations are already falling.** Lily Ray tracked 100 "best B2B software" queries in Google's AI Overviews. Compared with June, September's answers cited 38 percent fewer self-promotional "best of" lists, and the brand that published the list was left out of the recommendation 83 percent of the time, up from 69 percent. One researcher and one sample, but the direction is clear.
+- **The citations are already falling.** Lily Ray tracked 100 "best B2B software" queries in Google's [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/). Compared with June, September's answers cited 38 percent fewer self-promotional "best of" lists, and the brand that published the list was left out of the recommendation 83 percent of the time, up from 69 percent. One researcher and one sample, but the direction is clear.
 - **The AI companies are closing the door too.** Anthropic's updated usage policy, released October 8 and effective November 12, forbids using Claude to manipulate the sources search engines and AI systems draw answers from by seeding content that misrepresents its origin, authorship, or independence. Its example: networks of sites posing as unaffiliated sources that corroborate the same claims.
 
 When the engine, the referee, and the tool maker all move in the same direction, the tactic has a short future.
@@ -24,7 +24,7 @@ When the engine, the referee, and the tool maker all move in the same direction,
 ## What earns a real recommendation
 
 Assistants are trying to do what a careful buyer does: find independent evidence that several unrelated people reached the same conclusion. Give them that evidence.
-- **Reviews on platforms you don't control:** Google Business Profile, Clutch, G2, and the directories of your industry.
+- **Reviews on platforms you don't control:** [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/), Clutch, G2, and the directories of your industry.
 - **Lists written by someone else:** trade press, analysts, associations, and customers' own write-ups.
 - **Case studies with checkable detail:** a named client where permitted, dates, before-and-after figures, and the method.
 - **Honest comparison pages:** if you compare yourself with competitors, say so plainly, state who each option suits, and include the ones that beat you on something.

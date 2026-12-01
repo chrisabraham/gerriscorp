@@ -4,7 +4,7 @@
 
 # Health-testing store: recovering after an SEO plugin outage
 
-On a WooCommerce store selling health tests, the SEO plugin was briefly switched off. Afterward, Search Console indexing, organic traffic, and referrals from AI assistants all fell. The owner isn't technical and needed someone to diagnose it, fix it, and prove the recovery.
+On a WooCommerce store selling health tests, the SEO plugin was briefly switched off. Afterward, [Search Console](https://christopherabraham.com/services/search-console/) indexing, organic traffic, and referrals from [AI assistants](https://gerriscorp.com/guides/ai-assistants/) all fell. The owner isn't technical and needed someone to diagnose it, fix it, and prove the recovery.
 
 ## My role
 
@@ -12,7 +12,7 @@ Diagnosis, fixes, and verification in three paid milestones, under a HIPAA and n
 
 ## What happens when an SEO plugin goes off
 
-On WordPress, the SEO plugin usually generates the titles, meta descriptions, canonical tags, robots directives, structured data, and XML sitemaps. Turn it off, even briefly, and crawlers can see pages without canonicals, with default titles, or with sitemaps that suddenly disappear. Turning it back on doesn't instantly undo what search engines recorded in the meantime.
+On WordPress, the SEO plugin usually generates the titles, meta descriptions, canonical tags, robots directives, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and XML sitemaps. Turn it off, even briefly, and crawlers can see pages without canonicals, with default titles, or with sitemaps that suddenly disappear. Turning it back on doesn't instantly undo what search engines recorded in the meantime.
 
 ## What I did
 - URL inspections of the priority product and information pages in Search Console.

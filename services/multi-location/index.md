@@ -4,14 +4,14 @@
 
 # Multi-location and connected businesses
 
-A parent brand with several locations. Sister companies sharing an owner, a building, or a phone number. Stores in neighboring towns competing with each other in Google. These businesses confuse search engines and AI assistants unless their identities are untangled deliberately.
+A parent brand with several locations. Sister companies sharing an owner, a building, or a phone number. Stores in neighboring towns competing with each other in Google. These businesses confuse search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) unless their identities are untangled deliberately.
 
 ## Common problems
 - Search engines can't tell the parent brand from its original location, so the wrong one shows up.
 - Location pages that repeat the same copy with a city name swapped in.
 - Google Business Profiles that link to the home page instead of the matching location page.
 - Sister businesses with conflicting names, addresses, or phone numbers across the web, or duplicate listings.
-- Structured data that describes every location as the same business, or several businesses as one.
+- [Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) that describes every location as the same business, or several businesses as one.
 - Several related sites and domains, some redirecting, some not, competing for the same searches.
 
 ## What I do
@@ -22,7 +22,7 @@ A clear map of who is who: the parent organization, each location, each sister b
 
 ### Location pages that earn their place
 
-One page per real location, with the address, hours, services, staff, directions, and local details that make it useful, linked from the matching Google Business Profile. Service-area pages where the business travels to customers, written for that area instead of cloned.
+One page per real location, with the address, hours, services, staff, directions, and local details that make it useful, linked from the matching [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/). Service-area pages where the business travels to customers, written for that area instead of cloned.
 
 ### Consistency everywhere
 
@@ -34,7 +34,7 @@ Separate content, FAQs, and structured data for each business, even when they sh
 
 ### Multi-site cleanup
 
-Old domains, duplicate sites, and inconsistent domain versions consolidated with 301 redirects, and Search Console history preserved for each property.
+Old domains, duplicate sites, and inconsistent domain versions consolidated with 301 redirects, and [Search Console](https://christopherabraham.com/services/search-console/) history preserved for each property.
 
 ### Seasonal planning
 

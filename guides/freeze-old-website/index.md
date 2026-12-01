@@ -23,7 +23,7 @@ Build the list from several sources and merge them, because each one misses some
 - **The old web root.** If the software published static files, as Movable Type did, the server's folder is a literal inventory of what it served.
 - **A crawl of the live site.** Run it before anything changes, and save the export. This also captures what each page looked like, which you'll want for comparison.
 - **The Wayback Machine.** The Internet Archive's CDX API returns every URL it has ever captured on a domain, including pages deleted years ago that other sites still link to. When I rebuilt the redirect map for a site that had lived on three platforms, this was where most of the forgotten addresses came from.
-- **Search Console and server logs.** Pages with impressions or real visits in the last year or two are the ones you can least afford to lose.
+- **[Search Console](https://christopherabraham.com/services/search-console/) and server logs.** Pages with impressions or real visits in the last year or two are the ones you can least afford to lose.
 
 Deduplicate, normalize the protocol and host, and you have the master list. Everything after this point is checked against it.
 
@@ -40,11 +40,11 @@ For the rest, decide in this order:
 ## The URLs a static host can't serve as files
 
 Some old addresses don't map onto a file at all. Watch for these:
-- **Query strings.** Addresses like `/index.php?p=123` or `/node?id=45` are a script plus a parameter. A static host serves the same file no matter what comes after the question mark, so every one of those URLs would collapse into one page. They need redirect rules that match the query string, at the host or at a CDN in front of it.
+- **Query strings.** Addresses like `/index.php?p=123` or `/node?id=45` are a script plus a parameter. A static host serves the same file no matter what comes after the question mark, so every one of those URLs would collapse into one page. They need [redirect rules](https://christopherabraham.com/guides/redirect-rules/) that match the query string, at the host or at a CDN in front of it.
 - **Script extensions.** Paths ending in `.php`, `.cgi`, or `.asp` can be written as files on some hosts but may be served with the wrong content type. Test each one, or redirect them.
 - **Feeds.** Feed readers and aggregators subscribed years ago and never updated. If the old site published RSS 1.0, RSS 2.0, and Atom at three different addresses, publish all three again, in their original formats. My novel still serves all three.
 
-Where the redirect lives matters. GitHub Pages can't send a real 301 from a list of rules; it can only serve a page with an instant meta refresh, which Google says it treats as a permanent redirect but other crawlers and tools may not. If a site needs more than a handful of true redirects, put a CDN such as Cloudflare in front and use its bulk redirect lists, or choose a static host that reads a redirects file. I compare the options in my guide to [planning 301 redirects](https://gerriscorp.com/guides/301-redirects/).
+Where the redirect lives matters. [GitHub Pages](https://gerris.ai/services/github-pages-websites/) can't send a real 301 from a list of rules; it can only serve a page with an instant meta refresh, which Google says it treats as a permanent redirect but other crawlers and tools may not. If a site needs more than a handful of true redirects, put a CDN such as Cloudflare in front and use its bulk redirect lists, or choose a static host that reads a redirects file. I compare the options in my guide to [planning 301 redirects](https://gerriscorp.com/guides/301-redirects/).
 
 ## Replace the dynamic parts, or retire them out loud
 

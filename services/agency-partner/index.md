@@ -4,7 +4,7 @@
 
 # Agency partner and white-label support
 
-Marketing, PR, and web agencies bring me in when a client needs deeper technical SEO, AI search, or developer coordination than the team has in-house. I work inside your relationship, on your terms, and your client stays yours.
+Marketing, PR, and web agencies bring me in when a client needs deeper [technical SEO](https://gerriscorp.com/services/technical-seo/), AI search, or developer coordination than the team has in-house. I work inside your relationship, on your terms, and your client stays yours.
 
 ## Why agencies call
 - A client's traffic fell and the account team can't explain it.
@@ -12,7 +12,7 @@ Marketing, PR, and web agencies bring me in when a client needs deeper technical
 - A client asks about AI search, llms.txt, or why ChatGPT gets their business wrong.
 - The agency sold SEO and needs someone who can actually implement the technical parts.
 - A client's developer needs precise specs rather than a slide deck.
-- A Google Business Profile is suspended and the client is panicking.
+- A [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/) is suspended and the client is panicking.
 
 ## How I work with agencies
 - **Your relationship, your brand.** I can work white-label, as a named specialist on your team, or as a referral partner, whichever suits the client.

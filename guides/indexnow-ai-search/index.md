@@ -10,7 +10,7 @@ A website can publish excellent advice and still have a poor release process. Th
 
 ## Assign a separate job to each part of the system
 
-A sitemap describes the site's intended public inventory. Internal links give visitors and crawlers routes through it. An RSS feed distributes articles to subscribers and other publishing systems. IndexNow sends change notifications to participating engines. None of these substitutes for a page that explains something accurately.
+A sitemap describes the site's intended public inventory. Internal links give visitors and crawlers routes through it. An RSS feed distributes articles to subscribers and other publishing systems. [IndexNow](https://gerris.ai/guides/what-is-indexnow/) sends change notifications to participating engines. None of these substitutes for a page that explains something accurately.
 
 The distinctions matter when a stakeholder asks whether a guide has been “submitted to AI.” There is no single submission step that covers every assistant. Search products can retrieve information through different providers and their own crawlers. IndexNow can support freshness in participating indexes, but it is not a pipeline into every language model.
 
@@ -18,7 +18,7 @@ I would name the checkpoints in a release record: committed, built, deployed, pu
 
 ## Prepare the page before setting up notifications
 
-Choose a permanent address and connect it to the right guide category. Confirm the title describes the question, the introduction supplies an answer, and the author's identity is clear. Check the visible content against the structured data. If a comparison uses numbers, publish the assumptions and the date of the comparison.
+Choose a permanent address and connect it to the right guide category. Confirm the title describes the question, the introduction supplies an answer, and the author's identity is clear. Check the visible content against the [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/). If a comparison uses numbers, publish the assumptions and the date of the comparison.
 
 Then request the public address directly. It should return the expected page without requiring an editor session. Inspect the canonical and indexing controls, and test important images and downloadable resources. Compare the raw HTML with the rendered page when JavaScript is involved. My [JavaScript visibility guide](https://gerriscorp.com/guides/javascript-seo/) provides a focused diagnostic sequence.
 
@@ -30,7 +30,7 @@ The protocol verifies control of a host through a key file. Publish that file wh
 
 Send notifications for meaningful additions, revisions, or removals. The documentation permits batches of up to 10,000 URLs, but a normal editorial release rarely needs that many. A deployment that changes only a decorative detail does not justify repeatedly announcing the entire archive.
 
-For a static site, the sequence I would implement is:
+For a [static site](https://christopherabraham.com/services/static-sites/), the sequence I would implement is:
 1. Build the source and validate the generated HTML, sitemap, and feeds.
 2. Publish the approved commit to the production host.
 3. Wait until the changed public pages match the intended release.
@@ -45,7 +45,7 @@ Verify the business domain in Bing Webmaster Tools and review its sitemap and UR
 
 A submission report and an index report answer different questions. If a URL was notified but remains unavailable in search, examine the content, access rules, canonical choice, and engine feedback. Repeated submissions do not fix an incorrect canonical or a page that needs authentication.
 
-I would also retain the existing Google Search Console routine. IndexNow's participant list does not currently include Google. Use the site's Google reports to assess Google discovery and indexing rather than infer success from a Bing notification.
+I would also retain the existing Google [Search Console](https://christopherabraham.com/services/search-console/) routine. IndexNow's participant list does not currently include Google. Use the site's Google reports to assess Google discovery and indexing rather than infer success from a Bing notification.
 
 ## Give the Guides a feed that another site can actually use
 

@@ -38,7 +38,7 @@ WordPress's own hardening guide, in the Advanced Administration Handbook, covers
 
 Caching removes the speed problem and most of the load. It leaves the upkeep: updates every week, plugin audits, backup checks, and an eye on login attempts. That is the standing cost of running WordPress, and for stores, membership sites, and newsrooms it's worth paying.
 
-For a company site that changes a few times a year, it often isn't. A static site has no login page, no database, and no plugins, so the whole list above disappears. I covered that trade in [WordPress care: caching, hardening, or a static move](https://gerriscorp.com/services/wordpress-care/). For the Cloudflare settings that affect search engines and AI crawlers, see [Cloudflare settings that help or hurt SEO and AI crawlers](https://gerriscorp.com/guides/cloudflare-seo/).
+For a company site that changes a few times a year, it often isn't. A [static site](https://christopherabraham.com/services/static-sites/) has no login page, no database, and no plugins, so the whole list above disappears. I covered that trade in [WordPress care: caching, hardening, or a static move](https://gerriscorp.com/services/wordpress-care/). For the Cloudflare settings that affect search engines and [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/), see [Cloudflare settings that help or hurt SEO and AI crawlers](https://gerriscorp.com/guides/cloudflare-seo/).
 
 ## Want me to handle this for you?
 

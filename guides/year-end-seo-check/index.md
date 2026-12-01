@@ -10,7 +10,7 @@ December is quiet for a lot of websites, which makes it the right time to find t
 
 ## 1. Indexing: is Google seeing what you think it is?
 
-Open Search Console's Page indexing report and compare the number of indexed pages with the number of pages you actually want in search. A sudden rise in excluded pages, or important pages listed as crawled but not indexed, deserves a closer look. Spot check five of your most valuable pages with URL Inspection to confirm they're indexed and that Google chose the canonical you intended.
+Open [Search Console](https://christopherabraham.com/services/search-console/)'s [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) and compare the number of indexed pages with the number of pages you actually want in search. A sudden rise in excluded pages, or important pages listed as [crawled but not indexed](https://gerriscorp.com/guides/crawled-not-indexed/), deserves a closer look. Spot check five of your most valuable pages with URL Inspection to confirm they're indexed and that Google chose the canonical you intended.
 
 ## 2. Sitemaps: current and clean
 
@@ -30,7 +30,7 @@ If you redesigned, renamed, or retired pages this year, crawl your old URLs and 
 
 ## 6. Speed and stability
 
-Look at the Core Web Vitals report for pages that slipped from good to needs improvement. The cause is often something added during the year: a chat widget, a new tracking script, or oversized images on a new template.
+Look at the [Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) report for pages that slipped from good to needs improvement. The cause is often something added during the year: a chat widget, a new tracking script, or oversized images on a new template.
 
 ## 7. Listings and holiday hours
 
@@ -42,7 +42,7 @@ Ask ChatGPT, Gemini, Claude, Perplexity, and Google's AI Overviews the questions
 
 ## 9. Structured data
 
-Run your key page types through a schema validator. Prices, hours, addresses, and people who left the company are the facts that go stale in structured data first.
+Run your key page types through a schema validator. Prices, hours, addresses, and people who left the company are the facts that go stale in [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) first.
 
 ## 10. Access and ownership
 

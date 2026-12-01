@@ -30,7 +30,7 @@ For reports summarized by day, retain that reporting granularity. Do not place a
 
 Collect the deployment history, content publication records, DNS and proxy changes, relevant application logs, monitoring alerts, and dated support messages. Ask vendors for their change records when those records are needed to evaluate a theory. A lack of access is an investigation gap, not evidence that nothing changed.
 
-Use Search Console for the search observations it actually supplies. Google's [Search Console introduction](https://developers.google.com/search/docs/monitor-debug/search-console-start) explains its crawl, indexing, and performance reports. Those reports can inform an incident timeline, but they are not a second by second deployment monitor.
+Use [Search Console](https://christopherabraham.com/services/search-console/) for the search observations it actually supplies. Google's [Search Console introduction](https://developers.google.com/search/docs/monitor-debug/search-console-start) explains its crawl, indexing, and performance reports. Those reports can inform an incident timeline, but they are not a second by second deployment monitor.
 
 Capture the response status, important headers, and visible behavior for selected production URLs. Where caching is involved, record what the public visitor received and what environment was tested. A correct preview page does not establish a correct public response.
 

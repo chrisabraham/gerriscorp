@@ -18,7 +18,7 @@ Google's documentation names faceted navigation as the most common cause of craw
 
 Google says crawl budget is a concern mainly for sites with more than a million unique pages that change weekly, or more than ten thousand pages that change daily. Smaller sites rarely need to think about it. The signs that a site has crossed the line:
 - New products take weeks to appear in Google.
-- Search Console's Page indexing report shows a large and growing count of "Discovered, currently not indexed."
+- [Search Console](https://christopherabraham.com/services/search-console/)'s [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) shows a large and growing count of "Discovered, currently not indexed."
 - Crawl stats show most of Googlebot's requests going to parameter URLs.
 - Server logs show Googlebot fetching filter combinations far more often than product pages.
 

@@ -4,11 +4,11 @@
 
 # Your customers meet an AI answer before they meet you. I help you check whether it names you.
 
-By August 2026, Google's AI Overviews appeared on 88% of the 400 US commercial keywords in Semrush's tracking set, nearly double their coverage a year before, as [Search Engine Land reported](https://searchengineland.com/google-ai-overviews-nearly-double-commercial-keywords-498078). Gerris audits how your business appears in AI answers, fixes what the machines get wrong, and measures the result every month, in writing.
+By August 2026, Google's [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) appeared on 88% of the 400 US commercial keywords in Semrush's tracking set, nearly double their coverage a year before, as [Search Engine Land reported](https://searchengineland.com/google-ai-overviews-nearly-double-commercial-keywords-498078). Gerris audits how your business appears in AI answers, fixes what the machines get wrong, and measures the result every month, in writing.
 
 ## Why this, why now
 
-Search results used to be ten links and a choice. Today the top of the page is a written answer, produced by AI systems that assemble it from your website, your Google Business Profile, your directory listings, and whatever else they can verify about you. When those sources disagree, the AI goes with the version it can corroborate, which is often the competitor whose facts line up.
+Search results used to be ten links and a choice. Today the top of the page is a written answer, produced by AI systems that assemble it from your website, your [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/), your directory listings, and whatever else they can verify about you. When those sources disagree, the AI goes with the version it can corroborate, which is often the competitor whose facts line up.
 
 Review searches, the "best" and "which one" queries buyers type, moved furthest in that tracking. The answer on top is now the first impression, the shortlist, and often the decision.
 
@@ -16,7 +16,7 @@ Review searches, the "best" and "which one" queries buyers type, moved furthest 
 
 ### 1. AI Visibility Audit: $750 flat
 
-I test how your business appears across Google AI Overviews, ChatGPT, Perplexity, and Gemini for the searches that bring you revenue. I document what the AI answers say about you, where you are missing, and where a competitor is being named instead. I check your entity and name-address-phone consistency across your site, your Google Business Profile, and your directory listings. The audit also reads the three settings that decide whether your pages may appear in the AI answers at all: the Search generative AI setting in Search Console, the Google-Extended posture in robots.txt, and the snippet settings on your money pages, together with the index state of the pages that matter. A problem that lives in a setting gets named as a settings problem, not sold back to you as a content project. The deliverable is a written report with every fix in priority order.
+I test how your business appears across Google AI Overviews, ChatGPT, Perplexity, and Gemini for the searches that bring you revenue. I document what the AI answers say about you, where you are missing, and where a competitor is being named instead. I check your entity and name-address-phone consistency across your site, your Google Business Profile, and your directory listings. The audit also reads the three settings that decide whether your pages may appear in the AI answers at all: the Search [generative AI setting](https://gerris.ai/guides/search-generative-ai-setting/) in [Search Console](https://christopherabraham.com/services/search-console/), the Google-Extended posture in robots.txt, and the snippet settings on your money pages, together with the index state of the pages that matter. A problem that lives in a setting gets named as a settings problem, not sold back to you as a content project. The deliverable is a written report with every fix in priority order.
 
 ### 2. The Claim Sprint
 - Technical foundation: full crawl, Search Console review, titles and metas, broken links and redirects

@@ -15,9 +15,9 @@ Every migration changes something search engines rely on: URLs, templates, inter
 - **Redesigns:** the same URLs with new templates, which can still change rendering, headings, internal links, and speed.
 
 ## Before launch
-- An inventory of every URL that matters, built from a crawl, the XML sitemaps, Search Console, analytics, and backlink data, so pages with traffic or links can't slip through.
-- A 301 redirect map from every old URL to its closest new equivalent, and deliberate decisions about pages you're retiring.
-- A review of the new templates on staging: titles, canonicals, headings, structured data, internal links, and content crawlers can read without running JavaScript.
+- An inventory of every URL that matters, built from a crawl, the XML sitemaps, [Search Console](https://christopherabraham.com/services/search-console/), analytics, and backlink data, so pages with traffic or links can't slip through.
+- A [301 redirect](https://gerriscorp.com/guides/301-redirects/) map from every old URL to its closest new equivalent, and deliberate decisions about pages you're retiring.
+- A review of the new templates on staging: titles, canonicals, headings, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), internal links, and content crawlers can read without running JavaScript.
 - A plan for analytics, Search Console, sitemaps, and robots rules on launch day.
 
 ## At launch
@@ -28,11 +28,11 @@ Every migration changes something search engines rely on: URLs, templates, inter
 
 ## After launch
 
-I watch crawl stats, the page indexing report, 404s, and organic landing pages for the weeks Google needs to process the move, and fix gaps as they appear. If the launch already happened and something went wrong, I reconcile old and new URLs, find orphaned pages and broken media, repair redirect gaps, and track down what changed. I'm useful when the marketing team, the developer, the host, and the owner each hold part of the answer.
+I watch crawl stats, the [page indexing report](https://christopherabraham.com/guides/page-indexing-report/), 404s, and organic landing pages for the weeks Google needs to process the move, and fix gaps as they appear. If the launch already happened and something went wrong, I reconcile old and new URLs, find orphaned pages and broken media, repair redirect gaps, and track down what changed. I'm useful when the marketing team, the developer, the host, and the owner each hold part of the answer.
 
 ## Platforms
 
-WordPress, Umbraco, Wix, Squarespace, Shopify, Magento, Netlify, GitHub Pages, Jekyll, and hand-built static sites, including a WordPress to Netlify migration and a Movable Type to GitHub Pages move.
+WordPress, Umbraco, Wix, Squarespace, Shopify, Magento, Netlify, [GitHub Pages](https://gerris.ai/services/github-pages-websites/), Jekyll, and hand-built static sites, including a WordPress to Netlify migration and a Movable Type to GitHub Pages move.
 
 ## Common questions
 

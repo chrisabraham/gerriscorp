@@ -34,7 +34,7 @@ With that in place, Write access becomes safe: the consultant can create branche
 
 ## Use deploy previews to see each change before merge
 
-Netlify builds a Deploy Preview for pull requests in a connected GitHub, GitLab, Bitbucket, or Azure DevOps repository, and Vercel creates a preview deployment for every push to a non-production branch and every pull request. Each preview gets its own URL. Your team can click through the change, and I can check what a crawler will see on it: titles, canonicals, structured data, status codes, and rendered content. Netlify adds an `X-Robots-Tag: noindex` header to its previews, which asks search engines to leave them out of results. For anything sensitive, Netlify recommends password protection on top.
+Netlify builds a Deploy Preview for pull requests in a connected GitHub, GitLab, Bitbucket, or Azure DevOps repository, and Vercel creates a preview deployment for every push to a non-production branch and every pull request. Each preview gets its own URL. Your team can click through the change, and I can check what a crawler will see on it: titles, canonicals, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), status codes, and rendered content. Netlify adds an `X-Robots-Tag: noindex` header to its previews, which asks search engines to leave them out of results. For anything sensitive, Netlify recommends password protection on top.
 
 ## Keep secrets out of the repository
 
@@ -46,7 +46,7 @@ An SEO needs no production credentials to do this work. If someone asks for them
 
 ## The CMS only option
 
-Some teams can't open the codebase, for contractual or security reasons. That still leaves plenty of room. Give the consultant an editor role in the CMS for content, titles, and descriptions, Search Console access, and the preview URLs. They write tickets with the evidence and the acceptance criteria, and your developer makes the code changes. It's slower, and it works.
+Some teams can't open the codebase, for contractual or security reasons. That still leaves plenty of room. Give the consultant an editor role in the CMS for content, titles, and descriptions, [Search Console](https://christopherabraham.com/services/search-console/) access, and the preview URLs. They write tickets with the evidence and the acceptance criteria, and your developer makes the code changes. It's slower, and it works.
 
 ## Remove access when the engagement ends
 

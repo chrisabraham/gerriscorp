@@ -47,7 +47,7 @@ When the developer says it's done, I check, against the acceptance criteria, on 
 
 ## In your repository
 
-I work in GitHub repositories through branches and pull requests, and I've made metadata changes directly in React and TypeScript codebases under review. I use AI coding assistants to search a codebase alongside crawl evidence, which finds the file responsible for a problem in minutes instead of days.
+I work in GitHub repositories through branches and pull requests, and I've made metadata changes directly in React and TypeScript codebases under review. I use [AI coding assistants](https://gerriscorp.com/guides/ai-coding-assistants/) to search a codebase alongside crawl evidence, which finds the file responsible for a problem in minutes instead of days.
 
 ## Fractional SEO and AI search lead
 

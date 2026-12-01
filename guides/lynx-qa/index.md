@@ -79,7 +79,7 @@ Text dumps are easy to share, and they make strong evidence in a developer ticke
 Plenty of teams can't or won't install command-line tools. These get most of the way there:
 - [Lynx Viewer](https://www.delorie.com/web/lynxview.html), a free web service that renders a public URL much as Lynx would.
 - [SEO Browser](https://www.seo-browser.com/), which places the browser's version of a page beside a crawler's and highlights what JavaScript added.
-- The [Rich Results Test](https://search.google.com/test/rich-results) and Search Console's URL Inspection, which both show the HTML Google rendered.
+- The [Rich Results Test](https://search.google.com/test/rich-results) and [Search Console](https://christopherabraham.com/services/search-console/)'s URL Inspection, which both show the HTML Google rendered.
 - The [Web Developer extension](https://chrispederick.com/work/web-developer/) for Chrome and Firefox, which turns off CSS and JavaScript with a click.
 - Accessibility checkers and screen readers: [WAVE](https://wave.webaim.org/) offers a no-styles view, and [NVDA](https://www.nvaccess.org/) or Apple's VoiceOver read a page in the same top-to-bottom order Lynx displays. An accessibility auditor will usually run some version of this test anyway.
 

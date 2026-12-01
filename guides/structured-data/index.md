@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 6, 2026
 
-Structured data is a machine-readable description of what a page is about: this is a product with this price, this is a business at this address, this article was written by this person. It can earn enhanced listings in Google, and it helps every system that reads the page, including AI assistants, understand the facts without guessing.
+[Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) is a machine-readable description of what a page is about: this is a product with this price, this is a business at this address, this article was written by this person. It can earn enhanced listings in Google, and it helps every system that reads the page, including AI assistants, understand the facts without guessing.
 
 ## The format
 
@@ -46,7 +46,7 @@ A retired rich result doesn't make the markup useless. FAQPage markup no longer 
 ## Build a connected graph
 
 The strongest pattern is one graph per page, where each thing has an `@id` and refers to the others by it. The WebSite is published by the Organization. The Organization is founded by the Person. The Article is written by the Person and is about the Service. Every page on this site carries a graph like that, built from one template, so the facts never contradict each other.
-- **sameAs** links an entity to its profiles elsewhere: a Wikipedia article, Wikidata, a professional profile, a Google Business Profile. Those links are how systems confirm identity.
+- **sameAs** links an entity to its profiles elsewhere: a Wikipedia article, Wikidata, a professional profile, a [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/). Those links are how systems confirm identity.
 - **Stable identifiers.** Use the same `@id` for the same entity on every page.
 - **The same facts everywhere.** Name, address, phone, founding date, and founder should match the visible page, the business profile, and the directories.
 
@@ -58,7 +58,7 @@ The strongest pattern is one graph per page, where each thing has an `@id` and r
 ## How to validate it
 - **Google's Rich Results Test** shows which rich results a page is eligible for and flags missing required properties.
 - **The Schema Markup Validator** at validator.schema.org checks any schema.org markup against the full vocabulary, including types Google ignores.
-- **Search Console** lists each detected rich result type under Enhancements, with valid and invalid counts across the site and alerts when a template breaks.
+- **[Search Console](https://christopherabraham.com/services/search-console/)** lists each detected rich result type under Enhancements, with valid and invalid counts across the site and alerts when a template breaks.
 
 ## Questions about structured data
 

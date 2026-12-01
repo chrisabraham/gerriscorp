@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 24, 2026
 
-If you run a local business, your Google Business Profile is the listing that shows your hours, your phone number, your reviews, and your spot on the map when a customer searches nearby. Google is now testing a rebuilt set of performance reports for that listing: five new sections that tell you far more than the old strip of numbers did. I wrote about the news on [my weblog](https://chrisabraham.net/2026/10/google-rebuilds-the-scoreboard.html) the day it broke. This guide is the owner version: what each section means, how to read the numbers without fooling yourself, and what to do about them each month.
+If you run a local business, your [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/) is the listing that shows your hours, your phone number, your reviews, and your spot on the map when a customer searches nearby. Google is now testing a rebuilt set of performance reports for that listing: five new sections that tell you far more than the old strip of numbers did. I wrote about the news on [my weblog](https://chrisabraham.net/2026/10/google-rebuilds-the-scoreboard.html) the day it broke. This guide is the owner version: what each section means, how to read the numbers without fooling yourself, and what to do about them each month.
 
 ## What Google is changing
 

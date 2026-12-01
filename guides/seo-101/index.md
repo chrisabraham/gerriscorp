@@ -45,7 +45,7 @@ Alt text is the written description of an image, read aloud by screen readers an
 
 ## Principle 7: make it fast and stable
 
-Google's Core Web Vitals measure three things: how fast the main content appears (Largest Contentful Paint, good under 2.5 seconds), how quickly the page responds to a tap or click (Interaction to Next Paint, good under 200 milliseconds), and whether the layout jumps around while loading (Cumulative Layout Shift, good under 0.1). Compress and correctly size images, load fewer scripts, and give images width and height so the page doesn't shift. Test any page free in PageSpeed Insights. For the details, see my [Core Web Vitals guide](https://gerriscorp.com/guides/core-web-vitals/).
+Google's [Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) measure three things: how fast the main content appears (Largest Contentful Paint, good under 2.5 seconds), how quickly the page responds to a tap or click (Interaction to Next Paint, good under 200 milliseconds), and whether the layout jumps around while loading (Cumulative Layout Shift, good under 0.1). Compress and correctly size images, load fewer scripts, and give images width and height so the page doesn't shift. Test any page free in PageSpeed Insights. For the details, see my [Core Web Vitals guide](https://gerriscorp.com/guides/core-web-vitals/).
 
 ## Principle 8: build it so everyone can use it
 
@@ -57,14 +57,14 @@ For almost every site, I recommend running DNS and caching through [Cloudflare](
 
 ## Principle 9: open the door for crawlers
 - Keep [robots.txt](https://gerriscorp.com/guides/robots-txt/) from blocking pages you want found.
-- Publish an XML sitemap listing your important pages, and submit it in Google Search Console. Then open Bing Webmaster Tools and use its import option to copy every verified site and sitemap over from Search Console in a few clicks. Both tools are free, and I check both regularly to make sure the sitemaps are read without errors.
+- Publish an [XML sitemap](https://christopherabraham.com/guides/xml-sitemaps/) listing your important pages, and submit it in Google [Search Console](https://christopherabraham.com/services/search-console/). Then open Bing Webmaster Tools and use its import option to copy every verified site and sitemap over from Search Console in a few clicks. Both tools are free, and I check both regularly to make sure the sitemaps are read without errors.
 - Turn on IndexNow, through Cloudflare, your SEO plugin, or your platform, so Bing and other participating engines hear about new and changed pages right away.
 - Use HTTPS everywhere, and pick one version of the domain, with or without www, and redirect the other to it.
 - Add [structured data](https://gerriscorp.com/guides/structured-data/) that matches what the page visibly says.
 
 ## Principle 10: stay white hat
 
-Every shortcut on this list has hurt real businesses, some permanently: buying links, keyword stuffing, hidden text, pages written only to rank, mass AI content nobody reviewed, fake reviews, and fake authors. The search engines publish their spam policies openly. Read them once, and you'll recognize the pitches in your inbox for what they are.
+Every shortcut on this list has hurt real businesses, some permanently: buying links, keyword stuffing, hidden text, pages written only to rank, mass [AI content](https://christopherabraham.com/guides/ai-content-seo/) nobody reviewed, fake reviews, and fake authors. The search engines publish their spam policies openly. Read them once, and you'll recognize the pitches in your inbox for what they are.
 
 ## Your first week
 1. Verify the site in Google Search Console and Bing Webmaster Tools, and submit the sitemap.
@@ -72,7 +72,7 @@ Every shortcut on this list has hurt real businesses, some permanently: buying l
 3. Replace every "read more" and "click here" with descriptive link text.
 4. Add alt text to every meaningful image.
 5. Run your home page and one inner page through PageSpeed Insights, and fix the largest problem it names.
-6. Ask three happy customers for reviews on your Google Business Profile.
+6. Ask three happy customers for reviews on your [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/).
 
 ## Further reading
 - [Google's SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)

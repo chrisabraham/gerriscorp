@@ -12,7 +12,7 @@ Your reputation is whatever comes up when someone searches your name, and increa
 
 ### Audit the record
 
-A full picture of what search engines and the major AI assistants say about you or your company, across names, spellings, and related searches, with the sources behind each result and answer.
+A full picture of what search engines and the major [AI assistants](https://gerriscorp.com/guides/ai-assistants/) say about you or your company, across names, spellings, and related searches, with the sources behind each result and answer.
 
 ### Remove what shouldn't be public
 
@@ -20,7 +20,7 @@ Personal information removed from data broker and people-search sites, removal r
 
 ### Strengthen what's accurate
 
-Pages you control, consistent facts across them, and structured data that tells search engines and AI systems who you are. Strong, accurate pages are what push weaker or outdated results down.
+Pages you control, consistent facts across them, and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) that tells search engines and AI systems who you are. Strong, accurate pages are what push weaker or outdated results down.
 
 ### Correct AI answers
 
@@ -36,7 +36,7 @@ This work plugs into security, legal, and family office teams, and the disciplin
 
 ## Background
 
-I've done this work for more than twenty years, starting at New Media Strategies, where online reputation management grew up as a practice, and including high-end reputation and executive privacy work at Reputation.com.
+I've done this work for more than twenty years, starting at New Media Strategies, where online [reputation management](https://christopherabraham.com/guides/who-wrote-your-reputation/) grew up as a practice, and including high-end reputation and executive privacy work at Reputation.com.
 
 ## Common questions
 

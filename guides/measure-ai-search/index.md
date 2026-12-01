@@ -36,7 +36,7 @@ For links you control in a campaign, consistent tagging can help attribution. Yo
 
 ## Keep Google's reporting distinct
 
-Google documents traffic from its AI search features within the Search Console Performance report's Web search type. That aggregate is not a dedicated citation inventory. Do not label a change in all Google impressions as a measured change in AI citations.
+Google documents traffic from its AI search features within the [Search Console](https://christopherabraham.com/services/search-console/) Performance report's Web search type. That aggregate is not a dedicated citation inventory. Do not label a change in all Google impressions as a measured change in [AI citations](https://gerris.ai/guides/how-to-write-content-for-ai-citations/).
 
 Search Console also carries a Generative AI performance report, the first-party count of how your content surfaces in Google's generative AI features. File it beside the answer log below, on the same cycle. The report counts appearances; the log records what the answers actually said. Where the two disagree, the disagreement is the finding, and it is worth more than either number alone.
 

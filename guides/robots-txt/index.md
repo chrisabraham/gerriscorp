@@ -35,7 +35,7 @@ Google ignores `Crawl-delay`; Bing honors it. Google also stopped supporting `No
 
 ## Blocking crawling is different from blocking indexing
 
-This is the most expensive misunderstanding. Disallow stops a crawler from fetching a page. It doesn't stop the URL from being indexed. If other pages link to a blocked URL, Google can index the address alone, with no content, and Search Console reports it as "Indexed, though blocked by robots.txt."
+This is the most expensive misunderstanding. Disallow stops a crawler from fetching a page. It doesn't stop the URL from being indexed. If other pages link to a blocked URL, Google can index the address alone, with no content, and [Search Console](https://christopherabraham.com/services/search-console/) reports it as "Indexed, though blocked by robots.txt."
 
 To keep a page out of results, let it be crawled and give it a `noindex` robots meta tag or an `X-Robots-Tag: noindex` header. Google has to fetch the page to see that instruction, so a page that's both disallowed and noindexed stays in the index, because the noindex is never read. For content that must stay private, use a login. robots.txt is public, and listing secret paths in it advertises them.
 
@@ -50,7 +50,7 @@ A server or firewall that errors only on robots.txt can quietly stop all crawlin
 
 Each AI company publishes the user agents it uses, and each honors robots.txt. They split into crawlers that gather training data, such as GPTBot, ClaudeBot, and CCBot, and crawlers that fetch pages for live answers, such as OAI-SearchBot, Claude-SearchBot, and PerplexityBot. Google-Extended and Applebot-Extended are tokens rather than separate crawlers: they control whether content fetched by Googlebot and Applebot may be used for AI models, and blocking them leaves ordinary search crawling alone. The [AI assistants guide](https://gerriscorp.com/guides/ai-assistants/) lists which crawler feeds which product.
 
-This site lets every AI crawler read everything, and keeps the Markdown copies of its pages out of traditional search engines, so they never compete with the HTML pages. Because a crawler follows only its own group, naming the search engines in one group and the AI crawlers in another gives each its own rules:
+This site lets every AI crawler read everything, and keeps the Markdown copies of its pages out of traditional search engines, so they never compete with the HTML pages. Because a crawler follows only its own group, naming the search engines in one group and the [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) in another gives each its own rules:
 
 ```
 User-agent: Googlebot
@@ -72,7 +72,7 @@ Allow: /
 
 ## Testing changes
 
-Search Console's robots.txt report shows the version Google last fetched, when it fetched it, and any parsing errors. Before changing a live file, test the proposed rules against a list of important URLs with a parser that follows Google's rules, such as Google's open-source robots.txt library or a crawler like Screaming Frog with a custom robots.txt. Then confirm the change in Search Console after Google picks it up.
+Search Console's robots.txt report shows the version Google last fetched, when it fetched it, and any parsing errors. Before changing a live file, test the proposed rules against a list of important URLs with a parser that follows Google's rules, such as Google's open-source robots.txt library or a crawler like [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/) with a custom robots.txt. Then confirm the change in Search Console after Google picks it up.
 
 robots.txt is part of every [crawler visibility audit](https://gerriscorp.com/services/crawler-visibility/) and every [technical SEO](https://gerriscorp.com/services/technical-seo/) engagement I run.
 

@@ -9,9 +9,9 @@ A continuing pair of experienced hands for businesses that need steady improveme
 Websites drift. Plugins update, pages get added in a hurry, a developer changes a template, a redirect breaks, Google changes how it treats something. Ongoing support means somebody is watching, fixing, and improving every month, without the overhead of a large agency retainer.
 
 ## What it covers
-- Technical SEO fixes and Search Console monitoring, with problems caught before they cost traffic.
-- Writing, editing, and publishing pages in your CMS, with titles, descriptions, internal links, and structured data.
-- Site speed and Cloudflare upkeep.
+- [Technical SEO](https://gerriscorp.com/services/technical-seo/) fixes and [Search Console](https://christopherabraham.com/services/search-console/) monitoring, with problems caught before they cost traffic.
+- Writing, editing, and publishing pages in your CMS, with titles, descriptions, internal links, and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/).
+- [Site speed](https://christopherabraham.com/services/site-speed/) and Cloudflare upkeep.
 - AI search checks: a recurring look at what the major assistants say about you.
 - Troubleshooting when something breaks or traffic moves.
 - Coordinating with your developers, host, and marketing team.

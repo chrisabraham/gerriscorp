@@ -8,7 +8,7 @@ A clinical practice moved its website from WordPress on managed hosting to a new
 
 ## My role
 
-Technical SEO, migration oversight, and investigation, in coordination with the practice and its developer.
+[Technical SEO](https://gerriscorp.com/services/technical-seo/), migration oversight, and investigation, in coordination with the practice and its developer.
 
 ## What I did
 
@@ -24,7 +24,7 @@ I combined crawls and exports with a read-only, AI-assisted analysis of the Next
 
 ### A conservative disavow
 
-I reviewed the backlink profile and prepared a replacement disavow file that removed genuinely toxic domains while keeping legitimate ones, because disavowing good links does real harm.
+I reviewed the backlink profile and prepared a replacement [disavow](https://christopherabraham.com/guides/disavow-links/) file that removed genuinely toxic domains while keeping legitimate ones, because disavowing good links does real harm.
 
 ### After launch
 

@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 6, 2026
 
-Making a website accessible is the right thing to do, and it's also cheap insurance. Most of the legal exposure comes from a short list of common, fixable failures. Fix those, document what you did, and you'll also get a faster, clearer, better-ranking site that AI assistants understand. No badges, no widgets, and no press release required.
+Making a website accessible is the right thing to do, and it's also cheap insurance. Most of the legal exposure comes from a short list of common, fixable failures. Fix those, document what you did, and you'll also get a faster, clearer, better-ranking site that [AI assistants](https://gerriscorp.com/guides/ai-assistants/) understand. No badges, no widgets, and no press release required.
 
 A note before the details: this is a practitioner's guide, not legal advice. If you've received a demand letter, call a lawyer first.
 

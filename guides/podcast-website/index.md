@@ -11,14 +11,14 @@ A podcast that lives only on Spotify and Apple is a tenant. The platforms own th
 ## What you end up with
 - One page per episode, at an address that never changes, with the cover art, the player, the show notes, and the transcript.
 - A home page that features the newest episode, an archive of every episode, and an about page with every place to subscribe.
-- Structured data, a sitemap, and descriptions written for search engines and AI assistants.
+- [Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), a sitemap, and descriptions written for search engines and AI assistants.
 - A daily job that reads your podcast feed and adds new episodes on its own.
 
 The audio stays with your host. Each player streams from the address in your feed, so the host still counts every play and your download numbers stay whole.
 
 ## Step 1: register the domain at cost
 
-Cloudflare Registrar sells domains at the wholesale price the registry charges, plus the ICANN fee, with no markup on renewals. Privacy for the registration record comes included. A .com runs about ten dollars a year. The catch is that the domain must use Cloudflare's DNS, which suits this setup anyway. Pick a name that matches the show exactly, and register it before you announce anything.
+Cloudflare Registrar sells domains at the wholesale price the registry charges, plus the ICANN fee, with no markup on renewals. Privacy for the registration record comes included. A .com runs about [ten dollars a year](https://thechrisabrahamshow.com/articles/build-your-own-website.html). The catch is that the domain must use Cloudflare's DNS, which suits this setup anyway. Pick a name that matches the show exactly, and register it before you announce anything.
 
 ## Step 2: have Codex or Claude Code build the generator
 
@@ -32,7 +32,7 @@ Then review what it builds the way you'd review a contractor's work. Open a few 
 
 ## Step 3: publish on GitHub Pages
 
-GitHub Pages hosts static sites free from a public repository. Published sites can be up to 1 GB, with a soft limit of 100 GB of traffic a month, which covers a podcast site comfortably because the audio never touches it. Put a file named `CNAME` containing your domain in the repository, and turn on Pages for the main branch.
+[GitHub Pages](https://gerris.ai/services/github-pages-websites/) hosts static sites free from a public repository. Published sites can be up to 1 GB, with a soft limit of 100 GB of traffic a month, which covers a podcast site comfortably because the audio never touches it. Put a file named `CNAME` containing your domain in the repository, and turn on Pages for the main branch.
 
 ## Step 4: point the domain, then turn on HTTPS
 
@@ -47,7 +47,7 @@ Ask your coding assistant for a GitHub Actions workflow that runs the generator 
 
 ## Step 6: tell the search engines
 
-Add the site to Google Search Console and Bing Webmaster Tools and submit the sitemap. Wire in IndexNow so Bing and the other engines that share it hear about each new episode the morning it appears. Put the site's address in your podcast host's settings, too, so Apple and Spotify link listeners back to it.
+Add the site to Google [Search Console](https://christopherabraham.com/services/search-console/) and Bing Webmaster Tools and submit the sitemap. Wire in IndexNow so Bing and the other engines that share it hear about each new episode the morning it appears. Put the site's address in your podcast host's settings, too, so Apple and Spotify link listeners back to it.
 
 ## What it costs
 

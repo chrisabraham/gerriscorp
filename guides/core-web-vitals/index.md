@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 6, 2026
 
-Core Web Vitals are three measurements of how a page feels to real visitors: how fast the main content appears, how quickly the page responds, and how much it jumps around. Google uses them in ranking as part of page experience. They matter more to visitors than to rankings, and that alone makes them worth fixing.
+[Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) are three measurements of how a page feels to real visitors: how fast the main content appears, how quickly the page responds, and how much it jumps around. Google uses them in ranking as part of page experience. They matter more to visitors than to rankings, and that alone makes them worth fixing.
 
 ## The three measurements
 | Metric | What it measures | Good | Poor |
@@ -25,7 +25,7 @@ Lab data comes from a single simulated load, such as a Lighthouse run. It's usef
 
 ## Where to read it
 - **PageSpeed Insights** shows field data for the URL and for the whole origin at the top, and a Lighthouse lab run below it.
-- **Search Console's Core Web Vitals report** groups URLs with similar problems, usually by template, and tracks them over time. Fixing one template often fixes thousands of URLs.
+- **[Search Console](https://christopherabraham.com/services/search-console/)'s Core Web Vitals report** groups URLs with similar problems, usually by template, and tracks them over time. Fixing one template often fixes thousands of URLs.
 - **Chrome DevTools**, in the Performance panel, records a real session on your own machine, shows each interaction's timing, and highlights layout shifts.
 - **Real user monitoring**, through Google's web-vitals JavaScript library or a commercial tool, collects the metrics from your own visitors, with the element and script responsible attached.
 

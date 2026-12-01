@@ -71,6 +71,7 @@ Plain explanations of the problems I'm hired to fix, written for 2026 and kept u
 - [The SEO tools for a website migration](https://gerriscorp.com/guides/migration-tools/): crawlers, Search Console, redirect testing, and crawl comparison, matched to the job each one does.
 - [Traffic fell after a site migration: how to get it back](https://gerriscorp.com/guides/migration-recovery/): rebuild the old URL list, test every redirect, compare old and new pages, and fix in order of value.
 - [How to plan 301 redirects that keep your rankings and links](https://gerriscorp.com/guides/301-redirects/): which redirect to use, mapping, implementation by platform, testing, and how long to keep them.
+- [I don't rebuild your website](https://gerriscorp.com/guides/dont-rebuild-your-website/): why I repair and strengthen the site you have in place instead of gambling its history with Google on a rebuild.
 
 ## Analytics
 - [Google Consent Mode v2 for GA4: a practical setup guide](https://gerriscorp.com/guides/ga4-consent-mode/): the four signals, basic and advanced mode, regional defaults, and how to verify it.

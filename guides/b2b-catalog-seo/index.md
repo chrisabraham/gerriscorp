@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 20, 2026
 
-A catalog can attract visitors while leaving the sales team with the wrong inquiries. The useful question is whether a buyer can establish that a part fits the application, understand the buying terms, and send enough information for a meaningful quote. I start there, then work backward through the content and technical SEO.
+A catalog can attract visitors while leaving the sales team with the wrong inquiries. The useful question is whether a buyer can establish that a part fits the application, understand the buying terms, and send enough information for a meaningful quote. I start there, then work backward through the content and [technical SEO](https://gerriscorp.com/services/technical-seo/).
 
 ## Separate the buyer questions before adding pages
 
@@ -44,7 +44,7 @@ State genuine constraints before submission. If the business only supplies trade
 
 ## Use structured data without inventing a transaction
 
-Structured data should describe the visible product accurately. Google's [product snippet documentation](https://developers.google.com/search/docs/appearance/structured-data/product-snippet) explains eligibility and required properties. Check the applicable requirements before promising an enhanced search appearance. A quote-only catalog must not manufacture prices, reviews, or stock status to satisfy a validator. Valid descriptive markup and eligibility for a particular search feature are separate questions.
+[Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) should describe the visible product accurately. Google's [product snippet documentation](https://developers.google.com/search/docs/appearance/structured-data/product-snippet) explains eligibility and required properties. Check the applicable requirements before promising an enhanced search appearance. A quote-only catalog must not manufacture prices, reviews, or stock status to satisfy a validator. Valid descriptive markup and eligibility for a particular search feature are separate questions.
 
 ## Measure the pilot against commercial fit
 

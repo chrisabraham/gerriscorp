@@ -12,7 +12,7 @@ The new site launched, and organic traffic dropped and stayed down. Some dip is 
 
 Google says to expect ranking fluctuations during any significant move, and that for a medium sized site it can take a few weeks or more before the new URLs gradually replace the old ones in results, longer for large sites. So the first question is shape. A dip that's recovering week over week is the move settling. A cliff that hasn't moved, or losses concentrated in one section, is a fault.
 
-In Search Console, compare the four weeks after launch with the four weeks before, and look at pages rather than totals. Sort by lost clicks. The top twenty URLs usually account for most of the loss, and they tell you where to dig.
+In [Search Console](https://christopherabraham.com/services/search-console/), compare the four weeks after launch with the four weeks before, and look at pages rather than totals. Sort by lost clicks. The top twenty URLs usually account for most of the loss, and they tell you where to dig.
 
 ## Rebuild the list of old URLs
 
@@ -27,7 +27,7 @@ Merge them and remove duplicates. This list, weighted by the traffic and links e
 
 ## Test every old URL's redirect
 
-Screaming Frog's own migration guide describes the method. Switch to list mode, turn on Always Follow Redirects under Config > Spider > Advanced, upload the old URLs, and crawl them. The All Redirects export then shows each old address, the final address it lands on, the type of each hop, and whether a chain or a loop is involved.
+[Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/)'s own migration guide describes the method. Switch to list mode, turn on Always Follow Redirects under Config > Spider > Advanced, upload the old URLs, and crawl them. The All Redirects export then shows each old address, the final address it lands on, the type of each hop, and whether a chain or a loop is involved.
 
 Read the export for these failures, in this order:
 1. **404s and soft 404s.** Old URLs with no redirect at all. On a big site these are usually whole patterns, such as an old category path or a dropped file extension.
@@ -41,7 +41,7 @@ Read the export for these failures, in this order:
 A redirect that lands on the right URL still loses traffic if the new page is weaker. If you have a crawl from before launch, compare it with a crawl of the new site in Screaming Frog's comparison mode, using URL Mapping to pair old and new addresses. Without one, archived copies of the top pages will do. Check each pair for:
 - Titles, descriptions, and H1s that were rewritten, shortened, or replaced with a template default.
 - Body copy cut down, split across tabs, or moved behind a script.
-- Structured data that existed before and doesn't now.
+- [Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) that existed before and doesn't now.
 - Internal links that used to point at the page and no longer do, which shows up as greater crawl depth.
 - Canonical tags pointing at staging, at the old domain, or at the wrong page.
 - A noindex or a robots.txt rule carried over from the staging site.

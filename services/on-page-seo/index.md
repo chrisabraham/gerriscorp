@@ -4,9 +4,9 @@
 
 # On-page SEO
 
-Every page should tell people, search engines, and AI assistants exactly what it's about and why it deserves the click. On-page SEO is how a page says that.
+Every page should tell people, search engines, and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) exactly what it's about and why it deserves the click. [On-page SEO](https://christopherabraham.com/services/on-page-seo/) is how a page says that.
 
-On-page SEO covers everything on the page itself: the title, the meta description, the headings, the copy, the internal links, the images, and the structured data. It's where technical SEO meets writing, and it's where I spend a lot of my time, because a technically perfect site still fails if its pages are vague.
+On-page SEO covers everything on the page itself: the title, the meta description, the headings, the copy, the internal links, the images, and the [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/). It's where [technical SEO](https://gerriscorp.com/services/technical-seo/) meets writing, and it's where I spend a lot of my time, because a technically perfect site still fails if its pages are vague.
 
 ## What I work on
 
@@ -41,7 +41,7 @@ I do the unglamorous part as well: getting a document into the CMS properly form
 ## What you get
 - An audit of titles, descriptions, headings, internal links, and structured data across the site, with the worst problems first.
 - Rewritten titles and descriptions for the pages that matter, ready to paste or published by me.
-- An internal linking plan and the orphaned pages to connect.
+- An [internal linking](https://christopherabraham.com/guides/internal-linking/) plan and the orphaned pages to connect.
 - Improved or new pages, written and published in your CMS.
 
 ## Common questions

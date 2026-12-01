@@ -59,12 +59,12 @@ Publishers who show Google ads to visitors in the EEA, the UK, or Switzerland mu
 ## Mistakes I find most often
 - **The default is set after the tag loads.** The first hit goes out with no consent state, often with cookies set. Order matters.
 - **Two sources of truth.** A banner plugin and a hand-coded snippet both set defaults, with different values.
-- **The banner blocks the page.** A consent script that loads synchronously in the head, or a banner that pushes the layout, hurts Core Web Vitals. Load it asynchronously and show it as an overlay.
+- **The banner blocks the page.** A consent script that loads synchronously in the head, or a banner that pushes the layout, hurts [Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/). Load it asynchronously and show it as an overlay.
 - **Hard-coded tags outside the consent setup.** An old Universal Analytics snippet, a Facebook pixel, or a heatmap script still firing regardless of the visitor's choice.
 
 ## What to expect in the reports
 
-After a consent banner goes live in Europe, GA4's European sessions usually fall, sometimes sharply, because declined visitors are no longer counted as users. That's the system working. Search Console doesn't use cookies, so its click counts are unaffected, and comparing the two separates a consent effect from a real traffic loss.
+After a consent banner goes live in Europe, GA4's European sessions usually fall, sometimes sharply, because declined visitors are no longer counted as users. That's the system working. [Search Console](https://christopherabraham.com/services/search-console/) doesn't use cookies, so its click counts are unaffected, and comparing the two separates a consent effect from a real traffic loss.
 
 Analytics setup and repair is part of [GA4 and analytics work](https://gerriscorp.com/services/analytics/). For a consent problem that hid half a site's traffic, see the [consent blocking case study](https://gerriscorp.com/case-studies/consent-blocking/).
 

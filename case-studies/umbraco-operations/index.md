@@ -12,7 +12,7 @@ A maker of community mailboxes, signage, and related site furnishings, with work
 - **54 landing pages** built and published for geographic targeting, now being tracked for indexing.
 - **A strategy shift** from "near me" phrasing to explicit city-and-state pages for specific markets.
 - **A push on keywords stuck in mid-range positions,** where small improvements move a page onto the first page.
-- **Steady publishing:** seasonal buying guides, replacement budgeting, product comparisons, and articles from the client's own specialists, each with titles, descriptions, formatting, images, internal links, and structured data.
+- **Steady publishing:** seasonal buying guides, replacement budgeting, product comparisons, and articles from the client's own specialists, each with titles, descriptions, formatting, images, internal links, and [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/).
 
 ## Industrial sales intelligence company
 

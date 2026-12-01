@@ -10,7 +10,7 @@ Bad numbers cause bad decisions. A spam traffic spike looks like growth. A track
 - **Ghost and spam traffic** in GA4, filtered out so real visitors are what you measure.
 - **Conversion tracking** for forms, calls, purchases, and bookings, tested end to end.
 - **Channel classification,** including AI assistant referrals from ChatGPT, Perplexity, Gemini, and Copilot, which GA4 often lumps into referral or direct.
-- **Search Console and GA4 reconciled,** so clicks, sessions, and landing pages tell one consistent story.
+- **[Search Console](https://christopherabraham.com/services/search-console/) and GA4 reconciled,** so clicks, sessions, and landing pages tell one consistent story.
 - **Bing Webmaster Tools** set up alongside Google, since Bing's index feeds Microsoft Copilot.
 - **Dashboards and monthly reports** that connect the numbers to the actions taken and say what comes next, in plain English.
 
@@ -28,7 +28,7 @@ For owners who aren't technical, I write short monthly reports that explain what
 
 ## Measuring AI search
 
-AI assistants send visitors without search-style keyword data, so I track them as their own channel, alongside a fixed set of test prompts run on a schedule. Together they show whether visibility in AI answers is changing, without pretending to more precision than the data allows.
+[AI assistants](https://gerriscorp.com/guides/ai-assistants/) send visitors without search-style keyword data, so I track them as their own channel, alongside a fixed set of test prompts run on a schedule. Together they show whether visibility in AI answers is changing, without pretending to more precision than the data allows.
 
 ## Common questions
 

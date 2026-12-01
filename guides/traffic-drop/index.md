@@ -11,7 +11,7 @@ Organic traffic fell and everyone wants an answer by Friday. The answer is almos
 ## 1. Confirm the drop is real
 
 Start by ruling out measurement. Analytics can fall while search traffic is fine.
-- Compare Google Analytics with Search Console clicks over the same dates. If Search Console is flat and analytics fell, the problem is tracking: a broken tag, a new consent banner, a site redesign that dropped the snippet from some templates.
+- Compare Google Analytics with [Search Console](https://christopherabraham.com/services/search-console/) clicks over the same dates. If Search Console is flat and analytics fell, the problem is tracking: a broken tag, a new consent banner, a site redesign that dropped the snippet from some templates.
 - Check that the date ranges match in length and in days of the week. A Monday-to-Sunday week compared with a Thursday-to-Wednesday week shows a false drop on a business site.
 - Compare with the same period last year. Many businesses fall every summer or every January, and that's seasonality.
 
@@ -30,7 +30,7 @@ One reporting change to know about: in September 2025 Google stopped supporting 
 Use the Compare option in the Performance report, then sort each tab by the change in clicks.
 - **Pages.** Is the loss spread across the site, or concentrated in one section or template? A drop in one template points to something technical about that template.
 - **Queries.** Separate branded searches from everything else with a regular expression filter on the brand name. Branded loss means fewer people are looking for the business; unbranded loss means rankings.
-- **Countries and devices.** A drop on mobile alone suggests a mobile rendering or speed problem. A drop in one country suggests hreflang, a local competitor, or a regional update.
+- **Countries and devices.** A drop on mobile alone suggests a mobile rendering or speed problem. A drop in one country suggests [hreflang](https://gerriscorp.com/guides/hreflang/), a local competitor, or a regional update.
 - **Search appearance and search type.** Lost rich results, or lost image and video traffic, show up here.
 
 ## 4. Line it up with dates
@@ -42,13 +42,13 @@ Find the first day of the decline as precisely as the daily data allows, then ch
 
 ## 5. Check the technical reports
 - **Security and Manual actions.** One look, and either there's a notice or there isn't.
-- **Page indexing.** A rise in "Crawled, currently not indexed," "Excluded by noindex," "Blocked by robots.txt," or "Duplicate, Google chose different canonical" that starts on the same date is a strong lead.
+- **Page indexing.** A rise in "Crawled, currently [not indexed](https://christopherabraham.com/services/indexing/)," "Excluded by noindex," "Blocked by robots.txt," or "Duplicate, Google chose different canonical" that starts on the same date is a strong lead.
 - **Crawl stats.** Under Settings: host status problems, a spike in server errors, slower response times, or a sudden change in crawl volume.
 - **URL Inspection.** Run a live test on a page that lost traffic and read the rendered HTML. Content missing from Google's render is a common, invisible cause. The [JavaScript SEO guide](https://gerriscorp.com/guides/javascript-seo/) has the tests.
 
 ## 6. Separate the problems
 
-Drops often have more than one cause at once: a core update lands the same month a redesign broke a template, or a backlink spam spike shows up beside a redirect error. Treat each candidate as its own hypothesis and test it against the data separately. When the evidence for each one points to different pages or different dates, they're different problems, and each gets its own fix.
+Drops often have more than one cause at once: a [core update](https://christopherabraham.com/guides/update-recovery-2026/) lands the same month a redesign broke a template, or a backlink spam spike shows up beside a redirect error. Treat each candidate as its own hypothesis and test it against the data separately. When the evidence for each one points to different pages or different dates, they're different problems, and each gets its own fix.
 
 ## 7. Write it down
 

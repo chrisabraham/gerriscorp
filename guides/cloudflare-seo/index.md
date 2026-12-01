@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 6, 2026 · Updated October 9, 2026
 
-Cloudflare sits in front of millions of websites, and a handful of its switches decide whether search engines and AI assistants can read yours. I set it up for clients often, and I audit it every time a site's crawling looks strange. These are the settings I check first.
+Cloudflare sits in front of millions of websites, and a handful of its switches decide whether search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) can read yours. I set it up for clients often, and I audit it every time a site's crawling looks strange. These are the settings I check first.
 
 ## Why I recommend it, and what to budget
 
@@ -24,7 +24,7 @@ Mail records always stay grey. MX targets and the hostnames used by mail service
 
 ## AI crawler controls
 
-In July 2025 Cloudflare began blocking known AI crawlers by default on newly added domains, and it offers a one-click switch to block them on existing ones. The current controls live under AI Crawl Control, where each crawler can be allowed or blocked by name, and Cloudflare can also manage robots.txt for you with its own content signals added.
+In July 2025 Cloudflare began blocking known [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) by default on newly added domains, and it offers a one-click switch to block them on existing ones. The current controls live under AI Crawl Control, where each crawler can be allowed or blocked by name, and Cloudflare can also manage robots.txt for you with its own content signals added.
 
 This matters because the crawlers are different jobs. GPTBot and ClaudeBot gather training data. OAI-SearchBot, Claude-SearchBot, and PerplexityBot build the indexes that assistants search when they answer questions live. Blocking the search crawlers keeps you out of those answers entirely. Decide crawler by crawler, then confirm the setting matches the decision. The [AI assistants guide](https://gerriscorp.com/guides/ai-assistants/) explains which crawler feeds which product.
 
@@ -34,7 +34,7 @@ This matters because the crawlers are different jobs. GPTBot and ClaudeBot gathe
 - **Under Attack Mode** puts a challenge page in front of every visitor, and crawlers can't pass it. Use it during an actual attack and turn it off when the attack ends.
 - **Custom WAF rules** that block by country, by user agent, or by request rate catch crawlers too. Googlebot crawls mostly from the United States, so a rule that challenges American traffic hits it directly.
 
-The proof is in Security, then Events. Filter by user agent for Googlebot or Bingbot and look for blocks or managed challenges. In Search Console, the Crawl stats report under Settings shows host status and response codes from Google's side, and a URL Inspection live test shows exactly what Googlebot received.
+The proof is in Security, then Events. Filter by user agent for Googlebot or Bingbot and look for blocks or managed challenges. In [Search Console](https://christopherabraham.com/services/search-console/), the Crawl stats report under Settings shows host status and response codes from Google's side, and a URL Inspection live test shows exactly what Googlebot received.
 
 ## Caching HTML
 
@@ -54,7 +54,7 @@ Several Cloudflare features rewrite pages on the way out, and each deserves a de
 
 ## Redirects at the edge
 
-Redirect Rules handle patterns, such as moving a whole folder or forcing the www or bare domain. Bulk Redirects handle long lists of one-to-one moves from a file. Both answer at the edge with a true 301, which makes Cloudflare a good home for a migration's redirect map. Keep all the redirects in one layer; rules split between Cloudflare and the origin server are where chains and loops come from. The [redirects guide](https://gerriscorp.com/guides/301-redirects/) covers mapping and testing.
+[Redirect Rules](https://christopherabraham.com/guides/redirect-rules/) handle patterns, such as moving a whole folder or forcing the www or bare domain. Bulk Redirects handle long lists of one-to-one moves from a file. Both answer at the edge with a true 301, which makes Cloudflare a good home for a migration's redirect map. Keep all the redirects in one layer; rules split between Cloudflare and the origin server are where chains and loops come from. The [redirects guide](https://gerriscorp.com/guides/301-redirects/) covers mapping and testing.
 
 ## Crawler Hints
 
@@ -68,7 +68,7 @@ No. Millions of sites share Cloudflare's addresses, and Google judges sites by t
 
 ### Should a small site use Cloudflare at all?
 
-Yes, at least for DNS. Cloudflare's free DNS is fast and well documented, and proxying can be added record by record later. This site uses Cloudflare for DNS only, because GitHub Pages already provides HTTPS and a CDN.
+Yes, at least for DNS. Cloudflare's free DNS is fast and well documented, and proxying can be added record by record later. This site uses Cloudflare for DNS only, because [GitHub Pages](https://gerris.ai/services/github-pages-websites/) already provides HTTPS and a CDN.
 
 I configure and audit Cloudflare as part of [site speed and Cloudflare work](https://gerriscorp.com/services/site-speed/) and [crawler visibility audits](https://gerriscorp.com/services/crawler-visibility/).
 

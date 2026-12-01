@@ -4,7 +4,7 @@
 
 # React event platform: 2,000 pages Google couldn't reach
 
-An event and nightlife discovery app built with Create React App needed about 2,000 event pages indexed. Three months of Search Console data showed impressions on the home page and almost nothing else.
+An event and nightlife discovery app built with Create React App needed about 2,000 event pages indexed. Three months of [Search Console](https://christopherabraham.com/services/search-console/) data showed impressions on the home page and almost nothing else.
 
 ## My role
 

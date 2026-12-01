@@ -12,7 +12,7 @@ OpenAI Codex and Claude Code are my primary coding assistants for repository wor
 
 ## The three numbers you're chasing
 
-Core Web Vitals measure loading, responsiveness, and visual stability. Google's web.dev thresholds for a good experience are a Largest Contentful Paint within 2.5 seconds, an Interaction to Next Paint of 200 milliseconds or less, and a Cumulative Layout Shift of 0.1 or less, measured at the 75th percentile of page loads on mobile and desktop separately. A page passes when it meets all three. The [Core Web Vitals guide](https://gerriscorp.com/guides/core-web-vitals/) explains each metric and its usual causes; this guide is about the tooling.
+[Core Web Vitals](https://christopherabraham.com/guides/core-web-vitals/) measure loading, responsiveness, and visual stability. Google's web.dev thresholds for a good experience are a Largest Contentful Paint within 2.5 seconds, an Interaction to Next Paint of 200 milliseconds or less, and a Cumulative Layout Shift of 0.1 or less, measured at the 75th percentile of page loads on mobile and desktop separately. A page passes when it meets all three. The [Core Web Vitals guide](https://gerriscorp.com/guides/core-web-vitals/) explains each metric and its usual causes; this guide is about the tooling.
 
 ## What MCP adds
 
@@ -43,14 +43,14 @@ One change to plan around: Google's PageSpeed Insights API documentation says Go
 
 ## Screaming Frog: every template, not one page
 
-Traces are for depth. For breadth, Screaming Frog's PageSpeed Insights integration, under Configuration > API Access > PageSpeed Insights, pulls Lighthouse metrics and opportunities for every URL during a crawl. It can also run Lighthouse locally, which avoids the API's daily query limit but has no CrUX data.
+Traces are for depth. For breadth, [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/)'s PageSpeed Insights integration, under Configuration > API Access > PageSpeed Insights, pulls Lighthouse metrics and opportunities for every URL during a crawl. It can also run Lighthouse locally, which avoids the API's daily query limit but has no CrUX data.
 
 Screaming Frog version 24 also runs as an MCP server, so an assistant can start crawls and read reports and bulk exports directly. It's a paid licence feature and needs database storage mode. Optional tools let the assistant run Node.js scripts, and they're off until you enable them in the MCP server settings.
 
 The combination is where the time savings live: crawl every URL, group the slow ones by template, trace one representative page per template, and fix the template once.
 
 ## A working session, step by step
-1. **Start from field data.** Check the Core Web Vitals report in Search Console or the CrUX API to see which metric fails and on which group of pages.
+1. **Start from field data.** Check the Core Web Vitals report in [Search Console](https://christopherabraham.com/services/search-console/) or the CrUX API to see which metric fails and on which group of pages.
 2. **Pick representative URLs,** one per failing template.
 3. **Trace each on emulated mobile.** Ask the assistant to throttle to a mid-range phone and record a cold load.
 4. **Read the insight, then the code.** For a slow LCP, the breakdown shows whether the time goes to the server, to fetching the hero image, or to rendering. With the repository open, the assistant can find the component that loads the image and propose a change, such as preloading it or removing its lazy loading.

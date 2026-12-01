@@ -6,7 +6,7 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 13, 2026
 
-Most SEO damage on a coded website arrives in an ordinary pull request. Someone refactors a layout, and the canonical tag disappears from 4,000 pages. A content import runs, and every description is blank. Nobody notices for a month, because nobody was looking. A short set of automated checks, run on every build, looks every time. Here is what to test and how to wire it in.
+Most SEO damage on a coded website arrives in an ordinary pull request. Someone refactors a layout, and the [canonical tag](https://gerriscorp.com/guides/canonical-tags/) disappears from 4,000 pages. A content import runs, and every description is blank. Nobody notices for a month, because nobody was looking. A short set of automated checks, run on every build, looks every time. Here is what to test and how to wire it in.
 
 ## Where the checks run
 
@@ -33,11 +33,11 @@ The simplest pattern is to build the site, then run a script over the output. A 
 ### Structured data
 - Every JSON-LD block parses as valid JSON.
 - Each template emits the types it should, such as Product on product pages and Article on posts.
-- Key values match the visible page. Google's guidelines say structured data should represent the main content of the page and describe content the user can see, so a price or a name in the JSON-LD that differs from the page is a real fault.
+- Key values match the visible page. Google's guidelines say [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) should represent the main content of the page and describe content the user can see, so a price or a name in the JSON-LD that differs from the page is a real fault.
 
 ### Headings and markup
 - Exactly one H1 per page.
-- The HTML parses with balanced tags and no invalid nesting, which also heads off a class of React hydration errors.
+- The HTML parses with balanced tags and no invalid nesting, which also heads off a class of React [hydration errors](https://gerriscorp.com/guides/hydration-errors/).
 
 ### Links
 - Every internal link points at a page that exists in the build.
@@ -78,7 +78,7 @@ Build checks can protect content as well as markup. This site's build compares t
 
 ## What tests can't tell you
 
-Build checks prove the HTML you ship meets your rules. They can't tell you how Google ranks it, whether a title persuades anyone to click, or what an AI assistant says about you. Pair them with a crawl of the live site after each release and with Search Console, and keep a person reading the pages.
+Build checks prove the HTML you ship meets your rules. They can't tell you how Google ranks it, whether a title persuades anyone to click, or what an AI assistant says about you. Pair them with a crawl of the live site after each release and with [Search Console](https://christopherabraham.com/services/search-console/), and keep a person reading the pages.
 
 I write these checks into client repositories as part of [SEO engineering](https://gerriscorp.com/services/seo-engineering/). For the Next.js specifics they should cover, see the [Next.js SEO checklist](https://gerriscorp.com/guides/nextjs-seo/), and for safe repository setup, [giving an outside SEO access](https://gerriscorp.com/guides/repository-access/).
 

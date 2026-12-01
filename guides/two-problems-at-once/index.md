@@ -33,7 +33,7 @@ Each track gets its own page in the working document and its own heading in the 
 
 Different causes leave fingerprints in different places, so each track gets the evidence that can actually speak to it:
 - **Template problems** show up in a crawl. I compare what a crawler extracts from each page type with what a person sees in the browser. A product page that weighs over a megabyte but yields three hundred words of text to the crawler is a template problem, whatever else is going on.
-- **Indexing problems** show up in Search Console's Page indexing report and in URL Inspection, grouped by template rather than read one URL at a time.
+- **Indexing problems** show up in [Search Console](https://christopherabraham.com/services/search-console/)'s [Page indexing report](https://christopherabraham.com/guides/page-indexing-report/) and in URL Inspection, grouped by template rather than read one URL at a time.
 - **Date driven problems** show up when the Performance report is segmented by page group and query type and laid against a calendar of releases, migrations, confirmed Google updates, and changes to redirects or hosting.
 - **Link and reputation problems** show up in the Links report and in third party backlink data, read for timing and pattern rather than for alarming totals.
 
@@ -47,7 +47,7 @@ Two problems can be connected, and sometimes one causes the other. A redirect er
 
 An ecommerce client lost a large share of organic sessions over several months. Two things were visibly wrong. Product templates mounted their specifications, FAQs, and reviews only when a shopper scrolled them into view, so crawlers received a heading, an image, a few bullets, and a price. Separately, in April, the backlink tools showed several hundred new spam links against a baseline of a few dozen, around the same weeks that homepage traffic and branded searches fell.
 
-The tempting story was the spam. It was dated, it was dramatic, and it blamed someone outside the building. Split into tracks, the evidence told a different and more useful story. The rendering track was confirmed by crawl extraction on every major product page, by the template code itself, and by a cluster of clean product URLs sitting in "Crawled, currently not indexed." The April track explained the homepage and the brand queries, and it pointed at a redirect and URL handling issue as much as at the links. Neither track explained the other's pages. They went to different people as different tickets: server rendering to the developers, the redirect handling and the link review to me.
+The tempting story was the spam. It was dated, it was dramatic, and it blamed someone outside the building. Split into tracks, the evidence told a different and more useful story. The rendering track was confirmed by crawl extraction on every major product page, by the template code itself, and by a cluster of clean product URLs sitting in "Crawled, currently [not indexed](https://christopherabraham.com/services/indexing/)." The April track explained the homepage and the brand queries, and it pointed at a redirect and URL handling issue as much as at the links. Neither track explained the other's pages. They went to different people as different tickets: server rendering to the developers, the redirect handling and the link review to me.
 
 ## Sequence the fixes so you can read the result
 

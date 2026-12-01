@@ -11,8 +11,8 @@ No single product migrates a website for you. A migration is a handful of jobs, 
 ## Job 1: list every URL that matters
 
 The inventory is the foundation, and it comes from several tools at once, since no single source sees everything.
-- **A crawler.** Screaming Frog SEO Spider, Sitebulb, or a similar desktop crawler finds every URL linked from the site. Screaming Frog's free version stops at 500 URLs; a licence removes the limit.
-- **Google Search Console.** The Performance report, exported by page over the last twelve to sixteen months, lists the URLs that actually earn impressions, including ones no longer linked from anywhere.
+- **A crawler.** [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/) SEO Spider, Sitebulb, or a similar desktop crawler finds every URL linked from the site. Screaming Frog's free version stops at 500 URLs; a licence removes the limit.
+- **Google [Search Console](https://christopherabraham.com/services/search-console/).** The Performance report, exported by page over the last twelve to sixteen months, lists the URLs that actually earn impressions, including ones no longer linked from anywhere.
 - **Analytics.** Landing pages from GA4 or whatever you run, for the URLs people arrive on from every channel.
 - **A backlink tool.** Ahrefs, Semrush, or Majestic for the URLs other sites link to, which carry value even if they earn no traffic.
 - **The XML sitemaps** and, if you can get them, **server logs.**
@@ -21,13 +21,13 @@ Merge them into one spreadsheet with a row per URL and columns for clicks, links
 
 ## Job 2: build and store the redirect map
 
-The map pairs each old URL with its closest new equivalent. A spreadsheet is fine for drafting. The finished map belongs wherever the new site serves redirects: the server configuration, the host's redirect rules file on Netlify, Vercel, or Cloudflare, or the framework's own configuration. In Next.js, for example, redirects live in `next.config.js`, and each rule's `permanent` flag decides between a 308 and a 307. Keeping the map in version control means it gets reviewed, and nobody loses it.
+The map pairs each old URL with its closest new equivalent. A spreadsheet is fine for drafting. The finished map belongs wherever the new site serves redirects: the server configuration, the host's [redirect rules](https://christopherabraham.com/guides/redirect-rules/) file on Netlify, Vercel, or Cloudflare, or the framework's own configuration. In Next.js, for example, redirects live in `next.config.js`, and each rule's `permanent` flag decides between a 308 and a 307. Keeping the map in version control means it gets reviewed, and nobody loses it.
 
 For large sites, pattern rules cover whole sections in one line, and exceptions handle the pages that don't fit the pattern. Test the patterns before launch, because one bad regex can redirect thousands of pages to the wrong place.
 
 ## Job 3: compare staging with the live site
 
-Before launch, crawl both the live site and the staging site with the same settings, then compare them. Screaming Frog's crawl comparison does this with URL Mapping, which uses a regex to pair the staging hostname's URLs with the live ones. You see, template by template, which titles, descriptions, headings, canonicals, structured data, and internal links changed. It needs a licence and database storage mode.
+Before launch, crawl both the live site and the staging site with the same settings, then compare them. Screaming Frog's crawl comparison does this with URL Mapping, which uses a regex to pair the staging hostname's URLs with the live ones. You see, template by template, which titles, descriptions, headings, canonicals, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and internal links changed. It needs a licence and database storage mode.
 
 Check the staging site's robots.txt and meta robots tags at the same time. Staging is supposed to be blocked from search. Production isn't, and the block coming across at launch is one of the most common migration disasters.
 

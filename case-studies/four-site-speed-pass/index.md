@@ -12,7 +12,7 @@ Everything: measurement, diagnosis, the code changes in each site's build, verif
 
 ## Method
 
-I measured a home page and a typical inner page on each site with Lighthouse 12 in mobile mode, using the same throttling PageSpeed Insights applies. I tested each fix on a local build of the same code before shipping it. Separately, I crawled 41 pages per site with my own audit script, checking headings, structured data, canonicals, image dimensions and alt text, dates, robots directives, and whether every sitemap URL returned a 200 and was indexable.
+I measured a home page and a typical inner page on each site with Lighthouse 12 in mobile mode, using the same throttling PageSpeed Insights applies. I tested each fix on a local build of the same code before shipping it. Separately, I crawled 41 pages per site with my own audit script, checking headings, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), canonicals, image dimensions and alt text, dates, robots directives, and whether every sitemap URL returned a 200 and was indexable.
 
 ## What I found
 - **The analytics tag.** On three of the sites, gtag.js produced most of the main-thread blocking time, 575 to 1,291 milliseconds per page. The sites' own code was small.

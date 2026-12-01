@@ -10,8 +10,8 @@ A podcast puts a founder's or an expert's actual voice in someone's ears for hal
 
 ## What a podcast does for a brand
 - **Trust at scale.** Listeners hear how you think, how you handle a tangent, and what makes you laugh. By the time they call, they already know you.
-- **A searchable record of expertise.** Every episode, with its notes and transcript, becomes evidence that you know your subject, for prospects, for search engines, and for the AI assistants people now ask about you.
-- **Raw material.** One recording becomes show notes, an article, social clips, a newsletter item, and a transcript full of quotable lines.
+- **A searchable record of expertise.** Every episode, with its notes and transcript, becomes evidence that you know your subject, for prospects, for search engines, and for the [AI assistants](https://gerriscorp.com/guides/ai-assistants/) people now ask about you.
+- **Raw material.** One recording becomes [show notes](https://christopherabraham.com/guides/show-notes-cascade/), an article, social clips, a newsletter item, and a transcript full of quotable lines.
 
 ## The real cost is commitment
 

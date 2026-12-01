@@ -4,7 +4,7 @@
 
 # WordPress media site: a consent banner hiding every article
 
-A bilingual English and Italian site of film reviews was almost absent from Google, while Bing indexed it normally. There were no crawl errors anywhere, just page after page in "Crawled, currently not indexed."
+A bilingual English and Italian site of film reviews was almost absent from Google, while Bing indexed it normally. There were no crawl errors anywhere, just page after page in "Crawled, currently [not indexed](https://christopherabraham.com/services/indexing/)."
 
 ## My role
 
@@ -23,7 +23,7 @@ Two secondary problems made things worse: 97% of pages shared the same hardcoded
 
 ## How it was checked
 
-Pages compared in a consenting browser session and a non-consenting one, the blocked scripts identified in the consent platform's configuration, and the empty tabs matched to the indexing pattern. Confirmation in Search Console's rendered HTML was the next step once access was granted.
+Pages compared in a consenting browser session and a non-consenting one, the blocked scripts identified in the consent platform's configuration, and the empty tabs matched to the indexing pattern. Confirmation in [Search Console](https://christopherabraham.com/services/search-console/)'s rendered HTML was the next step once access was granted.
 
 ## Why it matters
 

@@ -22,7 +22,7 @@ I work directly on Linux servers over SSH: reading logs, editing application and
 
 ## Legacy CMS migrations
 
-Old sites on dead software still hold years of content and links. I move them to something maintainable without losing a word or a URL. I moved my own serialized novel, 309 entries from 2005 to 2022, off a broken Movable Type install onto static pages on GitHub Pages, keeping every original URL and the feel of the old site. The same approach works for abandoned WordPress installs, old Drupal and Joomla sites, and hand-built sites nobody can edit.
+Old sites on dead software still hold years of content and links. I move them to something maintainable without losing a word or a URL. I moved my own serialized novel, 309 entries from 2005 to 2022, off a broken Movable Type install onto static pages on [GitHub Pages](https://gerris.ai/services/github-pages-websites/), keeping every original URL and the feel of the old site. The same approach works for abandoned WordPress installs, old Drupal and Joomla sites, and hand-built sites nobody can edit.
 
 ## Platform migrations
 

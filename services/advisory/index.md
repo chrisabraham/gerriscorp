@@ -6,11 +6,11 @@
 
 An experienced outside advisor for the people who make decisions: founders, executives, boards, communications teams, and the agencies and firms that serve them.
 
-I've worked in digital since the early 1990s, through the first web communities, the rise of Google, social media, online reputation management, and now AI search. Leaders hire me as an advisor when they need someone who understands both the technology and how it plays out in public, and who will tell them plainly what matters.
+I've worked in digital since the early 1990s, through the first web communities, the rise of Google, social media, [online reputation management](https://gerriscorp.com/services/reputation/), and now AI search. Leaders hire me as an advisor when they need someone who understands both the technology and how it plays out in public, and who will tell them plainly what matters.
 
 ## What I advise on
 - **AI search and your business.** How ChatGPT, Gemini, Claude, Perplexity, and Google's AI features are changing how customers find and judge you, and what to do about it this year.
-- **Your reputation online.** What search engines and AI assistants say about your company and your leaders, the risks in that record, and how to strengthen it.
+- **Your reputation online.** What search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) say about your company and your leaders, the risks in that record, and how to strengthen it.
 - **Digital risk.** Executive privacy, data brokers, impersonation, domain and email security, and the gaps that make an organization easy to attack or embarrass.
 - **Website and search decisions.** Replatforming, agency selection, and vendor proposals reviewed by someone with no stake in the outcome.
 - **AI adoption.** Which tasks are worth automating, which tools fit, how your team should use them, and what should never be pasted into a public AI service. When a custom tool makes sense, see [AI agents and automation](https://gerriscorp.com/services/ai-automation/).
@@ -18,7 +18,7 @@ I've worked in digital since the early 1990s, through the first web communities,
 ## Formats
 - **Advisory retainer.** A standing relationship: regular calls, review of plans and proposals, and quick answers when something comes up.
 - **Briefings and workshops.** A focused session for executives, a board, a communications team, or an agency, on AI search, reputation, or digital risk, with written takeaways.
-- **Second opinions.** A written review of a website problem, a proposed rebuild, a migration plan, a developer's recommendation, an agency proposal, an SEO audit, or an AI vendor's pitch: the options, the missing evidence, the dependencies, and the sensible next move.
+- **Second opinions.** A written review of a website problem, a proposed rebuild, a migration plan, a developer's recommendation, an agency proposal, an [SEO audit](https://christopherabraham.com/services/seo-audit/), or an AI vendor's pitch: the options, the missing evidence, the dependencies, and the sensible next move.
 
 ## Working alongside other advisors
 

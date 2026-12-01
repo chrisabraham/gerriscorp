@@ -62,7 +62,7 @@ Every creator I check gets a short memo: who they are, how long they've covered 
 
 ## How I handle this for clients
 
-I run creator and spokesperson checks for brands, agencies, and communications teams before a contract is signed: archive review, audience reading, disclosure history, identity, and what search and AI assistants say, delivered as one sourced memo per person with a recommendation. The same skills sit behind my [reputation and perception work](https://gerriscorp.com/services/reputation/), and agencies that want a quiet second opinion can use my [agency partner arrangement](https://gerriscorp.com/services/agency-partner/). If there's a name on your shortlist, [send it to me](https://gerriscorp.com/contact/).
+I run creator and spokesperson checks for brands, agencies, and communications teams before a contract is signed: archive review, audience reading, disclosure history, identity, and what search and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) say, delivered as one sourced memo per person with a recommendation. The same skills sit behind my [reputation and perception work](https://gerriscorp.com/services/reputation/), and agencies that want a quiet second opinion can use my [agency partner arrangement](https://gerriscorp.com/services/agency-partner/). If there's a name on your shortlist, [send it to me](https://gerriscorp.com/contact/).
 
 ## Want me to handle this for you?
 

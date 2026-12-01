@@ -24,7 +24,7 @@ Set `metadataBase` once in the root layout, then give each route `alternates.can
 
 ## 4. You know what crawlers receive when metadata streams
 
-When `generateMetadata` waits on request time data, Next.js can stream the page first and append the metadata tags to the body once they resolve. It does that for crawlers it expects to run JavaScript, such as Googlebot, and blocks rendering to put the tags in the head for a list of HTML limited bots, including Bingbot, social preview bots, and several others. GPTBot, ClaudeBot, and PerplexityBot are absent from the default list in the Next.js source. If AI crawler visibility matters to you, fetch your key pages with those user agents and check where the title and canonical land. The `htmlLimitedBots` option in the Next.js config lets you add them, at some cost in response time.
+When `generateMetadata` waits on request time data, Next.js can stream the page first and append the metadata tags to the body once they resolve. It does that for crawlers it expects to run JavaScript, such as Googlebot, and blocks rendering to put the tags in the head for a list of HTML limited bots, including Bingbot, social preview bots, and several others. GPTBot, ClaudeBot, and PerplexityBot are absent from the default list in the Next.js source. If AI [crawler visibility](https://gerriscorp.com/services/crawler-visibility/) matters to you, fetch your key pages with those user agents and check where the title and canonical land. The `htmlLimitedBots` option in the Next.js config lets you add them, at some cost in response time.
 
 ## 5. The sitemap is generated, complete, and honest
 
@@ -32,7 +32,7 @@ An `app/sitemap.ts` file that returns an array of URLs produces `/sitemap.xml`. 
 
 ## 6. robots.ts says what you mean, for each crawler
 
-An `app/robots.ts` file generates `/robots.txt`, with rules per user agent and a sitemap line. Decide deliberately about AI crawlers, and make sure preview and staging deployments disallow everything while production allows what you intend. A single environment variable deciding which robots file ships is a common source of a production site that tells every crawler to stay out.
+An `app/robots.ts` file generates `/robots.txt`, with rules per user agent and a sitemap line. Decide deliberately about [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/), and make sure preview and staging deployments disallow everything while production allows what you intend. A single environment variable deciding which robots file ships is a common source of a production site that tells every crawler to stay out.
 
 ## 7. Redirects are permanent where you mean permanent
 
@@ -44,7 +44,7 @@ Calling `notFound()` renders the not-found page, returns a 404, and adds a noind
 
 ## 9. JSON-LD is rendered in the component
 
-The Next.js recommendation is a plain `<script type="application/ld+json">` in the layout or page, built from the same data as the visible content. Escape the `<` character in the JSON, as the Next.js guide shows, so content from a CMS can't inject script. Validate a sample from each template with the Rich Results Test or the Schema Markup Validator.
+The Next.js recommendation is a plain `<script type="application/ld+json">` in the layout or page, built from the same data as the visible content. Escape the `<` character in the JSON, as the Next.js guide shows, so content from a CMS can't inject script. Validate a sample from each template with the Rich Results Test or the [Schema Markup](https://gerris.ai/guides/schema-markup-for-ai-search/) Validator.
 
 ## 10. Navigation uses real links
 

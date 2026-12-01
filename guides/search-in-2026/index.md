@@ -6,14 +6,14 @@
 
 By [Chris Abraham](https://gerriscorp.com/about/) · Published October 9, 2026
 
-2026 has been the busiest year for Google's ranking systems in a long time: two core updates, four spam updates, and a rule change that brings AI Overviews and AI Mode under the spam policies. Here is what happened, in order, from Google's own records, along with what Bing and OpenAI now let site owners see, and what all of it means for anyone who publishes on the web.
+2026 has been the busiest year for Google's ranking systems in a long time: two core updates, four spam updates, and a rule change that brings [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and AI Mode under the spam policies. Here is what happened, in order, from Google's own records, along with what Bing and OpenAI now let site owners see, and what all of it means for anyone who publishes on the web.
 
 ## The 2026 updates, from Google's dashboard
 
 Google logs every confirmed ranking update on its Search Status Dashboard. Through early October, 2026 has seven:
 - **February Discover update:** began February 5, ran about 22 days. It changed what appears in the Discover feed, separately from Search.
 - **March spam update:** began March 24, finished in under a day.
-- **March core update:** began March 27, ran about 12 days.
+- **March [core update](https://christopherabraham.com/guides/update-recovery-2026/):** began March 27, ran about 12 days.
 - **May core update:** began May 21, ran about 12 days, finishing June 2.
 - **June spam update:** began June 24, ran about two days.
 - **August spam update:** began August 18, ran under three days.
@@ -25,7 +25,7 @@ Core updates reassess how every page ranks against everything else, and pages ca
 
 In May, Google revised the opening of its spam policies. Spam now explicitly includes "attempting to manipulate generative AI responses in Google Search," which covers AI Overviews and AI Mode. The June spam update was widely reported as the first to enforce it. In practice, the tactics now in scope include:
 - Hidden text or instructions aimed at AI systems: white-on-white copy, zero-size fonts, or prompts tucked into markup that try to make an assistant favor a brand.
-- Structured data that claims things the visible page doesn't say.
+- [Structured data](https://gerris.ai/guides/schema-markup-for-ai-search/) that claims things the visible page doesn't say.
 - Networks of near-identical "best of" pages built to seed the answers an AI assembles.
 
 Security researchers have shown for two years that hidden page text can steer AI search tools. Search engines are now treating those tricks the way they treated keyword stuffing in 2005.
@@ -38,7 +38,7 @@ Google's policy defines scaled content abuse by intent and outcome: many pages m
 
 ## What Google says about optimizing for AI Overviews
 
-Google's own documentation is blunt: there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations, files, or schema are needed. A page has to be indexed and eligible to show a snippet. The recommended practices are the ordinary ones: allow crawling, link pages internally, keep important content in text, and make structured data match the visible page. Traffic from both features is counted in Search Console's Performance report under the Web search type. Every vendor selling a secret AI Overview formula is selling something Google says doesn't exist.
+Google's own documentation is blunt: there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations, files, or schema are needed. A page has to be indexed and eligible to show a snippet. The recommended practices are the ordinary ones: allow crawling, link pages internally, keep important content in text, and make structured data match the visible page. Traffic from both features is counted in [Search Console](https://christopherabraham.com/services/search-console/)'s Performance report under the Web search type. Every vendor selling a secret AI Overview formula is selling something Google says doesn't exist.
 
 ## Bing and ChatGPT now show their work
 

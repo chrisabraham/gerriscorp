@@ -37,7 +37,7 @@ The clearest warning in this exchange came after I shared my own view. The follo
 
 ## Settle it with your own data
 
-For title changes, the deciding evidence sits in your own Search Console. Change one group of pages, leave a comparable group untouched, and compare clicks and click-through rate across several weeks. A controlled result from your own site outranks any general statistic, accurate or invented. My guide to [diagnosing a Google traffic drop in Search Console](https://gerriscorp.com/guides/traffic-drop/) covers lining changes up with dates, and the one on [measuring AI citations, referrals, and leads](https://gerriscorp.com/guides/measure-ai-search/) applies the same discipline to AI search reporting.
+For title changes, the deciding evidence sits in your own [Search Console](https://christopherabraham.com/services/search-console/). Change one group of pages, leave a comparable group untouched, and compare clicks and click-through rate across several weeks. A controlled result from your own site outranks any general statistic, accurate or invented. My guide to [diagnosing a Google traffic drop in Search Console](https://gerriscorp.com/guides/traffic-drop/) covers lining changes up with dates, and the one on [measuring AI citations, referrals, and leads](https://gerriscorp.com/guides/measure-ai-search/) applies the same discipline to AI search reporting.
 
 ## What survived the check
 

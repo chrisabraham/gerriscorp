@@ -11,7 +11,7 @@ Since February 2024, Gmail and Yahoo have required authenticated email, and Micr
 ## Email authentication
 - **SPF** listing every service allowed to send as your domain, within the ten-lookup limit.
 - **DKIM** signing for your mailbox provider and every sending service: newsletters, CRM, invoicing, help desk.
-- **DMARC** starting at monitoring, reading the aggregate reports to find every legitimate sender, then tightening to quarantine and reject.
+- **[DMARC](https://gerriscorp.com/guides/email-authentication/)** starting at monitoring, reading the aggregate reports to find every legitimate sender, then tightening to quarantine and reject.
 - Alignment, one-click unsubscribe headers for bulk mail, and spam-rate monitoring in Google Postmaster Tools.
 
 The [SPF, DKIM, and DMARC guide](https://gerriscorp.com/guides/email-authentication/) explains each record and the current requirements.

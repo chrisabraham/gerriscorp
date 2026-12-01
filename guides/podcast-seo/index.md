@@ -10,7 +10,7 @@ Search engines index text. A podcast is audio wrapped in a feed that podcast app
 
 ## Give every episode its own page
 
-One episode, one address, forever. The page carries the title, the date, the running time, the cover art, a player, the full show notes, and links to listen in the major apps. Keep the address stable even if you later edit the title on your host, because every link and every search ranking points to that address.
+One episode, one address, forever. The page carries the title, the date, the running time, the cover art, a player, the full [show notes](https://christopherabraham.com/guides/show-notes-cascade/), and links to listen in the major apps. Keep the address stable even if you later edit the title on your host, because every link and every search ranking points to that address.
 
 The player can stream straight from the audio file listed in your feed. The host keeps counting downloads, and your page keeps the search value.
 
@@ -31,8 +31,8 @@ Schema.org has types built for this. Mark each page as a `PodcastEpisode` with i
 Custom covers per episode help in image search and social shares, but only if the alt text says what each image shows. Describe the picture in a sentence, quote any words that appear in it, and skip the "image of" lead-in. Screen reader users and text-only browsers get a caption; search engines get context.
 
 ## Get indexed quickly
-- **Sitemap:** list every episode page with its date, and submit it in Google Search Console and Bing Webmaster Tools.
-- **IndexNow:** ping Bing and the other participating engines the moment a new episode page goes live.
+- **Sitemap:** list every episode page with its date, and submit it in Google [Search Console](https://christopherabraham.com/services/search-console/) and Bing Webmaster Tools.
+- **[IndexNow](https://gerris.ai/guides/what-is-indexnow/):** ping Bing and the other participating engines the moment a new episode page goes live.
 - **Internal links:** link each episode to the previous and next ones, and keep a full archive page, so crawlers can reach the whole catalog.
 - **Feed link:** put your site's address in your host's show settings, so the apps link listeners back to it.
 

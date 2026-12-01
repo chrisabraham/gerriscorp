@@ -14,11 +14,11 @@ Forensic diagnosis and technical direction, working alongside the client's contr
 
 ### Track one: rendering
 
-The product templates used Alpine.js to mount the specifications, FAQs, and reviews only when a visitor scrolled them into view, with `x-intersect` wrapped around `x-if`. Googlebot never scrolls the way a person does, so those sections never mounted. A Screaming Frog crawl extracted thousands of words from category pages but only 250 to 400 words from flagship product pages that weighed more than 1.2 MB. Search Console showed a selective cluster of product URLs in "Crawled, currently not indexed," while the rest of the site indexed normally.
+The product templates used Alpine.js to mount the specifications, FAQs, and reviews only when a visitor scrolled them into view, with `x-intersect` wrapped around `x-if`. Googlebot never scrolls the way a person does, so those sections never mounted. A [Screaming Frog](https://christopherabraham.com/guides/screaming-frog-licence/) crawl extracted thousands of words from category pages but only 250 to 400 words from flagship product pages that weighed more than 1.2 MB. [Search Console](https://christopherabraham.com/services/search-console/) showed a selective cluster of product URLs in "Crawled, currently [not indexed](https://christopherabraham.com/services/indexing/)," while the rest of the site indexed normally.
 
 ### Track two: backlinks and redirects
 
-In the same period, a spike of spam, adult, and warez backlinks arrived, mostly from cloud-hosting address ranges, alongside a 301 redirect problem. I kept this on its own track, collected the evidence, and asked for upgraded Search Console access to examine it properly, without folding it into the rendering story.
+In the same period, a spike of spam, adult, and warez backlinks arrived, mostly from cloud-hosting address ranges, alongside a [301 redirect](https://gerriscorp.com/guides/301-redirects/) problem. I kept this on its own track, collected the evidence, and asked for upgraded Search Console access to examine it properly, without folding it into the rendering story.
 
 ## What I recommended
 - Render the product sections in the server's HTML and keep the scroll animation as progressive enhancement.

@@ -6,7 +6,7 @@
 
 Suspensions, failed video verifications, profiles that are live in public and stuck in the dashboard, and access problems across managed profiles.
 
-A Google Business Profile is often the first thing a local customer sees, and when it's suspended or stuck, calls and visits drop at once. Google handles these cases through automated systems, an appeals process, and a support queue that moves at its own pace. The cases I take are the hard ones: repeated suspensions, verification loops, duplicate or split profiles, and accounts where one problem has spread to every profile they manage.
+A [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/) is often the first thing a local customer sees, and when it's suspended or stuck, calls and visits drop at once. Google handles these cases through automated systems, an appeals process, and a support queue that moves at its own pace. The cases I take are the hard ones: repeated suspensions, verification loops, duplicate or split profiles, and accounts where one problem has spread to every profile they manage.
 
 ## Advisory work, priced for the effort
 
@@ -44,7 +44,7 @@ Google's appeal reviews take anywhere from days to several weeks, and complex ca
 
 ### Do you manage profiles that aren't suspended?
 
-Yes, as part of local SEO within [ongoing support](https://gerriscorp.com/services/ongoing-support/) or a broader SEO engagement.
+Yes, as part of [local SEO](https://christopherabraham.com/services/local-seo/) within [ongoing support](https://gerriscorp.com/services/ongoing-support/) or a broader SEO engagement.
 
 [Book a profile diagnostic](https://gerriscorp.com/contact/)
 

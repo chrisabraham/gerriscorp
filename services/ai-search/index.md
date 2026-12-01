@@ -8,7 +8,7 @@ People now ask ChatGPT, Claude, Gemini, Perplexity, and Google's AI Overviews an
 
 ## SEO, AEO, and GEO
 
-**SEO** is search engine optimization. **AEO**, answer engine optimization, shapes content so it directly answers the questions people ask. **GEO**, generative engine optimization, makes your business easy for AI systems to find, understand, and cite. All three rest on the same foundation: crawlable pages, clear answers, consistent facts, accurate structured data, and a site that loads fast. The [guide to how AI assistants decide what to say](https://gerriscorp.com/guides/ai-assistants/) explains the mechanics.
+**SEO** is search engine optimization. **AEO**, [answer engine optimization](https://gerris.ai/guides/what-is-answer-engine-optimization/), shapes content so it directly answers the questions people ask. **GEO**, [generative engine optimization](https://gerris.ai/guides/what-is-generative-engine-optimization/), makes your business easy for AI systems to find, understand, and cite. All three rest on the same foundation: crawlable pages, clear answers, consistent facts, accurate [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), and a site that loads fast. The [guide to how AI assistants decide what to say](https://gerriscorp.com/guides/ai-assistants/) explains the mechanics.
 
 ## AI search readiness audit
 
@@ -36,7 +36,7 @@ For founders, experts, and brands: consistent facts across your site and the pro
 
 ## Measurement
 
-AI answers vary by phrasing, location, and time, so I measure with a fixed prompt set run on a schedule, plus referral traffic from AI assistants in analytics. I report trends and specific corrections, and I'm candid about what the data can and can't show.
+AI answers vary by phrasing, location, and time, so I measure with a fixed prompt set run on a schedule, plus referral traffic from [AI assistants](https://gerriscorp.com/guides/ai-assistants/) in analytics. I report trends and specific corrections, and I'm candid about what the data can and can't show.
 
 This site follows its own advice: static HTML, structured data on every page, an [llms.txt](https://gerriscorp.com/llms.txt) file, Markdown versions of every page, and a full-text [llms-full.txt](https://gerriscorp.com/llms-full.txt).
 
@@ -52,7 +52,7 @@ I improve the things that decide whether assistants mention you: the content and
 
 ### Is AI search optimization different from SEO?
 
-It builds on SEO. Most AI assistants search the web before answering, so strong technical SEO is the price of entry. AI search adds a focus on direct answers, consistent facts, and the third-party sources assistants trust.
+It builds on SEO. Most AI assistants search the web before answering, so strong [technical SEO](https://gerriscorp.com/services/technical-seo/) is the price of entry. AI search adds a focus on direct answers, consistent facts, and the third-party sources assistants trust.
 
 **Related:** [How AI assistants decide what to say](https://gerriscorp.com/guides/ai-assistants/) · [JavaScript SEO](https://gerriscorp.com/guides/javascript-seo/) · [Strategic advisory](https://gerriscorp.com/services/advisory/)
 

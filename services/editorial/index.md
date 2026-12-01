@@ -15,7 +15,7 @@ Founders, experts, and executives who have more to say than time to write it; sh
 2. **Voice rules.** Your words, your banned words, your habits, your sense of humor, and the constructions you can't stand, written down once and applied to every draft. AI prose has recognizable tics, and the rules strip them.
 3. **Draft and revision.** I draft with AI, revise by hand, and send it to you to read.
 4. **The check.** Every claim is traced before publication, described below.
-5. **Publication.** A search-ready title and description, structured data, images with alt text, and links to the pages the piece supports.
+5. **Publication.** A search-ready title and description, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), images with alt text, and links to the pages the piece supports.
 
 ## What the check covers
 - Names, titles, dates, ages, places, and figures, confirmed against primary or reputable sources and cited in the piece.
@@ -28,7 +28,7 @@ With the finished piece you get a short list of what the check changed, why, and
 
 ## Why it matters for search
 
-Google's spam policies target content produced at scale to manipulate rankings and content that misleads readers, whatever tool wrote it. Accurate pages with named sources are the ones AI assistants are most willing to quote. For checking AI claims yourself, see [how to fact check a confident AI answer about SEO](https://gerriscorp.com/guides/fact-check-ai-seo/).
+Google's spam policies target content produced at scale to manipulate rankings and content that misleads readers, whatever tool wrote it. Accurate pages with named sources are the ones [AI assistants](https://gerriscorp.com/guides/ai-assistants/) are most willing to quote. For checking AI claims yourself, see [how to fact check a confident AI answer about SEO](https://gerriscorp.com/guides/fact-check-ai-seo/).
 
 ## Engagement
 

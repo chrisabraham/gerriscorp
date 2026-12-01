@@ -8,15 +8,15 @@ Spotify, Apple, and YouTube own the pages your show appears on. I give the show 
 
 ## Why a show needs one
 
-Search engines and AI assistants read text. A feed full of audio gives them almost nothing to work with, and the episode pages the platforms generate are thin and identical. A page per episode, carrying the full transcript, turns every hour you've recorded into something a person can find by searching for what you talked about. The platform pages also belong to the platform, and a platform can shut down a directory overnight, the way Google Podcasts closed in 2024.
+Search engines and [AI assistants](https://gerriscorp.com/guides/ai-assistants/) read text. A feed full of audio gives them almost nothing to work with, and the episode pages the platforms generate are thin and identical. A page per episode, carrying the full transcript, turns every hour you've recorded into something a person can find by searching for what you talked about. The platform pages also belong to the platform, and a platform can shut down a directory overnight, the way Google Podcasts closed in 2024.
 
 ## What I deliver
 - A generator, written in Python with OpenAI Codex and Claude Code, that reads your feed and writes the whole site as static HTML.
-- Episode pages at permanent addresses, each with cover art, a player that streams from your host, the show notes, a transcript, and a glossary when an episode calls for one.
+- Episode pages at permanent addresses, each with cover art, a player that streams from your host, the [show notes](https://christopherabraham.com/guides/show-notes-cascade/), a transcript, and a glossary when an episode calls for one.
 - Search titles and descriptions for every episode, drafted with AI and reviewed by hand, and alt text for every cover.
-- PodcastSeries and PodcastEpisode structured data, a sitemap, an llms.txt file, and an RSS feed of the site.
+- PodcastSeries and PodcastEpisode [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), a sitemap, an llms.txt file, and an RSS feed of the site.
 - A 1,200 by 630 share card for every episode, carrying the cover and the episode title, so links posted to social platforms show in full.
-- An archive, an about page with every place to listen, and room for written articles alongside the episodes.
+- An archive, an [about page](https://christopherabraham.com/guides/about-page-ai/) with every place to listen, and room for written articles alongside the episodes.
 
 ## The daily job
 
@@ -28,7 +28,7 @@ The domain and the repository are registered to you. Shows that already publish 
 
 ## Running costs
 
-GitHub Pages hosts the site and Cloudflare handles DNS. Neither charges for a site like this, so the domain is the only bill unless you host your own audio, where R2 bills for storage past its free allowance. Nothing on the server needs patching, because nothing runs on the server.
+[GitHub Pages](https://gerris.ai/services/github-pages-websites/) hosts the site and Cloudflare handles DNS. Neither charges for a site like this, so the domain is the only bill unless you host your own audio, where R2 bills for storage past its free allowance. Nothing on the server needs patching, because nothing runs on the server.
 
 ## After launch
 

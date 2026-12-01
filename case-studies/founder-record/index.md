@@ -12,7 +12,7 @@ The subject and the investigator. It is the same work I do for founders and exec
 
 ## The errors and where they came from
 
-**The founding year.** One answer said I started Gerris Corp in 2007. Gerris started in 2012; 2007 is when Mark Harrison and I launched Abraham Harrison. The answer quoted my own About page, which listed both companies and both years in one sentence. The model kept the first year and attached it to the second company. I gave each company its own line and its own year.
+**The founding year.** One answer said I started Gerris Corp in 2007. Gerris started in 2012; 2007 is when Mark Harrison and I launched Abraham Harrison. The answer quoted my own [About page](https://christopherabraham.com/guides/about-page-ai/), which listed both companies and both years in one sentence. The model kept the first year and attached it to the second company. I gave each company its own line and its own year.
 
 **The rename.** Google's AI Mode reported that I run "Gerris Digital (formerly Gerris Corp)." No rename ever happened. The name Gerris Digital appeared on three pages of chrisabraham.com, my personal archive, and one of those pages is a long biography written by an AI research tool, which says Abraham Harrison "merged with other entities to form Gerris Corp (Gerris Digital)." Faced with two names for one firm, the answer engine reconciled them by inventing a history. The fix is one name everywhere, and a correction note on the AI-written page.
 
