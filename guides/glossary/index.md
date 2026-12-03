@@ -1,10 +1,10 @@
 > Plain definitions of technical SEO, AI search, site speed, and email terms: AEO, GEO, canonical tags, Core Web Vitals, DMARC, IndexNow, llms.txt, and many more.
 >
-> Source: https://gerriscorp.com/guides/glossary/ · Updated 2026-11-16 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/glossary/ · Updated 2026-12-03 · By Chris Abraham, Gerris Corp
 
 # Glossary of SEO, AI search, and technical website terms
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated November 16, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated December 3, 2026
 
 Plain definitions of the terms that come up in my work, written so each one makes sense on its own. The [index](https://gerriscorp.com/site-index/) lists every page where a term comes up.
 
@@ -19,6 +19,9 @@ Shaping content so it directly answers the questions people ask, in a form that 
 
 **AGENTS.md**
 A Markdown file at the root of a repository holding the build steps, checks, and house rules that AI coding agents read before they work. Codex, Cursor, Gemini CLI, and many other agents look for it. See [Several AI agents, one repository](https://gerriscorp.com/guides/ai-agents-one-repository/).
+
+**AI citation**
+When an AI answer names its source with a link, the linked page holds a citation. Citation counts are reported per prompt set, because one answer proves nothing about the next.
 
 **AI Mode**
 Google Search's conversational, AI-generated search experience, which answers questions with a written response and links, built on Google's search index.
@@ -35,6 +38,9 @@ A text description of an image in the HTML alt attribute, read aloud by screen r
 **Amara's law**
 Roy Amara's observation that people overestimate a technology's effect in the short run and underestimate it in the long run. It's the first test in [hype or real shift](https://gerriscorp.com/guides/hype-or-shift/).
 
+**Answer engine**
+Any system that answers a question directly instead of returning documents to read: AI Overviews, Perplexity, ChatGPT search, and their peers. The unit of success is being quoted inside the answer.
+
 **Backlink**
 A link on someone else's website that points to a page on yours. Links are one of the signals search engines use to judge which pages deserve to rank, so a migration or redesign has to carry them to the new addresses.
 
@@ -43,6 +49,15 @@ Brand Indicators for Message Identification: a DNS record that lets supporting i
 
 **Bing Webmaster Tools**
 Microsoft's free service for monitoring a site in Bing, whose index also feeds Microsoft Copilot and other AI assistants.
+
+**Blogger outreach**
+Personal contact with independent publishers, historically bloggers, to earn coverage of a product or finding. It predates the term digital PR and still describes the same emails, sent one publisher at a time.
+
+**Brand mention**
+Any reference to a brand in text another system can read, linked or unlinked. Models learn which companies belong to a market largely from mentions, which is why uncited mentions still move AI answers.
+
+**Brand SERP**
+What a search for the company's own name returns: website, social profiles, review platforms, press, and the knowledge panel. Prospects read it as a reference check, so it is maintained like one.
 
 **Canonical tag**
 A link element that tells search engines which URL is the preferred version of a page when several URLs show the same or similar content. Google treats it as a strong hint.
@@ -116,6 +131,9 @@ EU Directive 2019/882, applied since June 28, 2025, requiring accessible e-comme
 **[Faceted navigation](https://gerriscorp.com/guides/faceted-navigation/)**
 The filter links on a catalog or listing site that combine choices such as size, color, and price into new URLs. Every combination can become a page, so the crawl needs rules; see [faceted navigation SEO](https://gerriscorp.com/guides/faceted-navigation/).
 
+**Featured snippet**
+The extracted passage Google lifts from a page and displays above the ordinary results for a question. The passage is chosen from pages that already rank, and its wording often reappears inside AI answers.
+
 **Force push**
 A Git push that overwrites the shared branch even when it holds commits the pusher never saw, which deletes other people's work. `--force-with-lease` refuses if the branch moved. See [Several AI agents, one repository](https://gerriscorp.com/guides/ai-agents-one-repository/).
 
@@ -161,11 +179,23 @@ Links between pages of the same website. They carry readers to the next useful p
 **JSON-LD**
 A format for adding structured data to a page in a script block, recommended by Google for schema.org markup.
 
+**Knowledge graph**
+A search engine's structured store of entities and the facts and relationships between them. Google's graph draws on sources including Wikipedia, Wikidata, and licensed data, and it supplies the knowledge panel.
+
+**Knowledge panel**
+The summary box shown for an entity search, carrying name, description, address, and identifiers drawn from the knowledge graph. A claimed panel accepts suggested edits from the entity's verified representative.
+
 **LCP (Largest Contentful Paint)**
 A Core Web Vital measuring how long the largest visible element, usually a hero image or headline, takes to appear. Good is 2.5 seconds or less.
 
+**Link earning**
+Acquiring backlinks because the target page is the best source for a claim, rather than by payment, exchange, or placement networks. Earned links are slower to win and harder for a spam update to discount.
+
 **llms.txt**
 A proposed convention, introduced in 2024, for a plain Markdown file at a site's root that summarizes the site and links to its key pages for language models. Adoption by AI companies is still emerging. This site publishes [one](https://gerriscorp.com/llms.txt).
+
+**Manual action**
+A human-applied penalty recorded in Search Console under Security and Manual actions. Each one names the violation and the page scope, and lifting it requires fixing the pages and filing for reconsideration.
 
 **Material connection**
 Any tie between an endorser and a brand that the audience wouldn't expect, such as payment, free product, family, or employment. The FTC expects it disclosed in each post. See [vetting a creator before a sponsorship](https://gerriscorp.com/guides/vet-an-influencer/).
@@ -176,11 +206,17 @@ A short summary of a page in its HTML head, often shown under the title in searc
 **Migration**
 Moving a website to a new domain, platform, or structure. The search work is the inventory of old URLs, the redirect map, and the checks in the weeks after launch; see [the website migration SEO checklist](https://gerriscorp.com/guides/migration-checklist/).
 
+**NAP consistency**
+Name, address, and phone number stated identically across a business's website, profiles, and directory listings. Disagreements between listings read to engines as different businesses or as unreliable data about one.
+
 **noindex**
 A meta robots instruction, or an X-Robots-Tag response header, telling search engines to keep a page out of the index. The page can still be crawled, and the links on it can still be followed.
 
 **OAI-SearchBot**
 OpenAI's crawler for ChatGPT search. It's controlled separately from GPTBot, the training crawler, so a site can appear in ChatGPT answers while declining to be used for training.
+
+**Online reputation management (ORM)**
+Planned work on the public record of a person or company: listings, reviews, coverage, and search results. Durable ORM changes the underlying record; cosmetic ORM only rearranges the first page for a while.
 
 **Orange cloud (proxied)**
 A Cloudflare DNS record whose traffic runs through Cloudflare's network, gaining caching, compression, and attack protection. Gray means Cloudflare answers DNS and steps aside.
@@ -203,8 +239,14 @@ The folder of code and content Git tracks, along with its full history. Owning t
 **Restore drill**
 Rebuilding a website from its backup on a separate server, timed and written down, to prove the backup is complete before an emergency. See [restore drills](https://gerriscorp.com/guides/restore-drills/).
 
+**Review management**
+The operating routine for customer reviews: request, monitor, respond, and route complaints to whoever can fix them. Selective solicitation of satisfied customers is gating and breaches both platform policy and the FTC review rule.
+
 **robots.txt**
 A file at a site's root that tells crawlers which paths they may fetch. It controls crawling, not indexing; a blocked page can still appear in results if other sites link to it.
+
+**sameAs**
+In schema markup, the property that ties an entity to its authoritative profiles elsewhere, from a LinkedIn page to a Wikidata item. It closes the loop between a website's claims about itself and the records engines already hold.
 
 **Scaled content abuse**
 The spam policy covering mass-produced pages made mainly to rank, by any method, human or machine. Google's 2026 spam updates focused on it.
@@ -212,8 +254,20 @@ The spam policy covering mass-produced pages made mainly to rank, by any method,
 **Schema.org**
 The shared vocabulary search engines use for structured data, describing organizations, people, products, services, articles, events, and much more.
 
+**Search Generative AI**
+The Search Console control that includes or excludes a property from Google's generative AI performance reporting. The control is about measurement: excluding a property hides its AI appearances from its own reports.
+
+**Search intent**
+The job behind a query, classed as informational, navigational, commercial, or transactional. Ranking systems reward the page whose format matches the dominant intent, which is why a product page rarely wins a how-to query.
+
+**Sentiment**
+Measured tone toward a brand across reviews, press, forums, and generated answers. Sentiment is an input to reputation work, not a vanity score: the sources engines retrieve carry their tone into the answers built from them.
+
 **SEO (search engine optimization)**
 The work of making a website easy for search engines to crawl, understand, and rank for the questions buyers ask. It covers the technical health of the site, content that answers in full, and the links and listings that confirm the business behind it.
+
+**SERP**
+The results page itself, short for search engine results page. A modern SERP mixes organic links with maps, shopping, video, and AI-generated text, and each element competes for the same attention.
 
 **Server-side rendering**
 Generating a page's full HTML on the server before sending it, so browsers and crawlers receive the content without running JavaScript. Static generation does the same at build time.
@@ -242,11 +296,17 @@ Machine-readable information about a page, usually schema.org in JSON-LD, descri
 **Title tag**
 The HTML title of a page, shown in browser tabs and usually as the headline of a search result. Usually 50 to 60 characters.
 
+**Topical authority**
+Evidence, accumulated across a site, that it covers a subject thoroughly: depth on the central questions, coverage of the supporting ones, and internal links that show the structure. Engines reward it with rankings across the whole subject.
+
 **TTFB (time to first byte)**
 How long a browser waits for the first byte of a server's response. Slow TTFB delays everything else, and caching and CDNs reduce it.
 
 **WCAG (Web Content Accessibility Guidelines)**
 The W3C accessibility standard, now at version 2.2. Level AA is the benchmark US courts and EU standards most often point to. See [accessibility remediation](https://gerriscorp.com/services/accessibility/).
+
+**Wikipedia**
+The open encyclopedia edited under notability and conflict-of-interest rules. Its articles are primary inputs to knowledge graphs and model training, so their accuracy matters commercially, and subjects may request corrections through talk pages rather than editing directly.
 
 **Worktree**
 An extra working folder attached to the same Git repository, on its own branch, so two jobs can change files without touching each other's copy. See [Several AI agents, one repository](https://gerriscorp.com/guides/ai-agents-one-repository/).
