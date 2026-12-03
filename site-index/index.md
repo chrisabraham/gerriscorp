@@ -4,7 +4,7 @@
 
 # Index
 
-Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 515 headings drawn from 144 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
+Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 515 headings drawn from 147 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
 
 Names of people run surname first, and "See also" leads to neighboring headings. Short definitions live in the [glossary](https://gerriscorp.com/guides/glossary/), and the [site map](https://gerriscorp.com/sitemap/) lists every page by section.
 
@@ -139,7 +139,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - what to do this quarter, [AI Assistants](https://gerriscorp.com/guides/ai-assistants/)
   - which index feeds which assistant, [AI Assistants](https://gerriscorp.com/guides/ai-assistants/)
 
-- AI coding assistants, **[AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/)**, [The SEO Superpower](https://gerriscorp.com/guides/seo-superpower/), [Several AI Agents, One Repository](https://gerriscorp.com/guides/ai-agents-one-repository/). *See also* [Claude Code](https://gerriscorp.com/site-index/#ix-claude-code)
+- AI coding assistants, **[AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/)**, [The SEO Superpower](https://gerriscorp.com/guides/seo-superpower/), [AI Coding Assistants Six Months On](https://gerriscorp.com/guides/ai-coding-assistants-six-months-on/), [Several AI Agents, One Repository](https://gerriscorp.com/guides/ai-agents-one-repository/). *See also* [Claude Code](https://gerriscorp.com/site-index/#ix-claude-code)
   - accountability, [AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/)
   - project memory files, [AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/)
   - rules turned into checks, [AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/)
@@ -1152,7 +1152,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - removing access, [Repository Access](https://gerriscorp.com/guides/repository-access/)
   - secrets and push protection, [Repository Access](https://gerriscorp.com/guides/repository-access/)
 
-- reputation management, [Services](https://gerriscorp.com/services/), [Advisory](https://gerriscorp.com/services/advisory/), **[Reputation](https://gerriscorp.com/services/reputation/)**, [Personal Information Removal](https://gerriscorp.com/guides/personal-information-removal/), [Reputation Management Requires Change](https://gerriscorp.com/guides/reputation-management-requires-change/), [Citation Provenance](https://gerriscorp.com/guides/citation-provenance/). *See also* [personal information removal](https://gerriscorp.com/site-index/#ix-personal-information-removal)
+- reputation management, [Services](https://gerriscorp.com/services/), [Advisory](https://gerriscorp.com/services/advisory/), **[Reputation](https://gerriscorp.com/services/reputation/)**, [Personal Information Removal](https://gerriscorp.com/guides/personal-information-removal/), [Reputation Management Requires Change](https://gerriscorp.com/guides/reputation-management-requires-change/), [Wikipedia and Wikidata for Companies](https://gerriscorp.com/guides/wikipedia-and-wikidata-for-companies/), [Brand Mentions in AI Answers](https://gerriscorp.com/guides/brand-mentions-in-ai-answers/), [Citation Provenance](https://gerriscorp.com/guides/citation-provenance/). *See also* [personal information removal](https://gerriscorp.com/site-index/#ix-personal-information-removal)
   - auditing the record, [Reputation](https://gerriscorp.com/services/reputation/)
   - changing the behavior first, [Reputation Management Requires Change](https://gerriscorp.com/guides/reputation-management-requires-change/)
   - correcting AI answers, [Reputation](https://gerriscorp.com/services/reputation/)

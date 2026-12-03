@@ -494,7 +494,8 @@
    "pages": [
     "guides/ai-coding-assistants",
     "guides/seo-superpower",
-    "guides/ai-agents-one-repository"
+    "guides/ai-agents-one-repository",
+    "guides/ai-coding-assistants-six-months-on"
    ],
    "subs": {
     "written specs": [
@@ -5614,7 +5615,9 @@
     "services/reputation",
     "guides/personal-information-removal",
     "guides/reputation-management-requires-change",
-    "guides/citation-provenance"
+    "guides/citation-provenance",
+    "guides/wikipedia-and-wikidata-for-companies",
+    "guides/brand-mentions-in-ai-answers"
    ],
    "subs": {
     "auditing the record": [

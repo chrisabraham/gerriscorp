@@ -97,6 +97,8 @@ FILES += ["guides/reputation-management-requires-change"]
 
 # Privacy policy promise guide, November 28, 2026.
 FILES += ["guides/privacy-policy-promise"]
+FILES += ["guides/ai-coding-assistants-six-months-on", "guides/wikipedia-and-wikidata-for-companies",
+          "guides/brand-mentions-in-ai-answers"]
 SERVICE_GROUPS[1][1].append("services/indexing-audit/")
 
 # Pages live on the site with sources in src/ but missing from FILES, restored

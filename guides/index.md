@@ -17,10 +17,12 @@ Plain explanations of the problems I'm hired to fix, written for 2026 and kept u
 - [Repositories plus super intelligence: the SEO superpower](https://gerriscorp.com/guides/seo-superpower/): why SEOs need Git and AI coding assistants together, what it looks like in practice, and how to start.
 - [How to give an outside SEO safe access to your code repository](https://gerriscorp.com/guides/repository-access/): one repository, the Read role first, protected main, deploy previews, no secrets, and a clean exit.
 - [How to use AI coding assistants on a business website safely](https://gerriscorp.com/guides/ai-coding-assistants/): specs, project memory, automated checks, review, and keeping secrets and production out of reach.
+- [AI coding assistants on client sites six months on](https://gerriscorp.com/guides/ai-coding-assistants-six-months-on/): the repository discipline after a season of real client work, the build gates and read back verification that catch confident errors, and what the assistants still get wrong.
 - [Several AI agents, one repository](https://gerriscorp.com/guides/ai-agents-one-repository/): separate checkouts, fetch first, no force pushes, one rule file, and checks that catch what a diff hides.
 - [How to let AI agents use your website without new risk](https://gerriscorp.com/guides/ai-agents-on-your-website/): how agents identify themselves, the firewall and form settings that turn them away, and guarding pages from planted text.
 - [Citation gap analysis](https://gerriscorp.com/guides/citation-gap-analysis/): collect the sources AI cites when it names your competitors, sort them by type, and rank the ones that leave you out.
 - [Citation provenance: who really said that about you](https://gerriscorp.com/guides/citation-provenance/): who wrote the praise AI search repeats, and why provenance is the new reference check.
+- [Brand mentions in AI answers and why they matter most](https://gerriscorp.com/guides/brand-mentions-in-ai-answers/): the uncited half of AI visibility, where engines learn the associations they repeat, and how to measure mentions with fixed prompt sets.
 - [Where teams get stuck in AI search: the folklore tier](https://gerriscorp.com/guides/stuck-in-the-folklore/): the purchasable rituals that trap most teams, and the diagnostic that shows the way out.
 - [Content briefs for pages AI search will quote](https://gerriscorp.com/guides/content-briefs/): the question, the expert's answer, the evidence, and the page's limits, settled before anyone writes.
 - [Your public GitHub README is a source AI reads](https://gerriscorp.com/guides/readme-ai-source/): keep it current, point it to the live site, and keep private notes out.
@@ -86,6 +88,7 @@ Plain explanations of the problems I'm hired to fix, written for 2026 and kept u
 - [How to write a privacy policy your website can keep](https://gerriscorp.com/guides/privacy-policy-promise/): the readers who actually enforce it, the sentences that cause trouble, a one hour inventory of the stack, and the annual habit that keeps it true.
 - [How to remove your personal information from data brokers and search](https://gerriscorp.com/guides/personal-information-removal/): opt-outs, Google's Results about you, and California's DROP.
 - [Why reputation management only works when the behavior changes](https://gerriscorp.com/guides/reputation-management-requires-change/): what cleanup can do, what it cannot outrun, the law of diminishing returns, and the order the work runs in once the change is real.
+- [Wikipedia and Wikidata for companies: what is allowed](https://gerriscorp.com/guides/wikipedia-and-wikidata-for-companies/): the conflict of interest and paid editing rules as Wikipedia states them, talk page requests, notability, and why the Wikidata record feeds knowledge panels and AI answers.
 
 ## Vendors, developers, and technology decisions
 - [Test an AI pilot against real work](https://gerriscorp.com/guides/ai-pilot-tests/): examples, expected behavior, retries, permissions, and a downloadable test case worksheet.
