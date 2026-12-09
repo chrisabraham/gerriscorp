@@ -58,7 +58,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Glossary of SEO, AI search, and technical website terms">
 <meta property="article:published_time" content="2026-10-05">
-<meta property="article:modified_time" content="2026-12-03">
+<meta property="article:modified_time" content="2026-12-08">
 <meta property="article:author" content="https://chrisabraham.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Glossary of SEO, AEO, GEO, and technical website terms">
@@ -790,7 +790,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
    },
    "primaryImageOfPage": "https://gerriscorp.com/cards/guides-glossary.png",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-03",
+   "dateModified": "2026-12-08",
    "author": {
     "@id": "https://chrisabraham.com/#person"
    },
@@ -838,10 +838,10 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     "@id": "https://gerriscorp.com/#org"
    },
    "datePublished": "2026-10-05",
-   "dateModified": "2026-12-03",
+   "dateModified": "2026-12-08",
    "image": "https://gerriscorp.com/cards/guides-glossary.png",
    "inLanguage": "en-US",
-   "wordCount": 3279,
+   "wordCount": 3502,
    "citation": []
   },
   {
@@ -1101,6 +1101,16 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     },
     {
      "@type": "DefinedTerm",
+     "@id": "https://gerriscorp.com/guides/glossary/#content-signal",
+     "name": "Content-Signal",
+     "description": "A preference a site declares in robots.txt for how crawlers may use its content, stated as values such as search=yes, ai-input=yes, and ai-train=no. It expresses the site's terms in machine-readable form; which crawlers honor it is their decision.",
+     "url": "https://gerriscorp.com/guides/glossary/#content-signal",
+     "inDefinedTermSet": {
+      "@id": "https://gerriscorp.com/guides/glossary/#terms"
+     }
+    },
+    {
+     "@type": "DefinedTerm",
      "@id": "https://gerriscorp.com/guides/glossary/#core-update",
      "name": "Core update",
      "description": "A broad recalibration of Google's ranking systems, announced a few times a year and logged on the Search Status Dashboard. Losses after one reflect being outranked, and Google says recovery can take months.",
@@ -1115,6 +1125,16 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
      "name": "Core Web Vitals",
      "description": "Google's three page experience metrics: Largest Contentful Paint, Interaction to Next Paint, and Cumulative Layout Shift, measured from real Chrome users.",
      "url": "https://gerriscorp.com/guides/glossary/#core-web-vitals",
+     "inDefinedTermSet": {
+      "@id": "https://gerriscorp.com/guides/glossary/#terms"
+     }
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "https://gerriscorp.com/guides/glossary/#corroboration",
+     "name": "Corroboration",
+     "description": "The step in Google's AI pipeline where a candidate answer is checked against independent web results, data feeds, and the Knowledge Graph before it is shown. A claim several independent sources support carries more weight than the same claim repeated on one page.",
+     "url": "https://gerriscorp.com/guides/glossary/#corroboration",
      "inDefinedTermSet": {
       "@id": "https://gerriscorp.com/guides/glossary/#terms"
      }
@@ -1331,10 +1351,30 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     },
     {
      "@type": "DefinedTerm",
+     "@id": "https://gerriscorp.com/guides/glossary/#google-extended",
+     "name": "Google-Extended",
+     "description": "A robots.txt policy token with no crawler of its own. Disallowing it limits training and grounding in Gemini Apps and Vertex AI. It has no effect on Google Search inclusion or on AI Overviews in either direction, and confusing it with the Search Console Search generative AI setting is a common audit finding.",
+     "url": "https://gerriscorp.com/guides/glossary/#google-extended",
+     "inDefinedTermSet": {
+      "@id": "https://gerriscorp.com/guides/glossary/#terms"
+     }
+    },
+    {
+     "@type": "DefinedTerm",
      "@id": "https://gerriscorp.com/guides/glossary/#google-search-console",
      "name": "Google Search Console",
      "description": "Google's free service for monitoring how a site appears in Google Search: indexing, queries, clicks, Core Web Vitals, and errors.",
      "url": "https://gerriscorp.com/guides/glossary/#google-search-console",
+     "inDefinedTermSet": {
+      "@id": "https://gerriscorp.com/guides/glossary/#terms"
+     }
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "https://gerriscorp.com/guides/glossary/#grounding",
+     "name": "Grounding",
+     "description": "The step in an AI search pipeline where the model's answer is tied to retrieved sources: web results, data feeds, and the Knowledge Graph. Grounding is what makes a citation possible; a page the system never retrieved cannot be cited.",
+     "url": "https://gerriscorp.com/guides/glossary/#grounding",
      "inDefinedTermSet": {
       "@id": "https://gerriscorp.com/guides/glossary/#terms"
      }
@@ -1575,6 +1615,16 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
      "name": "Pull request",
      "description": "A proposed set of changes to a repository, presented for review and comment before it's merged. Requiring one for every change gives an owner a complete history; see hiring developers.",
      "url": "https://gerriscorp.com/guides/glossary/#pull-request",
+     "inDefinedTermSet": {
+      "@id": "https://gerriscorp.com/guides/glossary/#terms"
+     }
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "https://gerriscorp.com/guides/glossary/#query-fan-out",
+     "name": "Query fan-out",
+     "description": "What an AI search system does with one question: it runs several related searches of its own, then grounds its answer in the combined results. A page can be cited for a question nobody typed, because the system's own follow-up search found it.",
+     "url": "https://gerriscorp.com/guides/glossary/#query-fan-out",
      "inDefinedTermSet": {
       "@id": "https://gerriscorp.com/guides/glossary/#terms"
      }
@@ -1899,7 +1949,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p class="crumbs"><a href="../../">Home</a> › <a href="../../guides/">Guides</a> › Glossary</p>
 <main id="main">
 <h1>Glossary of SEO, AI search, and technical website terms</h1>
-<p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-05">October 5, 2026</time> · Updated <time datetime="2026-12-03">December 3, 2026</time></p>
+<p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-05">October 5, 2026</time> · Updated <time datetime="2026-12-08">December 8, 2026</time></p>
 <p class="lead">Plain definitions of the terms that come up in my work, written so each one makes sense on its own. The <a href="../../site-index/">index</a> lists every page where a term comes up.</p>
 
 <dl class="glossary">
@@ -1953,10 +2003,14 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
   <dd>Google's system for adjusting what GA4 and Google's other tags may store and measure, based on the consent each visitor gave. See <a href="../../guides/ga4-consent-mode/">Google Consent Mode v2 for GA4</a>.</dd>
   <dt id="content-brief">Content brief</dt>
   <dd>A one-page instruction that settles a page's question, answer, evidence, and limits before anyone writes. See <a href="../../guides/content-briefs/">writing a content brief</a>.</dd>
+  <dt id="content-signal">Content-Signal</dt>
+  <dd>A preference a site declares in robots.txt for how crawlers may use its content, stated as values such as search=yes, ai-input=yes, and ai-train=no. It expresses the site's terms in machine-readable form; which crawlers honor it is their decision.</dd>
   <dt id="core-update">Core update</dt>
   <dd>A broad recalibration of Google's ranking systems, announced a few times a year and logged on the Search Status Dashboard. Losses after one reflect being outranked, and Google says recovery can take months.</dd>
   <dt id="core-web-vitals">Core Web Vitals</dt>
   <dd>Google's three page experience metrics: Largest Contentful Paint, Interaction to Next Paint, and Cumulative Layout Shift, measured from real Chrome users.</dd>
+  <dt id="corroboration">Corroboration</dt>
+  <dd>The step in Google's AI pipeline where a candidate answer is checked against independent web results, data feeds, and the Knowledge Graph before it is shown. A claim several independent sources support carries more weight than the same claim repeated on one page.</dd>
   <dt id="crawl-budget">Crawl budget</dt>
   <dd>How many URLs a search engine is willing and able to crawl on a site in a given period. It matters mostly for large sites and sites with many low-value URLs.</dd>
   <dt id="crawled-currently-not-indexed">Crawled, currently not indexed</dt>
@@ -1999,8 +2053,12 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
   <dd>GitHub's hosting for static websites, which serves a site straight from a repository at no charge. This site runs on it; see <a href="../../guides/github-pages-website/">a real business website for the price of a domain name</a>.</dd>
   <dt id="google-business-profile"><a href="https://gerris.ai/guides/google-business-profile-ai-answers/">Google Business Profile</a></dt>
   <dd>The free Google listing that controls how a business appears in local search results and on Google Maps: address, hours, photos, reviews, and services. See <a href="../../services/google-business-profile/">Google Business Profile hard cases</a>.</dd>
+  <dt id="google-extended">Google-Extended</dt>
+  <dd>A robots.txt policy token with no crawler of its own. Disallowing it limits training and grounding in Gemini Apps and Vertex AI. It has no effect on Google Search inclusion or on AI Overviews in either direction, and confusing it with the Search Console Search generative AI setting is a common audit finding.</dd>
   <dt id="google-search-console">Google Search Console</dt>
   <dd>Google's free service for monitoring how a site appears in Google Search: indexing, queries, clicks, Core Web Vitals, and errors.</dd>
+  <dt id="grounding">Grounding</dt>
+  <dd>The step in an AI search pipeline where the model's answer is tied to retrieved sources: web results, data feeds, and the Knowledge Graph. Grounding is what makes a citation possible; a page the system never retrieved cannot be cited.</dd>
   <dt id="hreflang">hreflang</dt>
   <dd>An annotation that tells search engines which language or regional version of a page to show to which users.</dd>
   <dt id="hsts">HSTS (HTTP Strict Transport Security)</dt>
@@ -2049,6 +2107,8 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
   <dd>Building many pages from one template and a data set, such as a page for every location or product. The pages earn their place when each one answers its own query in full; see <a href="../../guides/programmatic-seo/">programmatic SEO, where it works and why Google ignores it</a>.</dd>
   <dt id="pull-request">Pull request</dt>
   <dd>A proposed set of changes to a repository, presented for review and comment before it's merged. Requiring one for every change gives an owner a complete history; see <a href="../../guides/hiring-developers/">hiring developers</a>.</dd>
+  <dt id="query-fan-out">Query fan-out</dt>
+  <dd>What an AI search system does with one question: it runs several related searches of its own, then grounds its answer in the combined results. A page can be cited for a question nobody typed, because the system's own follow-up search found it.</dd>
   <dt id="readme">README</dt>
   <dd>The introductory file at the top of a code repository. On a public GitHub repository it's a public page that AI assistants with web search read, so it should describe the live site; see <a href="../../guides/readme-ai-source/">your README is a source AI reads</a>.</dd>
   <dt id="registrar-lock">Registrar lock</dt>

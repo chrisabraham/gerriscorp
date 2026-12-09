@@ -1,10 +1,10 @@
 > A practical test for JavaScript SEO: compare raw and rendered HTML, check Search Console, find content that needs a scroll or click, and fix it on the server.
 >
-> Source: https://gerriscorp.com/guides/javascript-seo/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/javascript-seo/ · Updated 2026-12-08 · By Chris Abraham, Gerris Corp
 
 # How to tell if JavaScript is hiding your content from Google and AI
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated December 8, 2026
 
 A page can look complete in a browser and nearly empty to a crawler. When the important content depends on JavaScript, search engines may see less of it, later, and [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) may not see it at all.
 
@@ -13,6 +13,14 @@ A page can look complete in a browser and nearly empty to a crawler. When the im
 Googlebot renders pages with an up-to-date version of Chromium, so it can run JavaScript. Rendering happens in a queue after the initial crawl, though, and the renderer behaves like a very patient visitor who never clicks, never types, and never scrolls the way a person does. It loads the page with a tall viewport and takes a snapshot. Content that waits for a click, a real scroll event, or a user action can be missing from that snapshot.
 
 Most AI crawlers are simpler. GPTBot, ClaudeBot, PerplexityBot, and similar crawlers generally fetch the HTML the server sends and read it without running JavaScript. If your product details, prices, reviews, or answers exist only after scripts run, those crawlers see a shell.
+
+## What the AI fetchers actually read
+
+A study by Vercel and MERJ, published in December 2024, tested the fetchers the AI companies send and found that the ones from OpenAI, Anthropic, Meta, ByteDance, and Perplexity do not execute JavaScript. They take the HTML as served and stop there. I relied on that finding in a rule audit I wrote in November 2026, and it has held up in every crawl since: the wide net of AI fetching reads raw HTML.
+
+For a client-rendered site the consequence is plain. Google queues the page, renders it in Chromium, and usually finds the content late. The AI fetchers find the shell and move on. Product text, specifications, prices, reviews, and answers that exist only in the rendered DOM are absent from the material those systems ground their answers in, so the page cannot be cited for content it never showed them.
+
+I check a site the way the fetchers experience it: a plain fetch of the page, a crawl with rendering off, and a comparison against the rendered DOM, template by template. The five tests below are that check, in the order I run them.
 
 ## Five tests that settle it
 

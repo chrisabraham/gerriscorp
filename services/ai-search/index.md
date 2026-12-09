@@ -17,7 +17,7 @@ I test a set of real prompts across the major assistants, the questions your buy
 You get:
 - A record of the prompts, the answers, and the sources cited, so you can repeat the test later and measure change.
 - The errors, omissions, and outdated facts, ranked by how much they matter.
-- The technical blockers: content hidden behind JavaScript, crawlers blocked in robots rules, missing or wrong structured data.
+- The technical blockers: [content hidden behind JavaScript](https://gerriscorp.com/guides/javascript-seo/), crawlers blocked in robots rules, missing or wrong structured data.
 - A prioritized plan for the pages, facts, and sources you control.
 
 ## Content that answers the question
@@ -30,13 +30,13 @@ For founders, experts, and brands: consistent facts across your site and the pro
 
 ## Technical foundations
 - Important text present in the HTML your server sends, because most AI crawlers don't run JavaScript.
-- Deliberate robots rules for AI crawlers such as GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and Google-Extended.
+- Deliberate robots rules for AI crawlers such as GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and [Google-Extended](https://gerriscorp.com/guides/glossary/#google-extended).
 - An [llms.txt](https://gerriscorp.com/guides/glossary/#llms-txt) file and Markdown versions of key pages for language models.
 - Fast indexing through XML sitemaps and IndexNow, which notifies Bing and other engines of changes within minutes.
 
 ## Measurement
 
-AI answers vary by phrasing, location, and time, so I measure with a fixed prompt set run on a schedule, plus referral traffic from [AI assistants](https://gerriscorp.com/guides/ai-assistants/) in analytics. I report trends and specific corrections, and I'm candid about what the data can and can't show.
+AI answers vary by phrasing, location, and time, so I measure with a [fixed prompt set run on a schedule](https://gerriscorp.com/guides/measure-ai-search/), plus referral traffic from [AI assistants](https://gerriscorp.com/guides/ai-assistants/) in analytics. I report trends and specific corrections, and I'm candid about what the data can and can't show.
 
 This site follows its own advice: static HTML, structured data on every page, an [llms.txt](https://gerriscorp.com/llms.txt) file, Markdown versions of every page, and a full-text [llms-full.txt](https://gerriscorp.com/llms-full.txt).
 

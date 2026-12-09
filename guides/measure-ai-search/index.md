@@ -20,7 +20,7 @@ I would avoid combining these into an invented visibility score. A score can hid
 
 Bing Webmaster Tools provides an AI Performance report for Microsoft Copilot, Bing, and selected partner experiences. Microsoft's June 2026 update added preview capabilities for intent, topic, citation share, and period comparisons. These are provider observations, not a census of every AI product.
 
-Review the cited pages and the retrieval queries associated with them. A grounding query reflects the system's search for supporting material; do not present it as a verbatim customer question. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.
+Review the cited pages and the retrieval queries associated with them. A [grounding](https://gerriscorp.com/guides/glossary/#grounding) query reflects the system's search for supporting material; do not present it as a verbatim customer question. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.
 
 Microsoft defines citation share around the citations for a particular grounding query. It is not traffic share or a content quality score. When reporting a change, retain the dates and scope of the comparison. A movement may reflect demand, system changes, or other sources as well as your own revisions.
 

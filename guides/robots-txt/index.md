@@ -48,7 +48,7 @@ A server or firewall that errors only on robots.txt can quietly stop all crawlin
 
 ## AI crawlers
 
-Each AI company publishes the user agents it uses, and each honors robots.txt. They split into crawlers that gather training data, such as GPTBot, ClaudeBot, and CCBot, and crawlers that fetch pages for live answers, such as OAI-SearchBot, Claude-SearchBot, and PerplexityBot. Google-Extended and Applebot-Extended are tokens rather than separate crawlers: they control whether content fetched by Googlebot and Applebot may be used for AI models, and blocking them leaves ordinary search crawling alone. The [AI assistants guide](https://gerriscorp.com/guides/ai-assistants/) lists which crawler feeds which product.
+Each AI company publishes the user agents it uses, and each honors robots.txt. They split into crawlers that gather training data, such as GPTBot, ClaudeBot, and CCBot, and crawlers that fetch pages for live answers, such as OAI-SearchBot, Claude-SearchBot, and PerplexityBot. [Google-Extended](https://gerriscorp.com/guides/glossary/#google-extended) and Applebot-Extended are tokens rather than separate crawlers: they control whether content fetched by Googlebot and Applebot may be used for AI models, and blocking them leaves ordinary search crawling alone. The [AI assistants guide](https://gerriscorp.com/guides/ai-assistants/) lists which crawler feeds which product.
 
 This site lets every AI crawler read everything, and keeps the Markdown copies of its pages out of traditional search engines, so they never compete with the HTML pages. Because a crawler follows only its own group, naming the search engines in one group and the [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) in another gives each its own rules:
 

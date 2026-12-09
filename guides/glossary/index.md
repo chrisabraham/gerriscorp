@@ -1,10 +1,10 @@
 > Plain definitions of technical SEO, AI search, site speed, and email terms: AEO, GEO, canonical tags, Core Web Vitals, DMARC, IndexNow, llms.txt, and many more.
 >
-> Source: https://gerriscorp.com/guides/glossary/ · Updated 2026-12-03 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/glossary/ · Updated 2026-12-08 · By Chris Abraham, Gerris Corp
 
 # Glossary of SEO, AI search, and technical website terms
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated December 3, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated December 8, 2026
 
 Plain definitions of the terms that come up in my work, written so each one makes sense on its own. The [index](https://gerriscorp.com/site-index/) lists every page where a term comes up.
 
@@ -83,11 +83,17 @@ Google's system for adjusting what GA4 and Google's other tags may store and mea
 **Content brief**
 A one-page instruction that settles a page's question, answer, evidence, and limits before anyone writes. See [writing a content brief](https://gerriscorp.com/guides/content-briefs/).
 
+**Content-Signal**
+A preference a site declares in robots.txt for how crawlers may use its content, stated as values such as search=yes, ai-input=yes, and ai-train=no. It expresses the site's terms in machine-readable form; which crawlers honor it is their decision.
+
 **Core update**
 A broad recalibration of Google's ranking systems, announced a few times a year and logged on the Search Status Dashboard. Losses after one reflect being outranked, and Google says recovery can take months.
 
 **Core Web Vitals**
 Google's three page experience metrics: Largest Contentful Paint, Interaction to Next Paint, and Cumulative Layout Shift, measured from real Chrome users.
+
+**Corroboration**
+The step in Google's AI pipeline where a candidate answer is checked against independent web results, data feeds, and the Knowledge Graph before it is shown. A claim several independent sources support carries more weight than the same claim repeated on one page.
 
 **Crawl budget**
 How many URLs a search engine is willing and able to crawl on a site in a given period. It matters mostly for large sites and sites with many low-value URLs.
@@ -152,8 +158,14 @@ GitHub's hosting for static websites, which serves a site straight from a reposi
 **[Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/)**
 The free Google listing that controls how a business appears in local search results and on Google Maps: address, hours, photos, reviews, and services. See [Google Business Profile hard cases](https://gerriscorp.com/services/google-business-profile/).
 
+**Google-Extended**
+A robots.txt policy token with no crawler of its own. Disallowing it limits training and grounding in Gemini Apps and Vertex AI. It has no effect on Google Search inclusion or on AI Overviews in either direction, and confusing it with the Search Console Search generative AI setting is a common audit finding.
+
 **Google Search Console**
 Google's free service for monitoring how a site appears in Google Search: indexing, queries, clicks, Core Web Vitals, and errors.
+
+**Grounding**
+The step in an AI search pipeline where the model's answer is tied to retrieved sources: web results, data feeds, and the Knowledge Graph. Grounding is what makes a citation possible; a page the system never retrieved cannot be cited.
 
 **hreflang**
 An annotation that tells search engines which language or regional version of a page to show to which users.
@@ -226,6 +238,9 @@ Building many pages from one template and a data set, such as a page for every l
 
 **Pull request**
 A proposed set of changes to a repository, presented for review and comment before it's merged. Requiring one for every change gives an owner a complete history; see [hiring developers](https://gerriscorp.com/guides/hiring-developers/).
+
+**Query fan-out**
+What an AI search system does with one question: it runs several related searches of its own, then grounds its answer in the combined results. A page can be cited for a question nobody typed, because the system's own follow-up search found it.
 
 **README**
 The introductory file at the top of a code repository. On a public GitHub repository it's a public page that AI assistants with web search read, so it should describe the live site; see [your README is a source AI reads](https://gerriscorp.com/guides/readme-ai-source/).

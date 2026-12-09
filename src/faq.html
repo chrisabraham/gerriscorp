@@ -1,7 +1,7 @@
 name: FAQ
 title: Questions about working with Gerris Corp, answered plainly
 description: Practical answers about working with Chris Abraham at Gerris Corp: how projects start, timelines, payment, access, platforms, and confidentiality.
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 <h1>Frequently asked questions</h1>
 <p class="lead">Practical answers about process, timing, payment, and how I work.</p>
@@ -44,6 +44,18 @@ updated: 2026-10-26
 <p>Yes, and it's one of the things I do best. I write precise tickets with acceptance criteria and check the result once it ships.</p>
 <h3>Is the work confidential?</h3>
 <p>Yes. I name clients only with their permission, and I'm happy to sign a nondisclosure agreement.</p>
+
+<h2>AI search</h2>
+<h3>Can a page rank in Google and still never appear in AI Overviews?</h3>
+<p>Yes. Ranking and appearing inside an AI answer are separate events. Google builds the answer from ranked results first, then runs related searches of its own, then grounds the answer against web results, data feeds, and the Knowledge Graph. A page can support that process and still never be shown as a link. The Presscart citation benchmark of November 2026, covering 136 public websites, found that the median site was cited in AI Overviews for only 9.5% to 12.8% of the keywords it already ranked for. Ranking is the entry ticket. It is not the citation.</p>
+<h3>What are the three Google AI controls, and which one actually governs AI Overviews?</h3>
+<p>Google documents three controls in its page on controlling how content is used for generative AI. The Search Console setting for Search generative AI features, set to Include or Exclude, governs grounding and display in Search's own AI features, AI Overviews included; it is not a ranking signal, and changes apply within a few days. Google-Extended is a robots.txt token with no crawler of its own: it limits training and grounding in Gemini Apps and Vertex AI, and it has no effect on Search in either direction. Snippet controls, the robots meta tag, data-nosnippet, and max-snippet, govern what may be quoted, and a stray nosnippet can quietly disqualify a page from AI Overviews and AI Mode. The Search Console setting is the one that governs AI Overviews. My <a href="{root}services/ai-visibility/">AI visibility audit</a> reads all three before it reads anything else, and the <a href="{root}guides/glossary/#google-extended">glossary</a> defines each term.</p>
+<h3>Does an llms.txt file help a site in Google's AI answers?</h3>
+<p>No. Google's own documentation says Google Search does not use llms.txt files. I publish one on this site because other agents and readers use it, and it costs nothing. Anyone selling an llms.txt file as a Google citation asset is selling something Google has already answered in writing. My <a href="{root}guides/llms-txt/">llms.txt guide</a> covers what the file is actually for.</p>
+<h3>How do you measure AI visibility without a single-prompt dashboard?</h3>
+<p>I use a fixed panel: the same set of real buyer questions, run the same way, repeated over weeks, with every citation recorded. The Presscart benchmark found that repeated panels of AI assistants, run on the same day, disagreed with themselves on 19% to 30% of brand mentions, so one prompt run once is noise dressed as a metric. A fixed panel over weeks separates a trend from that noise. My <a href="{root}guides/measure-ai-search/">guide to measuring AI search</a> sets out the method in full.</p>
+<h3>Do AI crawlers read JavaScript-rendered content?</h3>
+<p>Most do not. The fetchers sent by OpenAI, Anthropic, Meta, ByteDance, and Perplexity read the HTML as the server sends it and do not run JavaScript, according to a December 2024 study by Vercel and MERJ. Content that appears only after scripts run is invisible to them even when Google renders the same page without trouble. My <a href="{root}guides/javascript-seo/">JavaScript SEO guide</a> shows the tests I run to find out what a fetcher actually received.</p>
 </section>
 
 <p>Something else? <a href="{root}contact/">Ask me directly</a>.</p>

@@ -58,7 +58,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="How to tell if JavaScript is hiding your content from Google and AI">
 <meta property="article:published_time" content="2026-10-05">
-<meta property="article:modified_time" content="2026-10-05">
+<meta property="article:modified_time" content="2026-12-08">
 <meta property="article:author" content="https://chrisabraham.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How to tell if JavaScript hides content from Google and AI">
@@ -790,7 +790,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
    },
    "primaryImageOfPage": "https://gerriscorp.com/cards/guides-javascript-seo.png",
    "inLanguage": "en-US",
-   "dateModified": "2026-10-05",
+   "dateModified": "2026-12-08",
    "author": {
     "@id": "https://chrisabraham.com/#person"
    },
@@ -838,10 +838,10 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     "@id": "https://gerriscorp.com/#org"
    },
    "datePublished": "2026-10-05",
-   "dateModified": "2026-10-05",
+   "dateModified": "2026-12-08",
    "image": "https://gerriscorp.com/cards/guides-javascript-seo.png",
    "inLanguage": "en-US",
-   "wordCount": 724,
+   "wordCount": 916,
    "citation": [
     {
      "@type": "CreativeWork",
@@ -883,13 +883,14 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p class="crumbs"><a href="../../">Home</a> › <a href="../../guides/">Guides</a> › JavaScript SEO</p>
 <main id="main">
 <h1>How to tell if JavaScript is hiding your content from Google and AI</h1>
-<p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-05">October 5, 2026</time></p>
+<p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-05">October 5, 2026</time> · Updated <time datetime="2026-12-08">December 8, 2026</time></p>
 <p class="lead">A page can look complete in a browser and nearly empty to a crawler. When the important content depends on JavaScript, search engines may see less of it, later, and <a href="https://gerris.ai/guides/which-ai-crawlers-should-you-allow/">AI crawlers</a> may not see it at all.</p>
 
 <details class="guide-contents">
   <summary>On this page</summary>
   <ol>
     <li><a href="#section-how-crawlers-handle-javascript">How crawlers handle JavaScript</a></li>
+    <li><a href="#section-what-the-ai-fetchers-actually-read">What the AI fetchers actually read</a></li>
     <li><a href="#section-five-tests-that-settle-it">Five tests that settle it</a></li>
     <li><a href="#section-common-causes">Common causes</a></li>
     <li><a href="#section-fixes">Fixes</a></li>
@@ -900,6 +901,11 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <h2 id="section-how-crawlers-handle-javascript" tabindex="-1">How crawlers handle JavaScript</h2>
 <p>Googlebot renders pages with an up-to-date version of Chromium, so it can run JavaScript. Rendering happens in a queue after the initial crawl, though, and the renderer behaves like a very patient visitor who never clicks, never types, and never scrolls the way a person does. It loads the page with a tall viewport and takes a snapshot. Content that waits for a click, a real scroll event, or a user action can be missing from that snapshot.</p>
 <p>Most AI crawlers are simpler. GPTBot, ClaudeBot, PerplexityBot, and similar crawlers generally fetch the HTML the server sends and read it without running JavaScript. If your product details, prices, reviews, or answers exist only after scripts run, those crawlers see a shell.</p>
+
+<h2 id="section-what-the-ai-fetchers-actually-read" tabindex="-1">What the AI fetchers actually read</h2>
+<p>A study by Vercel and MERJ, published in December 2024, tested the fetchers the AI companies send and found that the ones from OpenAI, Anthropic, Meta, ByteDance, and Perplexity do not execute JavaScript. They take the HTML as served and stop there. I relied on that finding in a rule audit I wrote in November 2026, and it has held up in every crawl since: the wide net of AI fetching reads raw HTML.</p>
+<p>For a client-rendered site the consequence is plain. Google queues the page, renders it in Chromium, and usually finds the content late. The AI fetchers find the shell and move on. Product text, specifications, prices, reviews, and answers that exist only in the rendered DOM are absent from the material those systems ground their answers in, so the page cannot be cited for content it never showed them.</p>
+<p>I check a site the way the fetchers experience it: a plain fetch of the page, a crawl with rendering off, and a comparison against the rendered DOM, template by template. The five tests below are that check, in the order I run them.</p>
 
 <h2 id="section-five-tests-that-settle-it" tabindex="-1">Five tests that settle it</h2>
 <h3>1. Compare view-source with the rendered page</h3>

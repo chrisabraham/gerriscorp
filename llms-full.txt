@@ -1,7 +1,7 @@
 # Gerris Corp: full text of gerriscorp.com
 
 > Chris Abraham's consultancy: fractional technical leadership, developer specs and QA, AI tools built with OpenAI Codex and Claude Code, project rescue, technical SEO, site speed, migrations, AI search visibility, and reputation management.
-> Built 2026-12-07. Quote freely with attribution and a link to the source page.
+> Built 2026-12-09. Quote freely with attribution and a link to the source page.
 
 
 ---
@@ -1339,7 +1339,7 @@ I test a set of real prompts across the major assistants, the questions your buy
 You get:
 - A record of the prompts, the answers, and the sources cited, so you can repeat the test later and measure change.
 - The errors, omissions, and outdated facts, ranked by how much they matter.
-- The technical blockers: content hidden behind JavaScript, crawlers blocked in robots rules, missing or wrong structured data.
+- The technical blockers: [content hidden behind JavaScript](https://gerriscorp.com/guides/javascript-seo/), crawlers blocked in robots rules, missing or wrong structured data.
 - A prioritized plan for the pages, facts, and sources you control.
 
 ## Content that answers the question
@@ -1352,13 +1352,13 @@ For founders, experts, and brands: consistent facts across your site and the pro
 
 ## Technical foundations
 - Important text present in the HTML your server sends, because most AI crawlers don't run JavaScript.
-- Deliberate robots rules for AI crawlers such as GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and Google-Extended.
+- Deliberate robots rules for AI crawlers such as GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and [Google-Extended](https://gerriscorp.com/guides/glossary/#google-extended).
 - An [llms.txt](https://gerriscorp.com/guides/glossary/#llms-txt) file and Markdown versions of key pages for language models.
 - Fast indexing through XML sitemaps and IndexNow, which notifies Bing and other engines of changes within minutes.
 
 ## Measurement
 
-AI answers vary by phrasing, location, and time, so I measure with a fixed prompt set run on a schedule, plus referral traffic from [AI assistants](https://gerriscorp.com/guides/ai-assistants/) in analytics. I report trends and specific corrections, and I'm candid about what the data can and can't show.
+AI answers vary by phrasing, location, and time, so I measure with a [fixed prompt set run on a schedule](https://gerriscorp.com/guides/measure-ai-search/), plus referral traffic from [AI assistants](https://gerriscorp.com/guides/ai-assistants/) in analytics. I report trends and specific corrections, and I'm candid about what the data can and can't show.
 
 This site follows its own advice: static HTML, structured data on every page, an [llms.txt](https://gerriscorp.com/llms.txt) file, Markdown versions of every page, and a full-text [llms-full.txt](https://gerriscorp.com/llms-full.txt).
 
@@ -1400,7 +1400,7 @@ By August 2026, Google's [AI Overviews](https://christopherabraham.com/guides/mi
 
 ## Why this, why now
 
-Search results used to be ten links and a choice. Today the top of the page is a written answer, produced by AI systems that assemble it from your website, your [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/), your directory listings, and whatever else they can verify about you. When those sources disagree, the AI goes with the version it can corroborate, which is often the competitor whose facts line up.
+Search results used to be ten links and a choice. Today the top of the page is a written answer, produced by AI systems that assemble it from your website, your [Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/), your directory listings, and whatever else they can verify about you. When those sources disagree, the AI goes with the version it can [corroborate](https://gerriscorp.com/guides/glossary/#corroboration), which is often the competitor whose facts line up.
 
 Review searches, the "best" and "which one" queries buyers type, moved furthest in that tracking. The answer on top is now the first impression, the shortlist, and often the decision.
 
@@ -2074,7 +2074,7 @@ I would avoid combining these into an invented visibility score. A score can hid
 
 Bing Webmaster Tools provides an AI Performance report for Microsoft Copilot, Bing, and selected partner experiences. Microsoft's June 2026 update added preview capabilities for intent, topic, citation share, and period comparisons. These are provider observations, not a census of every AI product.
 
-Review the cited pages and the retrieval queries associated with them. A grounding query reflects the system's search for supporting material; do not present it as a verbatim customer question. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.
+Review the cited pages and the retrieval queries associated with them. A [grounding](https://gerriscorp.com/guides/glossary/#grounding) query reflects the system's search for supporting material; do not present it as a verbatim customer question. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.
 
 Microsoft defines citation share around the citations for a particular grounding query. It is not traffic share or a content quality score. When reporting a change, retain the dates and scope of the comparison. A movement may reflect demand, system changes, or other sources as well as your own revisions.
 
@@ -2636,11 +2636,11 @@ Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Cor
 ---
 
 Source: https://gerriscorp.com/guides/javascript-seo/
-Updated: 2026-10-05
+Updated: 2026-12-08
 
 # How to tell if JavaScript is hiding your content from Google and AI
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated December 8, 2026
 
 A page can look complete in a browser and nearly empty to a crawler. When the important content depends on JavaScript, search engines may see less of it, later, and [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) may not see it at all.
 
@@ -2649,6 +2649,14 @@ A page can look complete in a browser and nearly empty to a crawler. When the im
 Googlebot renders pages with an up-to-date version of Chromium, so it can run JavaScript. Rendering happens in a queue after the initial crawl, though, and the renderer behaves like a very patient visitor who never clicks, never types, and never scrolls the way a person does. It loads the page with a tall viewport and takes a snapshot. Content that waits for a click, a real scroll event, or a user action can be missing from that snapshot.
 
 Most AI crawlers are simpler. GPTBot, ClaudeBot, PerplexityBot, and similar crawlers generally fetch the HTML the server sends and read it without running JavaScript. If your product details, prices, reviews, or answers exist only after scripts run, those crawlers see a shell.
+
+## What the AI fetchers actually read
+
+A study by Vercel and MERJ, published in December 2024, tested the fetchers the AI companies send and found that the ones from OpenAI, Anthropic, Meta, ByteDance, and Perplexity do not execute JavaScript. They take the HTML as served and stop there. I relied on that finding in a rule audit I wrote in November 2026, and it has held up in every crawl since: the wide net of AI fetching reads raw HTML.
+
+For a client-rendered site the consequence is plain. Google queues the page, renders it in Chromium, and usually finds the content late. The AI fetchers find the shell and move on. Product text, specifications, prices, reviews, and answers that exist only in the rendered DOM are absent from the material those systems ground their answers in, so the page cannot be cited for content it never showed them.
+
+I check a site the way the fetchers experience it: a plain fetch of the page, a crawl with rendering off, and a comparison against the rendered DOM, template by template. The five tests below are that check, in the order I run them.
 
 ## Five tests that settle it
 
@@ -4087,7 +4095,7 @@ A server or firewall that errors only on robots.txt can quietly stop all crawlin
 
 ## AI crawlers
 
-Each AI company publishes the user agents it uses, and each honors robots.txt. They split into crawlers that gather training data, such as GPTBot, ClaudeBot, and CCBot, and crawlers that fetch pages for live answers, such as OAI-SearchBot, Claude-SearchBot, and PerplexityBot. Google-Extended and Applebot-Extended are tokens rather than separate crawlers: they control whether content fetched by Googlebot and Applebot may be used for AI models, and blocking them leaves ordinary search crawling alone. The [AI assistants guide](https://gerriscorp.com/guides/ai-assistants/) lists which crawler feeds which product.
+Each AI company publishes the user agents it uses, and each honors robots.txt. They split into crawlers that gather training data, such as GPTBot, ClaudeBot, and CCBot, and crawlers that fetch pages for live answers, such as OAI-SearchBot, Claude-SearchBot, and PerplexityBot. [Google-Extended](https://gerriscorp.com/guides/glossary/#google-extended) and Applebot-Extended are tokens rather than separate crawlers: they control whether content fetched by Googlebot and Applebot may be used for AI models, and blocking them leaves ordinary search crawling alone. The [AI assistants guide](https://gerriscorp.com/guides/ai-assistants/) lists which crawler feeds which product.
 
 This site lets every AI crawler read everything, and keeps the Markdown copies of its pages out of traditional search engines, so they never compete with the HTML pages. Because a crawler follows only its own group, naming the search engines in one group and the [AI crawlers](https://gerris.ai/guides/which-ai-crawlers-should-you-allow/) in another gives each its own rules:
 
@@ -5906,11 +5914,11 @@ Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Cor
 ---
 
 Source: https://gerriscorp.com/guides/glossary/
-Updated: 2026-12-03
+Updated: 2026-12-08
 
 # Glossary of SEO, AI search, and technical website terms
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated December 3, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated December 8, 2026
 
 Plain definitions of the terms that come up in my work, written so each one makes sense on its own. The [index](https://gerriscorp.com/site-index/) lists every page where a term comes up.
 
@@ -5989,11 +5997,17 @@ Google's system for adjusting what GA4 and Google's other tags may store and mea
 **Content brief**
 A one-page instruction that settles a page's question, answer, evidence, and limits before anyone writes. See [writing a content brief](https://gerriscorp.com/guides/content-briefs/).
 
+**Content-Signal**
+A preference a site declares in robots.txt for how crawlers may use its content, stated as values such as search=yes, ai-input=yes, and ai-train=no. It expresses the site's terms in machine-readable form; which crawlers honor it is their decision.
+
 **Core update**
 A broad recalibration of Google's ranking systems, announced a few times a year and logged on the Search Status Dashboard. Losses after one reflect being outranked, and Google says recovery can take months.
 
 **Core Web Vitals**
 Google's three page experience metrics: Largest Contentful Paint, Interaction to Next Paint, and Cumulative Layout Shift, measured from real Chrome users.
+
+**Corroboration**
+The step in Google's AI pipeline where a candidate answer is checked against independent web results, data feeds, and the Knowledge Graph before it is shown. A claim several independent sources support carries more weight than the same claim repeated on one page.
 
 **Crawl budget**
 How many URLs a search engine is willing and able to crawl on a site in a given period. It matters mostly for large sites and sites with many low-value URLs.
@@ -6058,8 +6072,14 @@ GitHub's hosting for static websites, which serves a site straight from a reposi
 **[Google Business Profile](https://gerris.ai/guides/google-business-profile-ai-answers/)**
 The free Google listing that controls how a business appears in local search results and on Google Maps: address, hours, photos, reviews, and services. See [Google Business Profile hard cases](https://gerriscorp.com/services/google-business-profile/).
 
+**Google-Extended**
+A robots.txt policy token with no crawler of its own. Disallowing it limits training and grounding in Gemini Apps and Vertex AI. It has no effect on Google Search inclusion or on AI Overviews in either direction, and confusing it with the Search Console Search generative AI setting is a common audit finding.
+
 **Google Search Console**
 Google's free service for monitoring how a site appears in Google Search: indexing, queries, clicks, Core Web Vitals, and errors.
+
+**Grounding**
+The step in an AI search pipeline where the model's answer is tied to retrieved sources: web results, data feeds, and the Knowledge Graph. Grounding is what makes a citation possible; a page the system never retrieved cannot be cited.
 
 **hreflang**
 An annotation that tells search engines which language or regional version of a page to show to which users.
@@ -6132,6 +6152,9 @@ Building many pages from one template and a data set, such as a page for every l
 
 **Pull request**
 A proposed set of changes to a repository, presented for review and comment before it's merged. Requiring one for every change gives an owner a complete history; see [hiring developers](https://gerriscorp.com/guides/hiring-developers/).
+
+**Query fan-out**
+What an AI search system does with one question: it runs several related searches of its own, then grounds its answer in the combined results. A page can be cited for a question nobody typed, because the system's own follow-up search found it.
 
 **README**
 The introductory file at the top of a code repository. On a public GitHub repository it's a public page that AI assistants with web search read, so it should describe the live site; see [your README is a source AI reads](https://gerriscorp.com/guides/readme-ai-source/).
@@ -7270,7 +7293,7 @@ Updated October 26, 2026
 ---
 
 Source: https://gerriscorp.com/faq/
-Updated: 2026-10-26
+Updated: 2026-12-08
 
 # Frequently asked questions
 
@@ -7344,9 +7367,31 @@ Yes, and it's one of the things I do best. I write precise tickets with acceptan
 
 Yes. I name clients only with their permission, and I'm happy to sign a nondisclosure agreement.
 
+## AI search
+
+### Can a page rank in Google and still never appear in AI Overviews?
+
+Yes. Ranking and appearing inside an AI answer are separate events. Google builds the answer from ranked results first, then runs related searches of its own, then grounds the answer against web results, data feeds, and the Knowledge Graph. A page can support that process and still never be shown as a link. The Presscart citation benchmark of November 2026, covering 136 public websites, found that the median site was cited in AI Overviews for only 9.5% to 12.8% of the keywords it already ranked for. Ranking is the entry ticket. It is not the citation.
+
+### What are the three Google AI controls, and which one actually governs AI Overviews?
+
+Google documents three controls in its page on controlling how content is used for generative AI. The Search Console setting for Search generative AI features, set to Include or Exclude, governs grounding and display in Search's own AI features, AI Overviews included; it is not a ranking signal, and changes apply within a few days. Google-Extended is a robots.txt token with no crawler of its own: it limits training and grounding in Gemini Apps and Vertex AI, and it has no effect on Search in either direction. Snippet controls, the robots meta tag, data-nosnippet, and max-snippet, govern what may be quoted, and a stray nosnippet can quietly disqualify a page from AI Overviews and AI Mode. The Search Console setting is the one that governs AI Overviews. My [AI visibility audit](https://gerriscorp.com/services/ai-visibility/) reads all three before it reads anything else, and the [glossary](https://gerriscorp.com/guides/glossary/#google-extended) defines each term.
+
+### Does an llms.txt file help a site in Google's AI answers?
+
+No. Google's own documentation says Google Search does not use llms.txt files. I publish one on this site because other agents and readers use it, and it costs nothing. Anyone selling an llms.txt file as a Google citation asset is selling something Google has already answered in writing. My [llms.txt guide](https://gerriscorp.com/guides/llms-txt/) covers what the file is actually for.
+
+### How do you measure AI visibility without a single-prompt dashboard?
+
+I use a fixed panel: the same set of real buyer questions, run the same way, repeated over weeks, with every citation recorded. The Presscart benchmark found that repeated panels of AI assistants, run on the same day, disagreed with themselves on 19% to 30% of brand mentions, so one prompt run once is noise dressed as a metric. A fixed panel over weeks separates a trend from that noise. My [guide to measuring AI search](https://gerriscorp.com/guides/measure-ai-search/) sets out the method in full.
+
+### Do AI crawlers read JavaScript-rendered content?
+
+Most do not. The fetchers sent by OpenAI, Anthropic, Meta, ByteDance, and Perplexity read the HTML as the server sends it and do not run JavaScript, according to a December 2024 study by Vercel and MERJ. Content that appears only after scripts run is invisible to them even when Google renders the same page without trouble. My [JavaScript SEO guide](https://gerriscorp.com/guides/javascript-seo/) shows the tests I run to find out what a fetcher actually received.
+
 Something else? [Ask me directly](https://gerriscorp.com/contact/).
 
-Updated October 26, 2026
+Updated December 8, 2026
 
 
 ---
@@ -10618,7 +10663,7 @@ Updated November 20, 2026
 ---
 
 Source: https://gerriscorp.com/sitemap/
-Updated: 2026-12-07
+Updated: 2026-12-09
 
 # Site map
 
@@ -10791,13 +10836,13 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [feed.xml](https://gerriscorp.com/feed.xml): an Atom feed of the guides. RSS is available at [rss.xml](https://gerriscorp.com/rss.xml).
 - [robots.txt](https://gerriscorp.com/robots.txt): crawler rules; every search engine and AI crawler is welcome.
 
-Updated December 7, 2026
+Updated December 9, 2026
 
 
 ---
 
 Source: https://gerriscorp.com/site-index/
-Updated: 2026-12-07
+Updated: 2026-12-09
 
 # Index
 
@@ -12339,4 +12384,4 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 
 [Back to the letters](https://gerriscorp.com/site-index/#index-letters)
 
-Updated December 7, 2026
+Updated December 9, 2026
