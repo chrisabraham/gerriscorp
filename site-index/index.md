@@ -4,14 +4,14 @@
 
 # Index
 
-Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 515 headings drawn from 147 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
+Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 515 headings drawn from 150 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
 
 Names of people run surname first, and "See also" leads to neighboring headings. Short definitions live in the [glossary](https://gerriscorp.com/guides/glossary/), and the [site map](https://gerriscorp.com/sitemap/) lists every page by section.
 
 [0–9](https://gerriscorp.com/site-index/#ix-letter-0) [A](https://gerriscorp.com/site-index/#ix-letter-a) [B](https://gerriscorp.com/site-index/#ix-letter-b) [C](https://gerriscorp.com/site-index/#ix-letter-c) [D](https://gerriscorp.com/site-index/#ix-letter-d) [E](https://gerriscorp.com/site-index/#ix-letter-e) [F](https://gerriscorp.com/site-index/#ix-letter-f) [G](https://gerriscorp.com/site-index/#ix-letter-g) [H](https://gerriscorp.com/site-index/#ix-letter-h) [I](https://gerriscorp.com/site-index/#ix-letter-i) [J](https://gerriscorp.com/site-index/#ix-letter-j) [K](https://gerriscorp.com/site-index/#ix-letter-k) [L](https://gerriscorp.com/site-index/#ix-letter-l) [M](https://gerriscorp.com/site-index/#ix-letter-m) [N](https://gerriscorp.com/site-index/#ix-letter-n) [O](https://gerriscorp.com/site-index/#ix-letter-o) [P](https://gerriscorp.com/site-index/#ix-letter-p) [Q](https://gerriscorp.com/site-index/#ix-letter-q) [R](https://gerriscorp.com/site-index/#ix-letter-r) [S](https://gerriscorp.com/site-index/#ix-letter-s) [T](https://gerriscorp.com/site-index/#ix-letter-t) [U](https://gerriscorp.com/site-index/#ix-letter-u) [V](https://gerriscorp.com/site-index/#ix-letter-v) [W](https://gerriscorp.com/site-index/#ix-letter-w) [X](https://gerriscorp.com/site-index/#ix-letter-x) [Y](https://gerriscorp.com/site-index/#ix-letter-y) [Z](https://gerriscorp.com/site-index/#ix-letter-z)
 
 ## 0–9
-- 301 redirects, [Migrations](https://gerriscorp.com/services/migrations/), [Email and DNS](https://gerriscorp.com/services/email-and-dns/), **[301 Redirects](https://gerriscorp.com/guides/301-redirects/)**. *See also* [site migrations](https://gerriscorp.com/site-index/#ix-site-migrations)
+- 301 redirects, [Migrations](https://gerriscorp.com/services/migrations/), [Email and DNS](https://gerriscorp.com/services/email-and-dns/), **[301 Redirects](https://gerriscorp.com/guides/301-redirects/)**, [Label Printer Redirect QA](https://gerriscorp.com/case-studies/redirect-qa/). *See also* [site migrations](https://gerriscorp.com/site-index/#ix-site-migrations)
   - chains and loops, [301 Redirects](https://gerriscorp.com/guides/301-redirects/)
   - how long to keep, [301 Redirects](https://gerriscorp.com/guides/301-redirects/)
   - mapping old to new, [301 Redirects](https://gerriscorp.com/guides/301-redirects/)
@@ -210,7 +210,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - x-intersect and x-if, [E-commerce Rendering](https://gerriscorp.com/case-studies/ecommerce-rendering/)
   - x-show versus x-if, [JavaScript SEO](https://gerriscorp.com/guides/javascript-seo/)
 
-- alt text, [SEO 101](https://gerriscorp.com/guides/seo-101/), [Podcast SEO](https://gerriscorp.com/guides/podcast-seo/)
+- alt text, [SEO 101](https://gerriscorp.com/guides/seo-101/), [Podcast SEO](https://gerriscorp.com/guides/podcast-seo/), [Reusable Packaging Webflow Migration](https://gerriscorp.com/case-studies/webflow-migration/)
 - Amara, Roy, [Hype or Shift](https://gerriscorp.com/guides/hype-or-shift/), [Glossary](https://gerriscorp.com/guides/glossary/)
 - Amara’s law, [Glossary](https://gerriscorp.com/guides/glossary/)
 - Amazon Associates, [Podcast for Your Brand](https://gerriscorp.com/guides/podcast-for-your-brand/), [Standards](https://gerriscorp.com/standards/), [Colophon](https://gerriscorp.com/colophon/)
@@ -295,7 +295,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 ## C
 - California DROP (Delete Request and Opt-out Platform), [Reputation](https://gerriscorp.com/services/reputation/), [Personal Information Removal](https://gerriscorp.com/guides/personal-information-removal/)
 - California Privacy Protection Agency, [Personal Information Removal](https://gerriscorp.com/guides/personal-information-removal/)
-- canonical tags, **[Canonical Tags](https://gerriscorp.com/guides/canonical-tags/)**
+- canonical tags, **[Canonical Tags](https://gerriscorp.com/guides/canonical-tags/)**, [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/)
   - a hint weighed against signals, [Canonical Tags](https://gerriscorp.com/guides/canonical-tags/)
   - canonical or redirect, [Canonical Tags](https://gerriscorp.com/guides/canonical-tags/)
   - canonical with noindex, [Canonical Tags](https://gerriscorp.com/guides/canonical-tags/)
@@ -468,7 +468,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - Digital Markets Act, [GA4 Consent Mode](https://gerriscorp.com/guides/ga4-consent-mode/)
 - DigitalOcean, [App Takeover](https://gerriscorp.com/case-studies/app-takeover/), [About](https://gerriscorp.com/about/), [In Your Stack](https://gerriscorp.com/stack/), [Colophon](https://gerriscorp.com/colophon/)
 - disavow files, [Netlify Migration](https://gerriscorp.com/case-studies/netlify-migration/)
-- Discovered, currently not indexed, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [Large Sites](https://gerriscorp.com/services/large-sites/), [Crawled, Not Indexed](https://gerriscorp.com/guides/crawled-not-indexed/)
+- Discovered, currently not indexed, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [Large Sites](https://gerriscorp.com/services/large-sites/), [Crawled, Not Indexed](https://gerriscorp.com/guides/crawled-not-indexed/), [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/)
 - DKIM, [Email and DNS](https://gerriscorp.com/services/email-and-dns/), **[Email Authentication](https://gerriscorp.com/guides/email-authentication/)**. *See also* [email authentication](https://gerriscorp.com/site-index/#ix-email-authentication)
 - DMARC, [Email and DNS](https://gerriscorp.com/services/email-and-dns/), **[Email Authentication](https://gerriscorp.com/guides/email-authentication/)**. *See also* [email authentication](https://gerriscorp.com/site-index/#ix-email-authentication)
   - aggregate reports, [Email Authentication](https://gerriscorp.com/guides/email-authentication/), [Email Deliverability](https://gerriscorp.com/guides/email-deliverability/)
@@ -756,7 +756,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 ## I
 - image CDNs, [Netlify Migration](https://gerriscorp.com/case-studies/netlify-migration/)
 - impersonation, [Advisory](https://gerriscorp.com/services/advisory/)
-- implementation QA, [Services](https://gerriscorp.com/services/), **[Developer Specs and QA](https://gerriscorp.com/services/developers/)**
+- implementation QA, [Services](https://gerriscorp.com/services/), **[Developer Specs and QA](https://gerriscorp.com/services/developers/)**, **[Label Printer Redirect QA](https://gerriscorp.com/case-studies/redirect-qa/)**
 - in your stack, **[In Your Stack](https://gerriscorp.com/stack/)**
   - build pipelines, [In Your Stack](https://gerriscorp.com/stack/)
   - content systems, [In Your Stack](https://gerriscorp.com/stack/)
@@ -887,7 +887,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 [Back to the letters](https://gerriscorp.com/site-index/#index-letters)
 
 ## M
-- Magento, [Services](https://gerriscorp.com/services/), [Content the Crawler Never Sees](https://gerriscorp.com/services/crawler-visibility/), [E-commerce](https://gerriscorp.com/services/ecommerce/), [Migrations](https://gerriscorp.com/services/migrations/), **[E-commerce Rendering](https://gerriscorp.com/case-studies/ecommerce-rendering/)**
+- Magento, [Services](https://gerriscorp.com/services/), [Content the Crawler Never Sees](https://gerriscorp.com/services/crawler-visibility/), [E-commerce](https://gerriscorp.com/services/ecommerce/), [Migrations](https://gerriscorp.com/services/migrations/), **[E-commerce Rendering](https://gerriscorp.com/case-studies/ecommerce-rendering/)**, [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/)
 - mail-tester.com, [Email Deliverability](https://gerriscorp.com/guides/email-deliverability/)
 - Majestic, [Migration Tools](https://gerriscorp.com/guides/migration-tools/)
 - manipulating AI answers, [Search in 2026](https://gerriscorp.com/guides/search-in-2026/), [Self-Ranking Lists](https://gerriscorp.com/guides/self-ranking-lists/)
@@ -992,7 +992,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - open source intelligence, [In Your Stack](https://gerriscorp.com/stack/)
 - OpenAI, [Citation Gap Analysis](https://gerriscorp.com/guides/citation-gap-analysis/)
 - Operation AI Comply, [Vet an AI Vendor](https://gerriscorp.com/guides/ai-vendor-pitch/)
-- orphaned pages, [On-Page SEO](https://gerriscorp.com/services/on-page-seo/), [React Event Platform](https://gerriscorp.com/case-studies/react-event-platform/), [Internal Linking](https://gerriscorp.com/services/internal-linking/)
+- orphaned pages, [On-Page SEO](https://gerriscorp.com/services/on-page-seo/), [React Event Platform](https://gerriscorp.com/case-studies/react-event-platform/), [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/), [Internal Linking](https://gerriscorp.com/services/internal-linking/)
 - OWASP excessive agency, [Test an AI Pilot](https://gerriscorp.com/guides/ai-pilot-tests/)
 - Owens Corning, [About](https://gerriscorp.com/about/)
 
@@ -1002,7 +1002,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - P0 to P3 priorities, [Developer Specs and QA](https://gerriscorp.com/services/developers/)
 - Pacific Rim Productions, [About](https://gerriscorp.com/about/)
 - Page indexing report, [Search Console](https://gerriscorp.com/services/search-console/), [Crawled, Not Indexed](https://gerriscorp.com/guides/crawled-not-indexed/)
-- PageSpeed Insights, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [Core Web Vitals with MCP](https://gerriscorp.com/guides/core-web-vitals-mcp/), [Core Web Vitals](https://gerriscorp.com/guides/core-web-vitals/)
+- PageSpeed Insights, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [Core Web Vitals with MCP](https://gerriscorp.com/guides/core-web-vitals-mcp/), [Core Web Vitals](https://gerriscorp.com/guides/core-web-vitals/), [Reusable Packaging Webflow Migration](https://gerriscorp.com/case-studies/webflow-migration/)
   - API dropping CrUX data, [Core Web Vitals with MCP](https://gerriscorp.com/guides/core-web-vitals-mcp/)
 
 - pagination, [Canonical Tags](https://gerriscorp.com/guides/canonical-tags/), [Faceted Navigation](https://gerriscorp.com/guides/faceted-navigation/)
@@ -1276,7 +1276,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - keeping the index current, [Site Index and Glossary](https://gerriscorp.com/services/site-index-and-glossary/)
   - why it helps search, [Site Index and Glossary](https://gerriscorp.com/services/site-index-and-glossary/)
 
-- site migrations, [Home](https://gerriscorp.com/), [Services](https://gerriscorp.com/services/), [Project Rescue](https://gerriscorp.com/services/rescue/), **[Migrations](https://gerriscorp.com/services/migrations/)**, **[Migration Checklist](https://gerriscorp.com/guides/migration-checklist/)**, [Don't Rebuild Your Website](https://gerriscorp.com/guides/dont-rebuild-your-website/), [Netlify Migration](https://gerriscorp.com/case-studies/netlify-migration/), [Shopify Migration](https://gerriscorp.com/case-studies/shopify-migration/), [Freeze an Old Website](https://gerriscorp.com/guides/freeze-old-website/). *See also* [301 redirects](https://gerriscorp.com/site-index/#ix-301-redirects); [migration recovery](https://gerriscorp.com/site-index/#ix-migration-recovery)
+- site migrations, [Home](https://gerriscorp.com/), [Services](https://gerriscorp.com/services/), [Project Rescue](https://gerriscorp.com/services/rescue/), **[Migrations](https://gerriscorp.com/services/migrations/)**, **[Migration Checklist](https://gerriscorp.com/guides/migration-checklist/)**, [Don't Rebuild Your Website](https://gerriscorp.com/guides/dont-rebuild-your-website/), [Netlify Migration](https://gerriscorp.com/case-studies/netlify-migration/), [Shopify Migration](https://gerriscorp.com/case-studies/shopify-migration/), [Reusable Packaging Webflow Migration](https://gerriscorp.com/case-studies/webflow-migration/), [Freeze an Old Website](https://gerriscorp.com/guides/freeze-old-website/). *See also* [301 redirects](https://gerriscorp.com/site-index/#ix-301-redirects); [migration recovery](https://gerriscorp.com/site-index/#ix-migration-recovery)
   - after launch, [Migrations](https://gerriscorp.com/services/migrations/)
   - baseline, [Migration Checklist](https://gerriscorp.com/guides/migration-checklist/)
   - how long to keep redirects, [Migrations](https://gerriscorp.com/services/migrations/)
@@ -1409,7 +1409,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - Todoist, [Built with Codex and Claude Code](https://gerriscorp.com/case-studies/built-with-claude-code/)
 - Torvalds, Linus, [The SEO Superpower](https://gerriscorp.com/guides/seo-superpower/)
 - Total Blocking Time, [Core Web Vitals](https://gerriscorp.com/guides/core-web-vitals/)
-- traffic drops, [Home](https://gerriscorp.com/), [Technical SEO](https://gerriscorp.com/services/technical-seo/), **[Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)**, [Removed Location Pages](https://gerriscorp.com/guides/removed-location-pages/), [Two Problems at Once](https://gerriscorp.com/guides/two-problems-at-once/). *See also* [Google updates](https://gerriscorp.com/site-index/#ix-google-updates)
+- traffic drops, [Home](https://gerriscorp.com/), [Technical SEO](https://gerriscorp.com/services/technical-seo/), **[Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)**, [Removed Location Pages](https://gerriscorp.com/guides/removed-location-pages/), [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/), [Two Problems at Once](https://gerriscorp.com/guides/two-problems-at-once/). *See also* [Google updates](https://gerriscorp.com/site-index/#ix-google-updates)
   - confirming the drop is real, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)
   - finding where the loss is, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)
   - lining up dates, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)
@@ -1463,7 +1463,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - WCAG, [SEO 101](https://gerriscorp.com/guides/seo-101/), [ADA Website Compliance](https://gerriscorp.com/guides/ada-website-compliance/), [European Accessibility Act](https://gerriscorp.com/guides/european-accessibility-act/), [Accessibility Remediation](https://gerriscorp.com/services/accessibility/)
 - Web Developer extension, [Lynx for Website QA](https://gerriscorp.com/guides/lynx-qa/)
 - WebAIM Million, [ADA Website Compliance](https://gerriscorp.com/guides/ada-website-compliance/)
-- Webflow, [Fractional Technical Lead](https://gerriscorp.com/services/technical-lead/)
+- Webflow, [Fractional Technical Lead](https://gerriscorp.com/services/technical-lead/), **[Reusable Packaging Webflow Migration](https://gerriscorp.com/case-studies/webflow-migration/)**
 - WebP and AVIF, [Four Site Speed Pass](https://gerriscorp.com/case-studies/four-site-speed-pass/)
 - website handover, **[Website Handover Checklist](https://gerriscorp.com/guides/website-handover/)**
   - accounts behind each layer, [Website Handover Checklist](https://gerriscorp.com/guides/website-handover/)
@@ -1512,7 +1512,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 [Back to the letters](https://gerriscorp.com/site-index/#index-letters)
 
 ## X
-- XML sitemaps, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [Large Sites](https://gerriscorp.com/services/large-sites/), [Glossary](https://gerriscorp.com/guides/glossary/), [Programmatic Indexing](https://gerriscorp.com/case-studies/programmatic-indexing/)
+- XML sitemaps, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [Large Sites](https://gerriscorp.com/services/large-sites/), [Glossary](https://gerriscorp.com/guides/glossary/), [Programmatic Indexing](https://gerriscorp.com/case-studies/programmatic-indexing/), [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/), [Reusable Packaging Webflow Migration](https://gerriscorp.com/case-studies/webflow-migration/)
 - X-Robots-Tag, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [Repository Access](https://gerriscorp.com/guides/repository-access/)
 
 [Back to the letters](https://gerriscorp.com/site-index/#index-letters)

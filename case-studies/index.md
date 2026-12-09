@@ -1,6 +1,6 @@
 > Anonymized case studies from Chris Abraham: JavaScript rendering failures, migrations, developer specs, app takeovers, multi-location schema, and data cleanup.
 >
-> Source: https://gerriscorp.com/case-studies/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/ · Updated 2026-12-09 · By Chris Abraham, Gerris Corp
 
 # Case studies
 
@@ -16,10 +16,13 @@ Each case describes the problem, my role, what I did, who else did what, how the
 - [Local service business on Sanity and Vercel](https://gerriscorp.com/case-studies/sanity-vercel/). Metadata changes merged through GitHub, and the developer's prerendering verified.
 - [Specialty retailer: cleaning up after Squarespace to Shopify](https://gerriscorp.com/case-studies/shopify-migration/). 3,400 404s, duplicate URLs, and theme schema.
 - [Consumer brand: taking over a stalled React application](https://gerriscorp.com/case-studies/app-takeover/). An inventory, then fixes on the server over SSH.
+- [Reusable-packaging company: Shopify to Webflow, audited on both sides of launch](https://gerriscorp.com/case-studies/webflow-migration/). Prelaunch blockers in robots.txt, a missing sitemap, and no analytics, then before-and-after measurements.
+- [Label printer manufacturer: a redirect plan checked rule by rule](https://gerriscorp.com/case-studies/redirect-qa/). 1,080 live URLs checked against a 432-rule workbook after implementation, with a five-item punch list.
 
 ## Indexing at scale and recovery
 - [Programmatic site: crawling and indexing at scale](https://gerriscorp.com/case-studies/programmatic-indexing/). Segmented sitemaps and parameter rules for 20,000+ pages.
 - [Health-testing store: recovering after an SEO plugin outage](https://gerriscorp.com/case-studies/indexing-recovery/). Recovery checks in Google and Bing, explained in plain English.
+- [Magento store: a traffic loss diagnosed as dilution](https://gerriscorp.com/case-studies/magento-traffic-loss/). 6,036 email-a-friend clone URLs and 6,153 sitemap orphans spending the attention the product pages needed.
 
 ## Entities, locations, and planning
 - [Multi-location brand: untangling the parent from its first location](https://gerriscorp.com/case-studies/multi-location-entity/). Entity structure and developer-ready JSON-LD.
@@ -40,4 +43,4 @@ Each case describes the problem, my role, what I did, who else did what, how the
 
 [Tell me about your problem](https://gerriscorp.com/contact/)
 
-Updated October 15, 2026
+Updated December 9, 2026

@@ -6259,7 +6259,7 @@ Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Cor
 ---
 
 Source: https://gerriscorp.com/case-studies/
-Updated: 2026-10-15
+Updated: 2026-12-09
 
 # Case studies
 
@@ -6275,10 +6275,13 @@ Each case describes the problem, my role, what I did, who else did what, how the
 - [Local service business on Sanity and Vercel](https://gerriscorp.com/case-studies/sanity-vercel/). Metadata changes merged through GitHub, and the developer's prerendering verified.
 - [Specialty retailer: cleaning up after Squarespace to Shopify](https://gerriscorp.com/case-studies/shopify-migration/). 3,400 404s, duplicate URLs, and theme schema.
 - [Consumer brand: taking over a stalled React application](https://gerriscorp.com/case-studies/app-takeover/). An inventory, then fixes on the server over SSH.
+- [Reusable-packaging company: Shopify to Webflow, audited on both sides of launch](https://gerriscorp.com/case-studies/webflow-migration/). Prelaunch blockers in robots.txt, a missing sitemap, and no analytics, then before-and-after measurements.
+- [Label printer manufacturer: a redirect plan checked rule by rule](https://gerriscorp.com/case-studies/redirect-qa/). 1,080 live URLs checked against a 432-rule workbook after implementation, with a five-item punch list.
 
 ## Indexing at scale and recovery
 - [Programmatic site: crawling and indexing at scale](https://gerriscorp.com/case-studies/programmatic-indexing/). Segmented sitemaps and parameter rules for 20,000+ pages.
 - [Health-testing store: recovering after an SEO plugin outage](https://gerriscorp.com/case-studies/indexing-recovery/). Recovery checks in Google and Bing, explained in plain English.
+- [Magento store: a traffic loss diagnosed as dilution](https://gerriscorp.com/case-studies/magento-traffic-loss/). 6,036 email-a-friend clone URLs and 6,153 sitemap orphans spending the attention the product pages needed.
 
 ## Entities, locations, and planning
 - [Multi-location brand: untangling the parent from its first location](https://gerriscorp.com/case-studies/multi-location-entity/). Entity structure and developer-ready JSON-LD.
@@ -6299,7 +6302,7 @@ Each case describes the problem, my role, what I did, who else did what, how the
 
 [Tell me about your problem](https://gerriscorp.com/contact/)
 
-Updated October 15, 2026
+Updated December 9, 2026
 
 
 ---
@@ -7047,6 +7050,105 @@ Building software with [AI coding assistants](https://gerriscorp.com/guides/ai-c
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 15, 2026
+
+
+---
+
+Source: https://gerriscorp.com/case-studies/magento-traffic-loss/
+Updated: 2026-12-09
+
+# Magento store: a traffic loss diagnosed as dilution, not damage
+
+A family-run Magento 2 store selling technical hardware components had lost ground for months: clicks down 44% from the July 2025 peak, impressions down 64%, organic sessions down 38%. The Stage 1 diagnosis, delivered as a written report on October 30, 2026, found a store that was not broken. It was diluted: thousands of clone and orphan URLs were spending the crawl and index attention the product pages needed.
+
+## The engagement
+
+A fixed-scope Stage 1 diagnosis at an hourly rate with a firm cap: written findings, a prioritized action list, and a findings call. Implementation was a separate decision, and the client kept it in-house.
+
+## What the crawl showed
+- **12,263 URLs crawled.** The sitemap carried about 6,110 URLs, and 6,153 of them were orphans, present in the sitemap with no internal links pointing at them.
+- **6,036 email-a-friend URLs.** The store's send-to-a-friend feature generated a clone URL for much of the catalog. Those URLs were kept out of the index only by canonical tags, the weakest of the available controls. The fix is at the source: turn the feature off.
+- **1,284 pages sat in "Discovered, currently not indexed."** Google knew the pages existed and was rationing its attention, which fits the dilution pattern: category pages, the healthiest group on the site, were down 49% with no defect of their own.
+- **Guides fell hardest.** Organic sessions to the store's technical guides dropped 66%, against 10% for product pages.
+- **The money data was blind.** Analytics recorded thousands of purchase transactions at $0 revenue, and 5,370 products showed no views, add-to-carts, or purchases at all. The real sales ledger lived only in Magento's order data, so no traffic decision could be checked against revenue until that gap was named.
+- **The spam suspicion did not hold.** Manual Actions and Security in Search Console were clean, and 1,096 external links from 115 sites were mostly enthusiast and community links. The recommendation was no disavow. The decline was internal.
+
+## What was delivered
+- The full written diagnosis, delivered October 30, 2026, with the findings call the same day.
+- A closing summary memo and an instructional guide for doing the content work in-house, both delivered November 12, 2026.
+- A prioritized fix order: disable the email-a-friend feature at the source, repair the sitemap and orphan structure, add the missing Article and breadcrumb structured data to guides and categories, and fix the single Core Web Vitals failure (layout shift, 0.11 against a 0.1 threshold).
+
+## Status
+
+Stage 1 closed on November 28, 2026, at the client's word, with implementation in the client's hands. This study claims the diagnosis and its evidence. Any recovery belongs to the implementation that followed, which was the client's own work.
+
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+
+Updated December 9, 2026
+
+
+---
+
+Source: https://gerriscorp.com/case-studies/redirect-qa/
+Updated: 2026-12-09
+
+# Label printer manufacturer: a redirect plan checked rule by rule after implementation
+
+A B2B manufacturer of industrial color label printers rebuilt its redirect layer from a workbook delivered on August 1, 2026: 432 redirect rules and rulings on 728 former-404 URLs. After the developer implemented the plan, a post-implementation QA pass checked 1,080 live URLs against it on November 7, 2026. Most of the plan was in place exactly as written. The rest came back as a five-item punch list, each item named rule by rule.
+
+## The standard
+
+The workbook carried its own test: every redirect should be one hop, return a 301, land on a page that returns 200, and preserve the visitor's intent. The QA pass scored the live site against that standard and nothing else. Rows that asked for a decision rather than a fixed end state were recorded, not scored.
+
+## What checked out
+- **264 of 338 checkable redirect rules** behaved live exactly as the workbook specified.
+- **All 33 external-destination rules** were correct, and 70 of 78 duplicate eliminations were clean.
+- **381 spam and technical 404 rows** were exactly as prescribed: the junk URLs return 404, and none of them had been redirected anywhere.
+
+## The punch list
+- **14 rules still sent visitors to a placeholder URL** that itself returns 404, including product and case-study pages.
+- **28 rules redirected correctly onto pages that return 404.** The rule was right and the destination page was missing, including the manufacturer's flagship product page, which is where its predecessor model's redirect now delivers traffic.
+- **32 rules landed on a live page different from the planned target**, in nearly every case a page renamed during implementation.
+- **None of the 19 planned chain collapses was collapsed.** Sixteen still reach the correct final page by the old two-to-three-hop route.
+- **Visitor-page treatments from the 404 plan were largely open:** 12 of 196 main-host visitor pages had received the prescribed treatment, and 19 of 22 legitimate documents were still gone.
+
+## What was delivered
+
+The full QA report went to the client on November 8, 2026: a 66-page PDF, a Word version, and the rule-by-rule results spreadsheet, with a step-by-step playbook for each remaining job. The QA pass itself was billed at $0, under a promise made when the workbook was delivered. The verdict in the report was plain: the foundation is sound, the bulk of the plan verifies live, and what remains is finite and mechanical.
+
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+
+Updated December 9, 2026
+
+
+---
+
+Source: https://gerriscorp.com/case-studies/webflow-migration/
+Updated: 2026-12-09
+
+# Reusable-packaging company: a Shopify to Webflow migration, audited on both sides of launch
+
+A reusable-packaging company moved its site from Shopify to Webflow in October 2025. The pre-launch audit, dated October 23, found a build that search engines could not enter: the Webflow site was blocked in robots.txt, the sitemap was missing, titles, meta descriptions, canonicals, structured data, and social tags were missing, analytics was not installed, and all 234 images lacked alt text. The before-and-after audit dated October 29 measured the launched site against that baseline.
+
+## What the before-and-after audit measured
+- **Mobile PageSpeed: 74 to 88.** Desktop: 93 to 97.
+- **SEO score: 100** in the post-launch audit.
+- **Alt-text completeness: 81% to 97%** across the site.
+- **The launch blockers were cleared:** the robots.txt block, the missing sitemap, and the missing analytics installation were pre-launch findings, and the post-launch audit compared the live production site against the blocked dev build they came from.
+
+## What was delivered
+- A pre-launch migration snapshot (October 23, 2025) with a launch checklist.
+- A before-and-after audit (October 29, 2025) comparing the dev build to live production, page class by page class.
+- A status report on the demo-booking page, live with analytics and the advertising pixel installed.
+- A paste-ready code upgrades document for the client's developer: canonical tags, Consent Mode v2, analytics event tracking, structured data, and accessibility helpers, in implementation order.
+
+## Status
+
+The migration audit work is complete and the measurements above are the audit's own. A short sprint list (Consent Mode v2, event tracking, form fixes) went to the client's developer as recommendations with the code written; the record holds no implementation confirmation for that sprint, and this study does not claim it.
+
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+
+Updated December 9, 2026
 
 
 ---
@@ -10828,6 +10930,9 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [A founder's public record: tracing AI errors to the pages behind them](https://gerriscorp.com/case-studies/founder-record/): AI answers about me got a founding year wrong, invented a company rename, and doubted a real award. Each traced to a page, and the archive settled the rest.
 - [Four static sites: a speed and AI crawler pass in one afternoon](https://gerriscorp.com/case-studies/four-site-speed-pass/): Four static sites I own, measured with mobile Lighthouse, fixed in one afternoon, and measured again: analytics deferred, images resized, robots rules verified.
 - [Built with Codex and Claude Code](https://gerriscorp.com/case-studies/built-with-claude-code/): How Chris Abraham directs OpenAI Codex and Claude Code, with original Claude Code builds of a tested assistant, a legacy blog migration, and this website.
+- [Magento store: a traffic loss diagnosed as dilution, not damage](https://gerriscorp.com/case-studies/magento-traffic-loss/): A Magento 2 store lost 44 percent of its clicks. A crawl of 12,263 URLs showed it was not broken but diluted, with thousands of clone and orphan pages.
+- [Label printer manufacturer: a redirect plan checked rule by rule after implementation](https://gerriscorp.com/case-studies/redirect-qa/): A label printer maker implemented a 432 rule redirect plan. A QA pass checked 1,080 live URLs against the workbook and returned a short punch list.
+- [Reusable-packaging company: a Shopify to Webflow migration, audited on both sides of launch](https://gerriscorp.com/case-studies/webflow-migration/): A reusable packaging company moved from Shopify to Webflow. The prelaunch build was blocked in robots.txt, with no sitemap and no analytics installed.
 
 ## Files for machines
 - [sitemap.xml](https://gerriscorp.com/sitemap.xml): the XML sitemap for search engines.
@@ -10846,14 +10951,14 @@ Updated: 2026-12-09
 
 # Index
 
-Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 515 headings drawn from 147 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
+Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 515 headings drawn from 150 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
 
 Names of people run surname first, and "See also" leads to neighboring headings. Short definitions live in the [glossary](https://gerriscorp.com/guides/glossary/), and the [site map](https://gerriscorp.com/sitemap/) lists every page by section.
 
 [0–9](https://gerriscorp.com/site-index/#ix-letter-0) [A](https://gerriscorp.com/site-index/#ix-letter-a) [B](https://gerriscorp.com/site-index/#ix-letter-b) [C](https://gerriscorp.com/site-index/#ix-letter-c) [D](https://gerriscorp.com/site-index/#ix-letter-d) [E](https://gerriscorp.com/site-index/#ix-letter-e) [F](https://gerriscorp.com/site-index/#ix-letter-f) [G](https://gerriscorp.com/site-index/#ix-letter-g) [H](https://gerriscorp.com/site-index/#ix-letter-h) [I](https://gerriscorp.com/site-index/#ix-letter-i) [J](https://gerriscorp.com/site-index/#ix-letter-j) [K](https://gerriscorp.com/site-index/#ix-letter-k) [L](https://gerriscorp.com/site-index/#ix-letter-l) [M](https://gerriscorp.com/site-index/#ix-letter-m) [N](https://gerriscorp.com/site-index/#ix-letter-n) [O](https://gerriscorp.com/site-index/#ix-letter-o) [P](https://gerriscorp.com/site-index/#ix-letter-p) [Q](https://gerriscorp.com/site-index/#ix-letter-q) [R](https://gerriscorp.com/site-index/#ix-letter-r) [S](https://gerriscorp.com/site-index/#ix-letter-s) [T](https://gerriscorp.com/site-index/#ix-letter-t) [U](https://gerriscorp.com/site-index/#ix-letter-u) [V](https://gerriscorp.com/site-index/#ix-letter-v) [W](https://gerriscorp.com/site-index/#ix-letter-w) [X](https://gerriscorp.com/site-index/#ix-letter-x) [Y](https://gerriscorp.com/site-index/#ix-letter-y) [Z](https://gerriscorp.com/site-index/#ix-letter-z)
 
 ## 0–9
-- 301 redirects, [Migrations](https://gerriscorp.com/services/migrations/), [Email and DNS](https://gerriscorp.com/services/email-and-dns/), **[301 Redirects](https://gerriscorp.com/guides/301-redirects/)**. *See also* [site migrations](https://gerriscorp.com/site-index/#ix-site-migrations)
+- 301 redirects, [Migrations](https://gerriscorp.com/services/migrations/), [Email and DNS](https://gerriscorp.com/services/email-and-dns/), **[301 Redirects](https://gerriscorp.com/guides/301-redirects/)**, [Label Printer Redirect QA](https://gerriscorp.com/case-studies/redirect-qa/). *See also* [site migrations](https://gerriscorp.com/site-index/#ix-site-migrations)
   - chains and loops, [301 Redirects](https://gerriscorp.com/guides/301-redirects/)
   - how long to keep, [301 Redirects](https://gerriscorp.com/guides/301-redirects/)
   - mapping old to new, [301 Redirects](https://gerriscorp.com/guides/301-redirects/)
@@ -11052,7 +11157,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - x-intersect and x-if, [E-commerce Rendering](https://gerriscorp.com/case-studies/ecommerce-rendering/)
   - x-show versus x-if, [JavaScript SEO](https://gerriscorp.com/guides/javascript-seo/)
 
-- alt text, [SEO 101](https://gerriscorp.com/guides/seo-101/), [Podcast SEO](https://gerriscorp.com/guides/podcast-seo/)
+- alt text, [SEO 101](https://gerriscorp.com/guides/seo-101/), [Podcast SEO](https://gerriscorp.com/guides/podcast-seo/), [Reusable Packaging Webflow Migration](https://gerriscorp.com/case-studies/webflow-migration/)
 - Amara, Roy, [Hype or Shift](https://gerriscorp.com/guides/hype-or-shift/), [Glossary](https://gerriscorp.com/guides/glossary/)
 - Amara’s law, [Glossary](https://gerriscorp.com/guides/glossary/)
 - Amazon Associates, [Podcast for Your Brand](https://gerriscorp.com/guides/podcast-for-your-brand/), [Standards](https://gerriscorp.com/standards/), [Colophon](https://gerriscorp.com/colophon/)
@@ -11137,7 +11242,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 ## C
 - California DROP (Delete Request and Opt-out Platform), [Reputation](https://gerriscorp.com/services/reputation/), [Personal Information Removal](https://gerriscorp.com/guides/personal-information-removal/)
 - California Privacy Protection Agency, [Personal Information Removal](https://gerriscorp.com/guides/personal-information-removal/)
-- canonical tags, **[Canonical Tags](https://gerriscorp.com/guides/canonical-tags/)**
+- canonical tags, **[Canonical Tags](https://gerriscorp.com/guides/canonical-tags/)**, [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/)
   - a hint weighed against signals, [Canonical Tags](https://gerriscorp.com/guides/canonical-tags/)
   - canonical or redirect, [Canonical Tags](https://gerriscorp.com/guides/canonical-tags/)
   - canonical with noindex, [Canonical Tags](https://gerriscorp.com/guides/canonical-tags/)
@@ -11310,7 +11415,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - Digital Markets Act, [GA4 Consent Mode](https://gerriscorp.com/guides/ga4-consent-mode/)
 - DigitalOcean, [App Takeover](https://gerriscorp.com/case-studies/app-takeover/), [About](https://gerriscorp.com/about/), [In Your Stack](https://gerriscorp.com/stack/), [Colophon](https://gerriscorp.com/colophon/)
 - disavow files, [Netlify Migration](https://gerriscorp.com/case-studies/netlify-migration/)
-- Discovered, currently not indexed, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [Large Sites](https://gerriscorp.com/services/large-sites/), [Crawled, Not Indexed](https://gerriscorp.com/guides/crawled-not-indexed/)
+- Discovered, currently not indexed, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [Large Sites](https://gerriscorp.com/services/large-sites/), [Crawled, Not Indexed](https://gerriscorp.com/guides/crawled-not-indexed/), [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/)
 - DKIM, [Email and DNS](https://gerriscorp.com/services/email-and-dns/), **[Email Authentication](https://gerriscorp.com/guides/email-authentication/)**. *See also* [email authentication](https://gerriscorp.com/site-index/#ix-email-authentication)
 - DMARC, [Email and DNS](https://gerriscorp.com/services/email-and-dns/), **[Email Authentication](https://gerriscorp.com/guides/email-authentication/)**. *See also* [email authentication](https://gerriscorp.com/site-index/#ix-email-authentication)
   - aggregate reports, [Email Authentication](https://gerriscorp.com/guides/email-authentication/), [Email Deliverability](https://gerriscorp.com/guides/email-deliverability/)
@@ -11598,7 +11703,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 ## I
 - image CDNs, [Netlify Migration](https://gerriscorp.com/case-studies/netlify-migration/)
 - impersonation, [Advisory](https://gerriscorp.com/services/advisory/)
-- implementation QA, [Services](https://gerriscorp.com/services/), **[Developer Specs and QA](https://gerriscorp.com/services/developers/)**
+- implementation QA, [Services](https://gerriscorp.com/services/), **[Developer Specs and QA](https://gerriscorp.com/services/developers/)**, **[Label Printer Redirect QA](https://gerriscorp.com/case-studies/redirect-qa/)**
 - in your stack, **[In Your Stack](https://gerriscorp.com/stack/)**
   - build pipelines, [In Your Stack](https://gerriscorp.com/stack/)
   - content systems, [In Your Stack](https://gerriscorp.com/stack/)
@@ -11729,7 +11834,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 [Back to the letters](https://gerriscorp.com/site-index/#index-letters)
 
 ## M
-- Magento, [Services](https://gerriscorp.com/services/), [Content the Crawler Never Sees](https://gerriscorp.com/services/crawler-visibility/), [E-commerce](https://gerriscorp.com/services/ecommerce/), [Migrations](https://gerriscorp.com/services/migrations/), **[E-commerce Rendering](https://gerriscorp.com/case-studies/ecommerce-rendering/)**
+- Magento, [Services](https://gerriscorp.com/services/), [Content the Crawler Never Sees](https://gerriscorp.com/services/crawler-visibility/), [E-commerce](https://gerriscorp.com/services/ecommerce/), [Migrations](https://gerriscorp.com/services/migrations/), **[E-commerce Rendering](https://gerriscorp.com/case-studies/ecommerce-rendering/)**, [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/)
 - mail-tester.com, [Email Deliverability](https://gerriscorp.com/guides/email-deliverability/)
 - Majestic, [Migration Tools](https://gerriscorp.com/guides/migration-tools/)
 - manipulating AI answers, [Search in 2026](https://gerriscorp.com/guides/search-in-2026/), [Self-Ranking Lists](https://gerriscorp.com/guides/self-ranking-lists/)
@@ -11834,7 +11939,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - open source intelligence, [In Your Stack](https://gerriscorp.com/stack/)
 - OpenAI, [Citation Gap Analysis](https://gerriscorp.com/guides/citation-gap-analysis/)
 - Operation AI Comply, [Vet an AI Vendor](https://gerriscorp.com/guides/ai-vendor-pitch/)
-- orphaned pages, [On-Page SEO](https://gerriscorp.com/services/on-page-seo/), [React Event Platform](https://gerriscorp.com/case-studies/react-event-platform/), [Internal Linking](https://gerriscorp.com/services/internal-linking/)
+- orphaned pages, [On-Page SEO](https://gerriscorp.com/services/on-page-seo/), [React Event Platform](https://gerriscorp.com/case-studies/react-event-platform/), [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/), [Internal Linking](https://gerriscorp.com/services/internal-linking/)
 - OWASP excessive agency, [Test an AI Pilot](https://gerriscorp.com/guides/ai-pilot-tests/)
 - Owens Corning, [About](https://gerriscorp.com/about/)
 
@@ -11844,7 +11949,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - P0 to P3 priorities, [Developer Specs and QA](https://gerriscorp.com/services/developers/)
 - Pacific Rim Productions, [About](https://gerriscorp.com/about/)
 - Page indexing report, [Search Console](https://gerriscorp.com/services/search-console/), [Crawled, Not Indexed](https://gerriscorp.com/guides/crawled-not-indexed/)
-- PageSpeed Insights, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [Core Web Vitals with MCP](https://gerriscorp.com/guides/core-web-vitals-mcp/), [Core Web Vitals](https://gerriscorp.com/guides/core-web-vitals/)
+- PageSpeed Insights, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [Core Web Vitals with MCP](https://gerriscorp.com/guides/core-web-vitals-mcp/), [Core Web Vitals](https://gerriscorp.com/guides/core-web-vitals/), [Reusable Packaging Webflow Migration](https://gerriscorp.com/case-studies/webflow-migration/)
   - API dropping CrUX data, [Core Web Vitals with MCP](https://gerriscorp.com/guides/core-web-vitals-mcp/)
 
 - pagination, [Canonical Tags](https://gerriscorp.com/guides/canonical-tags/), [Faceted Navigation](https://gerriscorp.com/guides/faceted-navigation/)
@@ -12118,7 +12223,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - keeping the index current, [Site Index and Glossary](https://gerriscorp.com/services/site-index-and-glossary/)
   - why it helps search, [Site Index and Glossary](https://gerriscorp.com/services/site-index-and-glossary/)
 
-- site migrations, [Home](https://gerriscorp.com/), [Services](https://gerriscorp.com/services/), [Project Rescue](https://gerriscorp.com/services/rescue/), **[Migrations](https://gerriscorp.com/services/migrations/)**, **[Migration Checklist](https://gerriscorp.com/guides/migration-checklist/)**, [Don't Rebuild Your Website](https://gerriscorp.com/guides/dont-rebuild-your-website/), [Netlify Migration](https://gerriscorp.com/case-studies/netlify-migration/), [Shopify Migration](https://gerriscorp.com/case-studies/shopify-migration/), [Freeze an Old Website](https://gerriscorp.com/guides/freeze-old-website/). *See also* [301 redirects](https://gerriscorp.com/site-index/#ix-301-redirects); [migration recovery](https://gerriscorp.com/site-index/#ix-migration-recovery)
+- site migrations, [Home](https://gerriscorp.com/), [Services](https://gerriscorp.com/services/), [Project Rescue](https://gerriscorp.com/services/rescue/), **[Migrations](https://gerriscorp.com/services/migrations/)**, **[Migration Checklist](https://gerriscorp.com/guides/migration-checklist/)**, [Don't Rebuild Your Website](https://gerriscorp.com/guides/dont-rebuild-your-website/), [Netlify Migration](https://gerriscorp.com/case-studies/netlify-migration/), [Shopify Migration](https://gerriscorp.com/case-studies/shopify-migration/), [Reusable Packaging Webflow Migration](https://gerriscorp.com/case-studies/webflow-migration/), [Freeze an Old Website](https://gerriscorp.com/guides/freeze-old-website/). *See also* [301 redirects](https://gerriscorp.com/site-index/#ix-301-redirects); [migration recovery](https://gerriscorp.com/site-index/#ix-migration-recovery)
   - after launch, [Migrations](https://gerriscorp.com/services/migrations/)
   - baseline, [Migration Checklist](https://gerriscorp.com/guides/migration-checklist/)
   - how long to keep redirects, [Migrations](https://gerriscorp.com/services/migrations/)
@@ -12251,7 +12356,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - Todoist, [Built with Codex and Claude Code](https://gerriscorp.com/case-studies/built-with-claude-code/)
 - Torvalds, Linus, [The SEO Superpower](https://gerriscorp.com/guides/seo-superpower/)
 - Total Blocking Time, [Core Web Vitals](https://gerriscorp.com/guides/core-web-vitals/)
-- traffic drops, [Home](https://gerriscorp.com/), [Technical SEO](https://gerriscorp.com/services/technical-seo/), **[Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)**, [Removed Location Pages](https://gerriscorp.com/guides/removed-location-pages/), [Two Problems at Once](https://gerriscorp.com/guides/two-problems-at-once/). *See also* [Google updates](https://gerriscorp.com/site-index/#ix-google-updates)
+- traffic drops, [Home](https://gerriscorp.com/), [Technical SEO](https://gerriscorp.com/services/technical-seo/), **[Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)**, [Removed Location Pages](https://gerriscorp.com/guides/removed-location-pages/), [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/), [Two Problems at Once](https://gerriscorp.com/guides/two-problems-at-once/). *See also* [Google updates](https://gerriscorp.com/site-index/#ix-google-updates)
   - confirming the drop is real, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)
   - finding where the loss is, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)
   - lining up dates, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)
@@ -12305,7 +12410,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - WCAG, [SEO 101](https://gerriscorp.com/guides/seo-101/), [ADA Website Compliance](https://gerriscorp.com/guides/ada-website-compliance/), [European Accessibility Act](https://gerriscorp.com/guides/european-accessibility-act/), [Accessibility Remediation](https://gerriscorp.com/services/accessibility/)
 - Web Developer extension, [Lynx for Website QA](https://gerriscorp.com/guides/lynx-qa/)
 - WebAIM Million, [ADA Website Compliance](https://gerriscorp.com/guides/ada-website-compliance/)
-- Webflow, [Fractional Technical Lead](https://gerriscorp.com/services/technical-lead/)
+- Webflow, [Fractional Technical Lead](https://gerriscorp.com/services/technical-lead/), **[Reusable Packaging Webflow Migration](https://gerriscorp.com/case-studies/webflow-migration/)**
 - WebP and AVIF, [Four Site Speed Pass](https://gerriscorp.com/case-studies/four-site-speed-pass/)
 - website handover, **[Website Handover Checklist](https://gerriscorp.com/guides/website-handover/)**
   - accounts behind each layer, [Website Handover Checklist](https://gerriscorp.com/guides/website-handover/)
@@ -12354,7 +12459,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 [Back to the letters](https://gerriscorp.com/site-index/#index-letters)
 
 ## X
-- XML sitemaps, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [Large Sites](https://gerriscorp.com/services/large-sites/), [Glossary](https://gerriscorp.com/guides/glossary/), [Programmatic Indexing](https://gerriscorp.com/case-studies/programmatic-indexing/)
+- XML sitemaps, [Technical SEO](https://gerriscorp.com/services/technical-seo/), [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [Large Sites](https://gerriscorp.com/services/large-sites/), [Glossary](https://gerriscorp.com/guides/glossary/), [Programmatic Indexing](https://gerriscorp.com/case-studies/programmatic-indexing/), [Magento Traffic Loss Diagnosis](https://gerriscorp.com/case-studies/magento-traffic-loss/), [Reusable Packaging Webflow Migration](https://gerriscorp.com/case-studies/webflow-migration/)
 - X-Robots-Tag, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [Repository Access](https://gerriscorp.com/guides/repository-access/)
 
 [Back to the letters](https://gerriscorp.com/site-index/#index-letters)

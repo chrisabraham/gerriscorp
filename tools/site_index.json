@@ -5,7 +5,8 @@
    "pages": [
     "services/migrations",
     "services/email-and-dns",
-    "guides/301-redirects"
+    "guides/301-redirects",
+    "case-studies/redirect-qa"
    ],
    "subs": {
     "which redirect to use": [
@@ -747,7 +748,8 @@
    "kind": "topic",
    "pages": [
     "guides/seo-101",
-    "guides/podcast-seo"
+    "guides/podcast-seo",
+    "case-studies/webflow-migration"
    ],
    "subs": {},
    "see": [],
@@ -1240,7 +1242,8 @@
   "canonical tags": {
    "kind": "topic",
    "pages": [
-    "guides/canonical-tags"
+    "guides/canonical-tags",
+    "case-studies/magento-traffic-loss"
    ],
    "subs": {
     "what the tag does": [
@@ -2199,7 +2202,8 @@
    "pages": [
     "services/technical-seo",
     "services/large-sites",
-    "guides/crawled-not-indexed"
+    "guides/crawled-not-indexed",
+    "case-studies/magento-traffic-loss"
    ],
    "subs": {},
    "see": [],
@@ -3633,12 +3637,14 @@
    "kind": "topic",
    "pages": [
     "services",
-    "services/developers"
+    "services/developers",
+    "case-studies/redirect-qa"
    ],
    "subs": {},
    "see": [],
    "main": [
-    "services/developers"
+    "services/developers",
+    "case-studies/redirect-qa"
    ]
   },
   "in your stack": {
@@ -4199,7 +4205,8 @@
     "services/crawler-visibility",
     "services/ecommerce",
     "services/migrations",
-    "case-studies/ecommerce-rendering"
+    "case-studies/ecommerce-rendering",
+    "case-studies/magento-traffic-loss"
    ],
    "subs": {},
    "see": [],
@@ -4790,7 +4797,8 @@
    "pages": [
     "services/on-page-seo",
     "case-studies/react-event-platform",
-    "services/internal-linking"
+    "services/internal-linking",
+    "case-studies/magento-traffic-loss"
    ],
    "subs": {},
    "see": [],
@@ -4847,7 +4855,8 @@
    "pages": [
     "services/technical-seo",
     "guides/core-web-vitals-mcp",
-    "guides/core-web-vitals"
+    "guides/core-web-vitals",
+    "case-studies/webflow-migration"
    ],
    "subs": {
     "API dropping CrUX data": [
@@ -6218,7 +6227,8 @@
     "case-studies/netlify-migration",
     "case-studies/shopify-migration",
     "guides/freeze-old-website",
-    "guides/dont-rebuild-your-website"
+    "guides/dont-rebuild-your-website",
+    "case-studies/webflow-migration"
    ],
    "subs": {
     "kinds of migration": [
@@ -6921,7 +6931,8 @@
     "services/technical-seo",
     "guides/traffic-drop",
     "guides/removed-location-pages",
-    "guides/two-problems-at-once"
+    "guides/two-problems-at-once",
+    "case-studies/magento-traffic-loss"
    ],
    "subs": {
     "confirming the drop is real": [
@@ -7204,11 +7215,14 @@
   "Webflow": {
    "kind": "topic",
    "pages": [
-    "services/technical-lead"
+    "services/technical-lead",
+    "case-studies/webflow-migration"
    ],
    "subs": {},
    "see": [],
-   "main": []
+   "main": [
+    "case-studies/webflow-migration"
+   ]
   },
   "WebP and AVIF": {
    "kind": "topic",
@@ -7448,7 +7462,9 @@
     "services/seo-engineering",
     "services/large-sites",
     "guides/glossary",
-    "case-studies/programmatic-indexing"
+    "case-studies/programmatic-indexing",
+    "case-studies/magento-traffic-loss",
+    "case-studies/webflow-migration"
    ],
    "subs": {},
    "see": [],
@@ -8426,6 +8442,9 @@
   "products",
   "testimonials",
   "guides/privacy-policy-promise",
-  "guides/llms-txt"
+  "guides/llms-txt",
+  "case-studies/magento-traffic-loss",
+  "case-studies/redirect-qa",
+  "case-studies/webflow-migration"
  ]
 }
