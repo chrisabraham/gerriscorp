@@ -21,6 +21,7 @@ I'm the person you call when the technical side of your web presence needs someo
 - [Strategic advisory and second opinions](https://gerriscorp.com/services/advisory/): advice for founders and executives on AI, search, reputation, and technology decisions.
 
 ## Search and site performance
+- [Repo-based website services](https://gerriscorp.com/services/git-based-websites/): SEO audits, holistic revisions, build repair, and migration into git, shipped as commits you can read, diff, and roll back.
 - [Internal linking strategy](https://gerriscorp.com/services/internal-linking/): connect services, articles, products, and case studies with contextual links and a practical implementation map.
 - [Technical SEO forensics](https://gerriscorp.com/services/technical-seo/): traffic drops and indexing problems diagnosed with evidence and fixed with your developers.
 - [SEO engineering for Next.js, React, and headless sites](https://gerriscorp.com/services/seo-engineering/): titles, canonicals, sitemaps, redirects, and schema written as code, tested on every build, and checked on a preview before merge.
@@ -49,6 +50,15 @@ I'm the person you call when the technical side of your web presence needs someo
 - [Products with published prices](https://gerriscorp.com/products/): the fixed scope shelf, AI answer reports, data readouts, a local visibility report, and reinstatement tiers.
 - [Email authentication and DNS](https://gerriscorp.com/services/email-and-dns/): SPF, DKIM, DMARC, deliverability, and domain consolidation.
 - [Domain portfolio audit](https://gerriscorp.com/services/domain-portfolio/): every domain in a company-owned account, locked, renewing, and on one register.
+
+## The full menu
+- [AI visibility audit](https://gerriscorp.com/services/ai-visibility/): what ChatGPT, Perplexity, and Google's AI answers say about you today, and who they name in your place. $750 flat.
+- [Answer-engine presence (AEO, GEO, AIO)](https://gerriscorp.com/services/ai-search/): the work that gets you named by the answer engines: claim sprints from $1,500, presence programs priced on inquiry.
+- [Online reputation management](https://gerriscorp.com/services/reputation/): search results about you, repaired where they are written and defended over time. Programs priced on inquiry.
+- [Perception management](https://gerriscorp.com/services/reputation/): the long game of how a person or a company is found, read, and believed. Priced on inquiry.
+- **Crisis management and response**: when the first page of results turns on you, speed and judgment are the product. Engagements priced on inquiry, retainers available.
+- **Influencer and blogger outreach**: outreach built by hand to the people whose audiences you need—researched, personal, followed through. Priced per campaign.
+- **Handmade bespoke backlinks**: links earned and placed one at a time, vetted domain by domain. No packages, no networks, no PBNs. Vetting passes from $100 per 40 domains; production priced on inquiry.
 
 Want the technical depth behind these services? See [what I can take on in your stack](https://gerriscorp.com/stack/), layer by layer, with the case study for each.
 

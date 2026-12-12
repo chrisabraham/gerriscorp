@@ -126,6 +126,7 @@
  "services-ecommerce": "g1|Service|E-commerce SEO: templates, catalogs, and product data",
  "services-editorial": "g1|Service|Fact-checked writing in your voice",
  "services-email-and-dns": "g1|Service|Email authentication and DNS",
+ "services-git-based-websites": "g1|Service|I work in the repository",
  "services-github-pages-website": "g1|Service|A turnkey website on GitHub Pages: $1,500, built for you",
  "services-google-business-profile": "g1|Service|Google Business Profile hard cases",
  "services-indexing-audit": "g1|Service|Indexing audit",
