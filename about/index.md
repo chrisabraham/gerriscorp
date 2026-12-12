@@ -88,4 +88,8 @@ Gerris is distinct from chrisabraham.com: this site covers the consultancy and i
 
 *Gerris lacustris* is the common water strider, the insect that skates across the surface of ponds. Why I chose it, and the story of the logo [Oliver Uberti](https://www.oliveruberti.com/) drew for it, are in the [colophon](https://gerriscorp.com/colophon/).
 
+## Suggested next
+
+Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
+
 Updated October 15, 2026

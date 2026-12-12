@@ -27,6 +27,10 @@ A fixed-scope Stage 1 diagnosis at an hourly rate with a firm cap: written findi
 
 Stage 1 closed on November 28, 2026, at the client's word, with implementation in the client's hands. This study claims the diagnosis and its evidence. Any recovery belongs to the implementation that followed, which was the client's own work.
 
+## Suggested next
+
+Where to go from here: [Magento store: product content Googlebot never saw](https://gerriscorp.com/case-studies/ecommerce-rendering/) covers the neighboring ground.
+
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated December 9, 2026

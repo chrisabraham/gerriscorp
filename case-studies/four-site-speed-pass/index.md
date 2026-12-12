@@ -49,6 +49,10 @@ Deferring analytics means a visitor who leaves within about four seconds without
 
 A fast site can still carry one expensive habit, and the fix is often a single decision once the measurement names it. The audit took an afternoon because the sites are generated from code I control: each change went into a build script once and reached every page. See [site speed](https://gerriscorp.com/services/site-speed/) for the same review on your site.
 
+## Suggested next
+
+Where to go from here: [Label printer manufacturer: a redirect plan checked rule by rule after implementation](https://gerriscorp.com/case-studies/redirect-qa/) covers the neighboring ground.
+
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 14, 2026

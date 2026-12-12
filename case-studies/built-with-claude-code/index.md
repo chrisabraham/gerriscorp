@@ -52,6 +52,10 @@ Building software with [AI coding assistants](https://gerriscorp.com/guides/ai-c
 
 [Tell me what you'd build](https://gerriscorp.com/contact/)
 
+## Suggested next
+
+Where to go from here: [Reusable-packaging company: a Shopify to Webflow migration, audited on both sides of launch](https://gerriscorp.com/case-studies/webflow-migration/) covers the neighboring ground.
+
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 15, 2026

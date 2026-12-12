@@ -43,4 +43,8 @@ Each case describes the problem, my role, what I did, who else did what, how the
 
 [Tell me about your problem](https://gerriscorp.com/contact/)
 
+## Suggested next
+
+Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
+
 Updated December 9, 2026
