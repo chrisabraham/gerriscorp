@@ -598,6 +598,19 @@ RELME = '\n<link rel="me" href="https://mastodon.social/@chrisa">'  # Mastodon p
 SPECULATION = """
 <script type="speculationrules">{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": ["/*.md", "/*.txt", "/*.xml"]}}]}, "eagerness": "moderate"}]}</script>"""
 
+# MailerLite universal snippet: loads the Gerris Weekly signup form embedded in
+# every page's footer (the ml-embedded div in the page template below).
+MAILERLITE = """
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2863978');
+</script>
+<!-- End MailerLite Universal -->"""
+
 
 # Meta keywords: ignored by Google since 2009 and kept here for old time's sake.
 # A few honest terms per page: its topic, its section, and who wrote it.
@@ -676,7 +689,7 @@ def render(p):
 <link rel="alternate" type="application/atom+xml" title="Gerris guides" href="{r}feed.xml">
 <link rel="alternate" type="text/plain" title="llms.txt" href="{r}llms.txt">
 <link rel="sitemap" type="application/xml" href="{r}sitemap.xml">
-<meta name="theme-color" content="#ffffff">{GA}{SPECULATION}{RELME}
+<meta name="theme-color" content="#ffffff">{GA}{MAILERLITE}{SPECULATION}{RELME}
 <link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
 <meta property="og:site_name" content="Gerris Corp">
 <meta property="og:locale" content="en_US">
@@ -722,6 +735,7 @@ def render(p):
   <p><a href="mailto:{EMAIL}">{EMAIL}</a>&nbsp;· <a href="tel:{TEL}">{PHONE}</a>&nbsp;· <a href="https://calendly.com/chrisabraham/30">Book a call</a>&nbsp;· <a href="https://www.upwork.com/freelancers/chrisjabraham">Upwork</a>&nbsp;· <a href="https://www.youtube.com/@ChrisAbrahamShow">YouTube</a></p>
   <p>© {TODAY[:4]} Gerris Corp, Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}standards/">Standards</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a></p>
   <p>Licensed <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> except where noted: copy, adapt, and share this work with attribution to Gerris&nbsp;Corp and a&nbsp;link.</p>
+  <div class="ml-embedded" data-form="ElPrLi"></div>
 </footer>
 </div>
 </body>
