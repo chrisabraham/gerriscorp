@@ -72,6 +72,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [AI agents are visitors now, and most websites are not ready](https://gerriscorp.com/guides/ai-agents-on-your-website/) covers the neighboring ground.
+
 ## References
 - [FTC: Trade Regulation Rule on the Use of Consumer Reviews and Testimonials, 16 CFR Part 465 (Federal Register, August 22, 2024; effective October 21, 2024)](https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials)
 - [FTC: Federal Trade Commission announces final rule banning fake reviews and testimonials (August 14, 2024)](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials)

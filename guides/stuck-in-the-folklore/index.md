@@ -42,6 +42,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [Brand mentions in AI answers and why they matter most](https://gerriscorp.com/guides/brand-mentions-in-ai-answers/) covers the neighboring ground.
+
 ## References
 - [Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)
 

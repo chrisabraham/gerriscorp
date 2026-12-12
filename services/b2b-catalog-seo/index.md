@@ -50,4 +50,8 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 [Schedule a call](https://calendly.com/chrisabraham/30) [Work with me through Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
+## Suggested next
+
+Where to go from here: [Strategic advisory and briefings](https://gerriscorp.com/services/advisory/) covers the neighboring ground.
+
 Updated October 20, 2026

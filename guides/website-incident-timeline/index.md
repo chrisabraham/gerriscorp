@@ -77,6 +77,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [Several AI agents, one repository: the house rules](https://gerriscorp.com/guides/ai-agents-one-repository/) covers the neighboring ground.
+
 ## References
 - [Google Search Console introduction](https://developers.google.com/search/docs/monitor-debug/search-console-start)
 

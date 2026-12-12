@@ -48,6 +48,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [How to write a company AI use policy](https://gerriscorp.com/guides/ai-use-policy/) covers the neighboring ground.
+
 ## References
 - [Cloudflare Docs: About Automatic Platform Optimization](https://developers.cloudflare.com/automatic-platform-optimization/about/)
 - [WordPress Advanced Administration Handbook: Hardening WordPress](https://developer.wordpress.org/advanced-administration/security/hardening/)

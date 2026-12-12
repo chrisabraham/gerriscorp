@@ -48,4 +48,8 @@ Email [chris@gerriscorp.com](mailto:chris@gerriscorp.com) or call or text [+1 20
 
 [Contact me](https://gerriscorp.com/contact/) [Book a call](https://calendly.com/chrisabraham/30) [Hire me on Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
+## Suggested next
+
+Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
+
 Updated October 15, 2026

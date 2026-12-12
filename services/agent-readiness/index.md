@@ -48,4 +48,8 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 [Schedule a call](https://calendly.com/chrisabraham/30) [Work with me through Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
+## Suggested next
+
+Where to go from here: [Fractional technical lead](https://gerriscorp.com/services/technical-lead/) covers the neighboring ground.
+
 Updated October 28, 2026

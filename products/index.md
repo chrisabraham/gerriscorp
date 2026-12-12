@@ -57,4 +57,8 @@ Reinstatement is a decision Google makes on Google's timetable. Nothing in any t
 
 Two routes. Contract any product at its printed price through [Upwork](https://www.upwork.com/freelancers/chrisjabraham), or take a [thirty minute call](https://calendly.com/chrisabraham/30) first when the question set or the tier needs discussion. Either way, scope and price are confirmed in writing before work begins, and every report belongs to the buyer outright, to act on with any team.
 
+## Suggested next
+
+Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
+
 Updated October 29, 2026

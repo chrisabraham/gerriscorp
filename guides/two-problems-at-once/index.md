@@ -71,6 +71,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [What is llms.txt, and does Google use it?](https://gerriscorp.com/guides/llms-txt/) covers the neighboring ground.
+
 ## References
 - [Google Search Central: Debugging drops in Google Search traffic](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops)
 - [Search Console Help: Performance report](https://support.google.com/webmasters/answer/7576553)

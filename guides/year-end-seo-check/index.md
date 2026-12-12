@@ -66,6 +66,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [Your Google business reports are getting a new scoreboard](https://gerriscorp.com/guides/google-business-profile-reports/) covers the neighboring ground.
+
 ## References
 - [Search Console Help: Page indexing report](https://support.google.com/webmasters/answer/7440203)
 - [Search Console Help: Sitemaps report](https://support.google.com/webmasters/answer/7451001)

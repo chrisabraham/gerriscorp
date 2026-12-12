@@ -53,4 +53,8 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 [Schedule a call](https://calendly.com/chrisabraham/30) [Work with me through Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
+## Suggested next
+
+Where to go from here: [Ongoing SEO and website support](https://gerriscorp.com/services/ongoing-support/) covers the neighboring ground.
+
 Updated November 29, 2026

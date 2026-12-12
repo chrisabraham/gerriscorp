@@ -32,4 +32,8 @@ Information I see while working for clients, such as analytics, Search Console d
 
 Email [chris@gerriscorp.com](mailto:chris@gerriscorp.com) with any question about your information, or to ask me to delete correspondence you've sent.
 
+## Suggested next
+
+Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
+
 Updated October 16, 2026
