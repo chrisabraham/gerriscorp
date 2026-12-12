@@ -501,6 +501,23 @@ def schema(p):
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, indent=1, ensure_ascii=False)
 
 
+def suggested_next_html(p, r):
+    # Suggested next (2026-12-12): a page with no related block closes with a
+    # pointer to a sibling page in its own section, the TCAS pattern.
+    parts = [s for s in p["path"].split("/") if s]
+    sibs = []
+    if len(parts) >= 2:
+        sibs = [q for q in pages if q["path"].startswith(parts[0] + "/") and q["path"].count("/") == 2 and q["path"] != p["path"]]
+    if not sibs and p["path"] != "services/":
+        q = by_path.get("services/")
+        sibs = [q] if q else []
+    if not sibs:
+        return ""
+    q = sibs[pages.index(p) % len(sibs)]
+    return (f'\n<aside class="related" aria-label="Suggested next">\n  <h2>Suggested next</h2>\n'
+            f'  <p>Where to go from here: <a href="{r}{q["path"]}">{html.escape(q["h1"])}</a> covers the neighboring ground.</p>\n</aside>')
+
+
 def body_html(p, *, contents=True):
     r = p["root"] or "./"
     body = p["body"].replace("{root}", r)
@@ -525,6 +542,8 @@ def body_html(p, *, contents=True):
   <p>Scope and fees are settled in conversation, once I understand the problem. Choose the route that fits how your company works.</p>
   <p><a class="button" href="https://calendly.com/chrisabraham/30">Schedule a call</a> <a class="button" href="https://www.upwork.com/freelancers/chrisjabraham">Work with me through Upwork</a></p>
 </aside>"""
+    if 'class="related"' not in body:
+        body += suggested_next_html(p, r)
     if p["sources"]:
         body += ('\n<h2>References</h2>\n<ul class="sources">\n'
                  + "".join(f'  <li><a href="{u}">{html.escape(label)}</a></li>\n' for label, u in p["sources"]) + "</ul>")
