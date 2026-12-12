@@ -38,4 +38,8 @@ Tell me what's going on with your site. Include the address, what you're seeing,
 
 Gerris Corp is based in South Arlington, Arlington, Virginia 22204, and takes on work from anywhere, with clients so far in the US, Canada, the UK, Ireland, Australia, and New Zealand. I work in US Eastern time and schedule calls across time zones. See [Work With Me](https://gerriscorp.com/work-with-me/) for how engagements run, or the [FAQ](https://gerriscorp.com/faq/).
 
+## Suggested next
+
+Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
+
 Updated October 27, 2026

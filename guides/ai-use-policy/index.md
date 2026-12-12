@@ -63,6 +63,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [Test an AI pilot with the work it is supposed to do](https://gerriscorp.com/guides/ai-pilot-tests/) covers the neighboring ground.
+
 ## References
 - [NIST: AI Risk Management Framework 1.0 (Jan 26, 2023)](https://www.nist.gov/itl/ai-risk-management-framework)
 - [NIST: Artificial Intelligence Risk Management Framework, Generative Artificial Intelligence Profile, NIST AI 600-1 (July 26, 2024)](https://doi.org/10.6028/NIST.AI.600-1)

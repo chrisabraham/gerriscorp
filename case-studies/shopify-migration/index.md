@@ -30,6 +30,10 @@ Structured data validated on product pages, crawls compared before and after, an
 
 The audit and a product pass were delivered; remaining items, such as thin descriptions and missing categories, are being reconciled with the owner before further edits. See [e-commerce SEO](https://gerriscorp.com/services/ecommerce/).
 
+## Suggested next
+
+Where to go from here: [Health-testing store: recovering after an SEO plugin outage](https://gerriscorp.com/case-studies/indexing-recovery/) covers the neighboring ground.
+
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 5, 2026

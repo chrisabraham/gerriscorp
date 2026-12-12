@@ -62,6 +62,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [Glossary of SEO, AI search, and technical website terms](https://gerriscorp.com/guides/glossary/) covers the neighboring ground.
+
 ## References
 - [AGENTS.md: a simple, open format for guiding coding agents](https://agents.md/)
 - [Claude Code Docs: How Claude remembers your project](https://code.claude.com/docs/en/memory)

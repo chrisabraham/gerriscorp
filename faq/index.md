@@ -98,4 +98,8 @@ Most do not. The fetchers sent by OpenAI, Anthropic, Meta, ByteDance, and Perple
 
 Something else? [Ask me directly](https://gerriscorp.com/contact/).
 
+## Suggested next
+
+Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
+
 Updated December 8, 2026

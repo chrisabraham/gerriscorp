@@ -26,6 +26,10 @@ The workbook carried its own test: every redirect should be one hop, return a 30
 
 The full QA report went to the client on November 8, 2026: a 66-page PDF, a Word version, and the rule-by-rule results spreadsheet, with a step-by-step playbook for each remaining job. The QA pass itself was billed at $0, under a promise made when the workbook was delivered. The verdict in the report was plain: the foundation is sound, the bulk of the plan verifies live, and what remains is finite and mechanical.
 
+## Suggested next
+
+Where to go from here: [WordPress media site: a consent banner hiding every article](https://gerriscorp.com/case-studies/consent-blocking/) covers the neighboring ground.
+
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated December 9, 2026

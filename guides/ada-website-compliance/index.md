@@ -69,6 +69,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [How to measure AI search citations, referrals, and actual leads](https://gerriscorp.com/guides/measure-ai-search/) covers the neighboring ground.
+
 ## References
 - [ADA.gov: Guidance on web accessibility and the ADA](https://www.ada.gov/resources/web-guidance/)
 - [ADA.gov: Fact sheet on the Title II web rule](https://www.ada.gov/resources/2024-03-08-web-rule/)

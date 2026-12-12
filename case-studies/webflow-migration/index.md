@@ -22,6 +22,10 @@ A reusable-packaging company moved its site from Shopify to Webflow in October 2
 
 The migration audit work is complete and the measurements above are the audit's own. A short sprint list (Consent Mode v2, event tracking, form fixes) went to the client's developer as recommendations with the code written; the record holds no implementation confirmation for that sprint, and this study does not claim it.
 
+## Suggested next
+
+Where to go from here: [React event platform: 2,000 pages Google couldn't reach](https://gerriscorp.com/case-studies/react-event-platform/) covers the neighboring ground.
+
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated December 9, 2026

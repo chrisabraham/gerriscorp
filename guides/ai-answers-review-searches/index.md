@@ -50,6 +50,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [How to hire and manage developers when you can't read code yourself](https://gerriscorp.com/guides/hiring-developers/) covers the neighboring ground.
+
 ## References
 - [Search Engine Land: Google AI Overviews nearly double on commercial keywords (reporting Semrush tracking, 2026)](https://searchengineland.com/google-ai-overviews-nearly-double-commercial-keywords-498078)
 - [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)

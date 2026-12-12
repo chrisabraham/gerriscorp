@@ -49,4 +49,8 @@ The code and content live in a public repository: [github.com/chrisabraham/gerri
 
 Links to books and gear on Amazon carry my Amazon Associates tag. As an Amazon Associate I earn from qualifying purchases.
 
+## Suggested next
+
+Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
+
 Updated December 7, 2026

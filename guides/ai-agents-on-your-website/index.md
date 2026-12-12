@@ -70,6 +70,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [ADA website compliance for businesses: lower risk, better SEO](https://gerriscorp.com/guides/ada-website-compliance/) covers the neighboring ground.
+
 ## References
 - [OpenAI Help Center: ChatGPT agent allowlisting](https://help.openai.com/en/articles/11845367-chatgpt-works-cloud-browser-allowlisting)
 - [Google Crawling Infrastructure: Google-Agent](https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)
