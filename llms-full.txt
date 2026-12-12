@@ -82,6 +82,7 @@ I'm the person you call when the technical side of your web presence needs someo
 - [Strategic advisory and second opinions](https://gerriscorp.com/services/advisory/): advice for founders and executives on AI, search, reputation, and technology decisions.
 
 ## Search and site performance
+- [Repo-based website services](https://gerriscorp.com/services/git-based-websites/): SEO audits, holistic revisions, build repair, and migration into git, shipped as commits you can read, diff, and roll back.
 - [Internal linking strategy](https://gerriscorp.com/services/internal-linking/): connect services, articles, products, and case studies with contextual links and a practical implementation map.
 - [Technical SEO forensics](https://gerriscorp.com/services/technical-seo/): traffic drops and indexing problems diagnosed with evidence and fixed with your developers.
 - [SEO engineering for Next.js, React, and headless sites](https://gerriscorp.com/services/seo-engineering/): titles, canonicals, sitemaps, redirects, and schema written as code, tested on every build, and checked on a preview before merge.
@@ -110,6 +111,15 @@ I'm the person you call when the technical side of your web presence needs someo
 - [Products with published prices](https://gerriscorp.com/products/): the fixed scope shelf, AI answer reports, data readouts, a local visibility report, and reinstatement tiers.
 - [Email authentication and DNS](https://gerriscorp.com/services/email-and-dns/): SPF, DKIM, DMARC, deliverability, and domain consolidation.
 - [Domain portfolio audit](https://gerriscorp.com/services/domain-portfolio/): every domain in a company-owned account, locked, renewing, and on one register.
+
+## The full menu
+- [AI visibility audit](https://gerriscorp.com/services/ai-visibility/): what ChatGPT, Perplexity, and Google's AI answers say about you today, and who they name in your place. $750 flat.
+- [Answer-engine presence (AEO, GEO, AIO)](https://gerriscorp.com/services/ai-search/): the work that gets you named by the answer engines: claim sprints from $1,500, presence programs priced on inquiry.
+- [Online reputation management](https://gerriscorp.com/services/reputation/): search results about you, repaired where they are written and defended over time. Programs priced on inquiry.
+- [Perception management](https://gerriscorp.com/services/reputation/): the long game of how a person or a company is found, read, and believed. Priced on inquiry.
+- **Crisis management and response**: when the first page of results turns on you, speed and judgment are the product. Engagements priced on inquiry, retainers available.
+- **Influencer and blogger outreach**: outreach built by hand to the people whose audiences you need—researched, personal, followed through. Priced per campaign.
+- **Handmade bespoke backlinks**: links earned and placed one at a time, vetted domain by domain. No packages, no networks, no PBNs. Vetting passes from $100 per 40 domains; production priced on inquiry.
 
 Want the technical depth behind these services? See [what I can take on in your stack](https://gerriscorp.com/stack/), layer by layer, with the case study for each.
 
@@ -10767,6 +10777,42 @@ Updated November 20, 2026
 
 ---
 
+Source: https://gerriscorp.com/services/git-based-websites/
+Updated: 2026-12-12
+
+# I work in the repository
+
+My own properties are built and maintained in public repositories, and that is the practice I sell. While most agencies hand you a report and a list of tickets for a developer you may not have, I work in the codebase itself—GitHub, Bitbucket, [GitHub Pages](https://gerriscorp.com/guides/github-pages-website/), and static-site generators—and ship the fix as a commit you can read, diff, and roll back.
+
+## What I do in the repo
+- **Repo SEO audits**: the codebase read end to end: templates, build pipeline, feeds, sitemaps, structured data.
+- **Holistic revisions**: whole-site updates landed as single coherent revisions at hundred-file scale, verified live page by page.
+- **Build and repo repair**: broken pipelines, stranded work, and undeployable sites returned to shipping.
+- **Migration into git**: builder sites rebuilt as owned, versioned, static properties.
+
+The generators I work in include Jekyll, Hugo, Eleventy, Astro, Next.js, Nuxt, and Gatsby, and the documentation builders—Docusaurus, MkDocs, VitePress—that so many company sites quietly are. Flat-file systems are the same trade with an editing screen: Grav, Kirby, Statamic, Bludit. When a team edits through a git-based CMS—Decap, Tina, Keystatic, CloudCannon—the work goes in underneath it, because those tools are interfaces over the same commits. The repository may live on GitHub, GitLab, or Bitbucket, and the pipeline that ships it is part of the patient: GitHub Actions, GitLab CI, Bitbucket Pipelines, deploying to Vercel, Netlify, Cloudflare Pages, or GitHub Pages.
+
+## The fleet is the proof
+
+My own fleet is git-built and run end to end this way: my weblog, my show site, my news site, gerris.ai, christopherabraham.com, and this site—built, revised, and shipped as commits, day after day. On December 11, 2026, a single advertising-code removal rebuilt and pushed 682 files on one property in 22 verified batches, and 374 files on a second property. That is the scale a holistic revision runs at when a site lives in a repo: the whole change lands as commits, and every page is checked live afterward.
+
+The same discipline recovers work other people would write off. Unpushed work was recovered from fifteen worktrees into verified bundles before anything was deleted, and a stranded article build was recovered from a bundle and published. Every change is a commit: readable, reversible, and accounted for in the repository's own history. Nothing depends on a builder login, a plugin's good mood, or a developer who has gone quiet.
+
+Owners get sold a JavaScript site, the developer moves on, and the site sits stuck, with nobody left who can change it safely. A repo can always be read, repaired, and shipped again, and that is the work.
+
+**Pricing.** Repo audits start at $750. A repair is quoted flat before it starts, so the price is known before the work is. Revisions and migrations are priced on inquiry, scoped against the repository itself; the older and larger the repository, the more a revision can recover.
+
+## Start a conversation
+
+Scope and fees are settled in conversation, once I understand the problem. Choose the route that fits how your company works.
+
+[Schedule a call](https://calendly.com/chrisabraham/30) [Work with me through Upwork](https://www.upwork.com/freelancers/chrisjabraham)
+
+Updated December 12, 2026
+
+
+---
+
 Source: https://gerriscorp.com/sitemap/
 Updated: 2026-12-12
 
@@ -10805,6 +10851,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [B2B catalog SEO for manufacturers and distributors](https://gerriscorp.com/services/b2b-catalog-seo/): B2B catalog SEO for manufacturers and distributors: product specifications, part discovery, crawlable templates, and quote paths tested on a focused pilot.
 
 ## Search and site performance
+- [I work in the repository](https://gerriscorp.com/services/git-based-websites/): Gerris works where your site actually lives: the repository. Repo SEO audits, holistic revisions, build repair, and migration into git, shipped as commits.
 - [Technical SEO forensics and fixes](https://gerriscorp.com/services/technical-seo/): Chris Abraham diagnoses traffic drops, indexing problems, slow pages, and redirect errors with evidence, then works with your developers until the fixes ship.
 - [SEO engineering for sites built in code](https://gerriscorp.com/services/seo-engineering/): On sites built in code, titles, canonicals, sitemaps, redirects, and schema are code. Chris Abraham writes them, tests each build, and checks the release.
 - [Content the crawler never sees](https://gerriscorp.com/services/crawler-visibility/): Pages that look complete to visitors and empty to Google and AI crawlers: how Chris Abraham finds the cause on Magento, WordPress, and React sites.
@@ -10954,7 +11001,7 @@ Updated: 2026-12-12
 
 # Index
 
-Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 515 headings drawn from 150 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
+Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 515 headings drawn from 151 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
 
 Names of people run surname first, and "See also" leads to neighboring headings. Short definitions live in the [glossary](https://gerriscorp.com/guides/glossary/), and the [site map](https://gerriscorp.com/sitemap/) lists every page by section.
 
@@ -11592,7 +11639,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - Gerris lacustris (water strider), [About](https://gerriscorp.com/about/), **[Colophon](https://gerriscorp.com/colophon/)**
 - Gerris Web Strategies, [Colophon](https://gerriscorp.com/colophon/)
 - Git, [Home](https://gerriscorp.com/), [Fractional Technical Lead](https://gerriscorp.com/services/technical-lead/), [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/), [The SEO Superpower](https://gerriscorp.com/guides/seo-superpower/), [Glossary](https://gerriscorp.com/guides/glossary/), [Several AI Agents, One Repository](https://gerriscorp.com/guides/ai-agents-one-repository/)
-- GitHub, **[README as an AI Source](https://gerriscorp.com/guides/readme-ai-source/)**, [Repository Access](https://gerriscorp.com/guides/repository-access/), [The SEO Superpower](https://gerriscorp.com/guides/seo-superpower/), [Sanity and Vercel](https://gerriscorp.com/case-studies/sanity-vercel/), [Programmatic Indexing](https://gerriscorp.com/case-studies/programmatic-indexing/), [Several AI Agents, One Repository](https://gerriscorp.com/guides/ai-agents-one-repository/)
+- GitHub, **[README as an AI Source](https://gerriscorp.com/guides/readme-ai-source/)**, [Repository Access](https://gerriscorp.com/guides/repository-access/), [The SEO Superpower](https://gerriscorp.com/guides/seo-superpower/), [Sanity and Vercel](https://gerriscorp.com/case-studies/sanity-vercel/), [Programmatic Indexing](https://gerriscorp.com/case-studies/programmatic-indexing/), [Several AI Agents, One Repository](https://gerriscorp.com/guides/ai-agents-one-repository/), [Git-Based Websites](https://gerriscorp.com/services/git-based-websites/)
   - organizations, [Hiring Developers](https://gerriscorp.com/guides/hiring-developers/)
   - repository transfers, [Website Handover Checklist](https://gerriscorp.com/guides/website-handover/)
 
