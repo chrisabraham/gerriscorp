@@ -399,7 +399,8 @@ ORG = {
                       "areaServed": [c for _, _, c in ENGLISH_SPEAKING], "availableLanguage": "English"},
                      {"@type": "ContactPoint", "contactType": "technical support", "email": EMAIL,
                       "telephone": "+1-202-352-5051", "availableLanguage": "English"}],
-    "sameAs": ["https://www.upwork.com/freelancers/chrisjabraham", "https://github.com/chrisabraham/gerriscorp",
+    "sameAs": ["https://gerris.ai/", "https://gerris.io/", "https://christopherabraham.com/",
+               "https://www.upwork.com/freelancers/chrisjabraham", "https://github.com/chrisabraham/gerriscorp",
                "https://share.google/C5KMu0jYTNz8t2Zpn"],  # verified Google Business Profile "Gerris"
     "publishingPrinciples": SITE + "standards/",
 }
@@ -420,7 +421,9 @@ PERSON = {
                       "skills": "Technical SEO, developer specifications, Git, Linux, Cloudflare, migrations, AI search, AI tools and automation"},
     "knowsAbout": KNOWS,
     "email": EMAIL, "telephone": "+1-202-352-5051",
-    "sameAs": ["https://chrisabraham.com/", "https://www.upwork.com/freelancers/chrisjabraham", "https://hillmole.com/", "https://mastodon.social/@chrisa",
+    "sameAs": ["https://chrisabraham.com/", "https://gerris.ai/", "https://gerris.io/", "https://gerriscorp.com/",
+               "https://christopherabraham.com/", "https://chrisabraham.net/", "https://thechrisabrahamshow.com/",
+               "https://objectivedailynews.com/", "https://www.upwork.com/freelancers/chrisjabraham", "https://hillmole.com/", "https://mastodon.social/@chrisa",
                "https://www.youtube.com/@ChrisAbrahamShow", "https://adage.com/author/chris-abraham/1797"],
 }
 WEBSITE = {"@type": "WebSite", "@id": SITE + "#website", "url": SITE, "name": "Gerris Corp",
@@ -733,7 +736,7 @@ def render(p):
 </main>
 <footer class="site-footer">
   <p><a href="mailto:{EMAIL}">{EMAIL}</a>&nbsp;· <a href="tel:{TEL}">{PHONE}</a>&nbsp;· <a href="https://calendly.com/chrisabraham/30">Book a call</a>&nbsp;· <a href="https://www.upwork.com/freelancers/chrisjabraham">Upwork</a>&nbsp;· <a href="https://www.youtube.com/@ChrisAbrahamShow">YouTube</a></p>
-  <p>© {TODAY[:4]} Gerris Corp, Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}standards/">Standards</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a></p>
+  <p>© {TODAY[:4]} Gerris Corp, Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}standards/">Standards</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>&nbsp;· <a href="https://gerris.io/">Gerris.io</a>&nbsp;· <a href="https://christopherabraham.com/">christopherabraham.com</a>&nbsp;· <a href="https://chrisabraham.net/">chrisabraham.net</a>&nbsp;· <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a>&nbsp;· <a href="https://objectivedailynews.com/">Objective Daily News</a></p>
   <p>Licensed <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> except where noted: copy, adapt, and share this work with attribution to Gerris&nbsp;Corp and a&nbsp;link.</p>
   <div class="ml-embedded" data-form="ElPrLi"></div>
 </footer>
@@ -1033,6 +1036,12 @@ Every engagement starts with a prepaid diagnostic. Contact: {EMAIL}, {PHONE}, ht
 
 - [Full text of this site]({SITE}llms-full.txt)
 - [Chris Abraham's personal site](https://chrisabraham.com/)
+- [Gerris AI](https://gerris.ai/): the AI search visibility practice of Gerris Corp.
+- [Gerris.io](https://gerris.io/): repo-native website operations, the git-based-sites practice.
+- [Christopher Abraham](https://christopherabraham.com/): Chris Abraham's SEO consultancy site.
+- [Chris Abraham's weblog](https://chrisabraham.net/)
+- [The Chris Abraham Show](https://thechrisabrahamshow.com/)
+- [Objective Daily News](https://objectivedailynews.com/)
 """
 open("llms.txt", "w", encoding="utf-8").write(llms)
 open("llm.txt", "w", encoding="utf-8").write(llms)
