@@ -120,6 +120,10 @@ FILES += ["guides/ai-agents-on-your-website", "guides/ai-agents-one-repository",
 # first person plural throughout, which the checks below reject, so it cannot
 # join the build until its copy gets a voice pass. It stays live as committed.
 
+# The git-based websites page, December 12, 2026: first rank of Search and site performance.
+FILES += ["services/git-based-websites"]
+SERVICE_GROUPS[1][1].insert(0, "services/git-based-websites/")
+
 MIN_WORDS = {"guide": 700, "service": 450, "case": 250, "page": 250}
 TODAY = datetime.date.today().isoformat()
 os.chdir(os.path.join(os.path.dirname(__file__), ".."))

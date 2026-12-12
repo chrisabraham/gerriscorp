@@ -2927,6 +2927,7 @@
   "GitHub": {
    "kind": "topic",
    "pages": [
+    "services/git-based-websites",
     "guides/readme-ai-source",
     "guides/repository-access",
     "guides/seo-superpower",
@@ -8445,6 +8446,7 @@
   "guides/llms-txt",
   "case-studies/magento-traffic-loss",
   "case-studies/redirect-qa",
-  "case-studies/webflow-migration"
+  "case-studies/webflow-migration",
+  "services/git-based-websites"
  ]
 }
