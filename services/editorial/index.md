@@ -1,10 +1,10 @@
-> I write articles, essays, and pages in your voice with AI, then check every name, date, number, and quote against its source and report what I changed.
+> I write articles, essays, and pages in your voice from your own material, then check every name, date, number, and quote against its source before it goes live.
 >
-> Source: https://gerriscorp.com/services/editorial/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/editorial/ · Updated 2026-12-12 · By Chris Abraham, Gerris Corp
 
 # Fact-checked writing in your voice
 
-AI drafting is fast and cheap. The risk is what it adds: a date that's off by a year, a cause of death nobody reported, a quote smoothed into something the speaker never said, a motive assigned to you that you never stated. I write with AI and then fact-check the draft line by line, the way a magazine checks a feature before it goes to print.
+Drafting is fast. The risk is what a draft adds: a date that's off by a year, a cause of death nobody reported, a quote smoothed into something the speaker never said, a motive assigned to you that you never stated. I write from your material and then fact-check the draft line by line, the way a magazine checks a feature before it goes to print.
 
 ## Who this is for
 
@@ -12,8 +12,8 @@ Founders, experts, and executives who have more to say than time to write it; sh
 
 ## How a piece gets made
 1. **Material first.** A recording, a transcript, an interview, your notes, a thread, your photos. The draft is built from what you gave me, and nothing is invented to fill a gap. Gaps come back to you as questions.
-2. **Voice rules.** Your words, your banned words, your habits, your sense of humor, and the constructions you can't stand, written down once and applied to every draft. AI prose has recognizable tics, and the rules strip them.
-3. **Draft and revision.** I draft with AI, revise by hand, and send it to you to read.
+2. **Voice rules.** Your words, your banned words, your habits, your sense of humor, and the constructions you can't stand, written down once and applied to every draft.
+3. **Draft and revision.** I draft from your material, revise by hand, and send it to you to read.
 4. **The check.** Every claim is traced before publication, described below.
 5. **Publication.** A search-ready title and description, [structured data](https://gerris.ai/guides/schema-markup-for-ai-search/), images with alt text, and links to the pages the piece supports.
 
@@ -23,6 +23,8 @@ Founders, experts, and executives who have more to say than time to write it; sh
 - Quotations, copied exactly and attributed to the person who wrote or said them, including commenters and posters.
 - Metrics, labeled for what they count. Views, upvotes, members, and visitors are four different numbers.
 - Feelings and motives, kept only when you stated them.
+
+A check is only as good as the standard it answers to. Mine is the magazine standard: every factual claim in the piece has a source I can point to, every quotation is exact, and every number is labeled for what it counts. If a claim cannot be traced, it does not ship in your name. That is the whole discipline, and it is why these pieces hold up when a reader, a competitor, or a search engine goes looking for the weak spot.
 
 With the finished piece you get a short list of what the check changed, why, and the source for each change. Anything I can't confirm is cut or flagged for your decision.
 
@@ -40,4 +42,4 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 [Schedule a call](https://calendly.com/chrisabraham/30) [Work with me through Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
-Updated October 26, 2026
+Updated December 12, 2026

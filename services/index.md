@@ -1,6 +1,6 @@
 > Every Gerris service: fractional technical lead, developer specs, AI automation, project rescue, technical SEO, site speed, migrations, AI search, and more.
 >
-> Source: https://gerriscorp.com/services/ · Updated 2026-11-16 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/ · Updated 2026-12-12 · By Chris Abraham, Gerris Corp
 
 # Services
 
@@ -13,7 +13,7 @@ I'm the person you call when the technical side of your web presence needs someo
 - **Umbraco and Next.js development**: sites designed, built, and rebuilt on Umbraco and Next.js, shipped with SEO and structured data in place from day one.
 - [Developer specs and implementation QA](https://gerriscorp.com/services/developers/): a diagnosis turned into a prioritized spec with evidence and acceptance criteria, then verification that the fix actually shipped.
 - [Agency partner and white-label support](https://gerriscorp.com/services/agency-partner/): technical SEO, AI search, and developer coordination inside your agency's client relationships.
-- [AI agents and automation, built safely](https://gerriscorp.com/services/ai-automation/): small AI tools built with OpenAI Codex and Claude Code, with human confirmation on every action, tests, and encrypted backups.
+- [AI agents and automation, built safely](https://gerriscorp.com/services/ai-automation/): small AI tools built under my direction, with human confirmation on every action, tests, and encrypted backups.
 - [Project rescue, takeovers, and legacy migrations](https://gerriscorp.com/services/rescue/): stalled or inherited projects inventoried, stabilized, and moved off dead software.
 - [Data cleanup and AI-output audits](https://gerriscorp.com/services/data-cleanup/): contact lists, CRMs, and AI-generated spreadsheets verified, deduplicated, and rebuilt.
 - [Analytics and measurement](https://gerriscorp.com/services/analytics/): GA4 and Search Console you can trust, and an honest reading of what the numbers prove.
@@ -37,7 +37,7 @@ I'm the person you call when the technical side of your web presence needs someo
 - [AI search visibility](https://gerriscorp.com/services/ai-search/): SEO, AEO, and GEO, so ChatGPT, Claude, Gemini, Perplexity, and Google's AI features represent you accurately.
 - [AI visibility audit and measurement](https://gerriscorp.com/services/ai-visibility/): whether AI answers name you, the sources they rely on corrected, and the result measured monthly.
 - [Agent readiness review](https://gerriscorp.com/services/agent-readiness/): AI agents run through your key tasks, and the firewall rules, forms, and markup that stop them get fixed.
-- [Fact-checked writing in your voice](https://gerriscorp.com/services/editorial/): articles and pages written with AI from your own material, then checked claim by claim before they go live.
+- [Fact-checked writing in your voice](https://gerriscorp.com/services/editorial/): articles and pages written from your own material, then checked claim by claim before they go live.
 - [Site indexes and glossaries](https://gerriscorp.com/services/site-index-and-glossary/): a hand-built A to Z index and a plain-language glossary for content-heavy websites.
 - [Podcast websites, built and run for you](https://gerriscorp.com/services/podcast-sites/): a page and transcript for every episode, generated from your feed and updated every morning.
 - [Ongoing SEO and website support](https://gerriscorp.com/services/ongoing-support/): an agreed amount of experienced help each month.
@@ -45,7 +45,7 @@ I'm the person you call when the technical side of your web presence needs someo
 ## Local, reputation, and email
 - [Multi-location and connected businesses](https://gerriscorp.com/services/multi-location/): entity structure, location pages, and sister brands kept distinct.
 - [Reputation and perception management](https://gerriscorp.com/services/reputation/): for founders, executives, and families who need privacy and an accurate public record.
-- [Google Business Profile hard cases](https://gerriscorp.com/services/google-business-profile/): suspensions and verification loops, starting with a written diagnostic.
+- [Google Business Profile hard cases](https://gerriscorp.com/services/google-business-profile/): my specialty is recovering difficult-to-recover profiles and getting difficult-to-list businesses listed: suspensions, rejected appeals, hijacked or merged listings, duplicates, and verification loops, starting with a written diagnostic.
 - [Products with published prices](https://gerriscorp.com/products/): the fixed scope shelf, AI answer reports, data readouts, a local visibility report, and reinstatement tiers.
 - [Email authentication and DNS](https://gerriscorp.com/services/email-and-dns/): SPF, DKIM, DMARC, deliverability, and domain consolidation.
 - [Domain portfolio audit](https://gerriscorp.com/services/domain-portfolio/): every domain in a company-owned account, locked, renewing, and on one register.
@@ -56,7 +56,7 @@ Want the technical depth behind these services? See [what I can take on in your 
 
 Current work: WordPress with Yoast or Rank Math, Elementor, and WooCommerce; Shopify and Liquid; Magento 2 and Hyvä; Umbraco; Drupal and Joomla; Squarespace, Wix, Webflow, and Framer; HubSpot; Duda; and headless and custom builds on React, Next.js, Vue, Create React App, Alpine.js, Sanity, Vercel, and Netlify.
 
-Site rescue and migration: if your site is stranded on an old platform or a host you want to leave, I can spider it and replicate it on GitHub Pages or a modern stack, usually in hours, not weeks, with AI assistance on the heavy lifting. That is how I moved Hill Mole, my own novel's site, off legacy hosting and onto GitHub Pages. I work in Git and GitHub, on Linux servers I administer myself (root on DigitalOcean droplets; everything I own runs Linux), with OpenAI Codex and Claude Code as my main coding assistants.
+Site rescue and migration: if your site is stranded on an old platform or a host you want to leave, I can spider it and replicate it on GitHub Pages or a modern stack, usually in hours, not weeks. That is how I moved Hill Mole, my own novel's site, off legacy hosting and onto GitHub Pages. I work in Git and GitHub, on Linux servers I administer myself (root on DigitalOcean droplets; everything I own runs Linux).
 
 Around the platforms: Cloudflare, GitHub Pages, and DigitalOcean; Google Search Console, Bing Webmaster Tools, GA4, and Google Tag Manager; Screaming Frog, Semrush, PageSpeed Insights, and the Rich Results Test; and Basecamp and Todoist to run the work.
 
@@ -66,4 +66,4 @@ A **diagnostic** answers a defined question with evidence and a recommended next
 
 Not sure which fits? [Tell me what's going on](https://gerriscorp.com/contact/) and I'll say where I'd start.
 
-Updated November 16, 2026
+Updated December 12, 2026
