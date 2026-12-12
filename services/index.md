@@ -21,7 +21,7 @@ I'm the person you call when the technical side of your web presence needs someo
 - [Strategic advisory and second opinions](https://gerriscorp.com/services/advisory/): advice for founders and executives on AI, search, reputation, and technology decisions.
 
 ## Search and site performance
-- [Repo-based website services](https://gerriscorp.com/services/git-based-websites/): SEO audits, [holistic revisions](https://gerris.io/services/), build repair, and migration into git, shipped as commits you can read, diff, and roll back.
+- [Repo-based website services](https://gerriscorp.com/services/git-based-websites/): SEO audits, holistic revisions, build repair, and migration into git, shipped as commits you can read, diff, and roll back.
 - [Internal linking strategy](https://gerriscorp.com/services/internal-linking/): connect services, articles, products, and case studies with contextual links and a practical implementation map.
 - [Technical SEO forensics](https://gerriscorp.com/services/technical-seo/): traffic drops and indexing problems diagnosed with evidence and fixed with your developers.
 - [SEO engineering for Next.js, React, and headless sites](https://gerriscorp.com/services/seo-engineering/): titles, canonicals, sitemaps, redirects, and schema written as code, tested on every build, and checked on a preview before merge.
