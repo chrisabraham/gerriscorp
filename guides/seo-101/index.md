@@ -97,6 +97,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [When two problems hit at once, keep them on separate tracks](https://gerriscorp.com/guides/two-problems-at-once/) covers the neighboring ground.
+
 ## References
 - [Google Search Central: SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
 - [Google Search Central: In-depth guide to how Google Search works](https://developers.google.com/search/docs/fundamentals/how-search-works)

@@ -54,6 +54,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [How to vet an influencer or creator before your brand pays them](https://gerriscorp.com/guides/vet-an-influencer/) covers the neighboring ground.
+
 ## References
 - [Schema.org: PodcastEpisode](https://schema.org/PodcastEpisode)
 - [Google Search Central: Image SEO best practices](https://developers.google.com/search/docs/appearance/google-images)

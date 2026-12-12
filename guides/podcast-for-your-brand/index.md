@@ -60,6 +60,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [Build a website incident timeline before changing code](https://gerriscorp.com/guides/website-incident-timeline/) covers the neighboring ground.
+
 ## References
 - [Spotify for Creators](https://creators.spotify.com/)
 - [Adobe Podcast: Enhance Speech](https://podcast.adobe.com/enhance)

@@ -97,6 +97,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [How to fact check a confident AI answer about SEO before you act on it](https://gerriscorp.com/guides/fact-check-ai-seo/) covers the neighboring ground.
+
 ## References
 - [Lynx project home](https://lynx.invisible-island.net/)
 - [Debian package: lynx](https://packages.debian.org/stable/lynx)

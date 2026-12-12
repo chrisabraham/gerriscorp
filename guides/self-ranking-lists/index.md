@@ -51,6 +51,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [Where Teams Get Stuck in AI Search: The Folklore Tier](https://gerriscorp.com/guides/stuck-in-the-folklore/) covers the neighboring ground.
+
 ## References
 - [Lily Ray: Prediction, the next massive Google update is around the corner](https://lilyraynyc.substack.com/p/prediction-the-next-massive-google)
 - [Google Search Central: Spam policies for Google web search](https://developers.google.com/search/docs/essentials/spam-policies)

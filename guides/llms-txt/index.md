@@ -54,6 +54,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [Lynx for website QA: text browser checks before every launch](https://gerriscorp.com/guides/lynx-qa/) covers the neighboring ground.
+
 ## References
 - [The llms.txt proposal](https://llmstxt.org/)
 - [Google Search Central: Control how your content is used for generative AI at Google](https://developers.google.com/search/docs/fundamentals/gen-ai-controls)

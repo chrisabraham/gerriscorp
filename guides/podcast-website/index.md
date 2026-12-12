@@ -67,6 +67,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [Website restore drills](https://gerriscorp.com/guides/restore-drills/) covers the neighboring ground.
+
 ## References
 - [OpenAI: Codex for code generation](https://developers.openai.com/api/docs/guides/code-generation)
 - [GitHub Docs: GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)

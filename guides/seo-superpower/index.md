@@ -53,6 +53,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [How to transcribe recordings privately on your own Linux machine](https://gerriscorp.com/guides/private-transcription-linux/) covers the neighboring ground.
+
 ## References
 - [OpenAI: Codex for code generation](https://developers.openai.com/api/docs/guides/code-generation)
 - [The White House: Fact Sheet: President Donald J. Trump Inaugurates The Era of Super Intelligence (September 29, 2026)](https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/)
