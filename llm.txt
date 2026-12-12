@@ -24,6 +24,7 @@ Every engagement starts with a prepaid diagnostic. Contact: chris@gerriscorp.com
 
 ## Search and site performance
 
+- [I work in the repository](https://gerriscorp.com/services/git-based-websites/index.md): Gerris works where your site actually lives: the repository. Repo SEO audits, holistic revisions, build repair, and migration into git, shipped as commits.
 - [Technical SEO forensics and fixes](https://gerriscorp.com/services/technical-seo/index.md): Chris Abraham diagnoses traffic drops, indexing problems, slow pages, and redirect errors with evidence, then works with your developers until the fixes ship.
 - [SEO engineering for sites built in code](https://gerriscorp.com/services/seo-engineering/index.md): On sites built in code, titles, canonicals, sitemaps, redirects, and schema are code. Chris Abraham writes them, tests each build, and checks the release.
 - [Content the crawler never sees](https://gerriscorp.com/services/crawler-visibility/index.md): Pages that look complete to visitors and empty to Google and AI crawlers: how Chris Abraham finds the cause on Magento, WordPress, and React sites.

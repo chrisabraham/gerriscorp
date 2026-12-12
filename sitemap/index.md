@@ -37,6 +37,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [B2B catalog SEO for manufacturers and distributors](https://gerriscorp.com/services/b2b-catalog-seo/): B2B catalog SEO for manufacturers and distributors: product specifications, part discovery, crawlable templates, and quote paths tested on a focused pilot.
 
 ## Search and site performance
+- [I work in the repository](https://gerriscorp.com/services/git-based-websites/): Gerris works where your site actually lives: the repository. Repo SEO audits, holistic revisions, build repair, and migration into git, shipped as commits.
 - [Technical SEO forensics and fixes](https://gerriscorp.com/services/technical-seo/): Chris Abraham diagnoses traffic drops, indexing problems, slow pages, and redirect errors with evidence, then works with your developers until the fixes ship.
 - [SEO engineering for sites built in code](https://gerriscorp.com/services/seo-engineering/): On sites built in code, titles, canonicals, sitemaps, redirects, and schema are code. Chris Abraham writes them, tests each build, and checks the release.
 - [Content the crawler never sees](https://gerriscorp.com/services/crawler-visibility/): Pages that look complete to visitors and empty to Google and AI crawlers: how Chris Abraham finds the cause on Magento, WordPress, and React sites.
