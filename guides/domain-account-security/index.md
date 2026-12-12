@@ -60,6 +60,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [Podcasting as an investment in being found by AI search](https://gerriscorp.com/guides/podcast-investment/) covers the neighboring ground.
+
 ## References
 - [ICANN: EPP status codes, what do they mean](https://www.icann.org/resources/pages/epp-status-codes-2014-06-16-en)
 - [CISA: Emergency Directive 19-01, Mitigate DNS infrastructure tampering (Jan 22, 2019)](https://www.cisa.gov/news-events/directives/ed-19-01-mitigate-dns-infrastructure-tampering)

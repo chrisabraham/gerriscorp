@@ -51,6 +51,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [A Real Business Website for the Price of a Domain Name](https://gerriscorp.com/guides/github-pages-website/) covers the neighboring ground.
+
 ## References
 - [Wikipedia: Roy Amara (Amara's law)](https://en.wikipedia.org/wiki/Roy_Amara)
 - [Wikipedia: Gartner hype cycle](https://en.wikipedia.org/wiki/Gartner_hype_cycle)

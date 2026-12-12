@@ -52,6 +52,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [The European Accessibility Act for US companies](https://gerriscorp.com/guides/european-accessibility-act/) covers the neighboring ground.
+
 ## References
 - [SEC: SEC charges two investment advisers with making false and misleading statements about their use of artificial intelligence (March 18, 2024)](https://www.sec.gov/newsroom/press-releases/2024-36)
 - [FTC: FTC announces crackdown on deceptive AI claims and schemes (September 25, 2024)](https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes)

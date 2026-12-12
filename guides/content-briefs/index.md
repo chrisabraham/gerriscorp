@@ -54,6 +54,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [What Cloudflare's cache leaves exposed on a WordPress site](https://gerriscorp.com/guides/wordpress-behind-cloudflare/) covers the neighboring ground.
+
 ## References
 - [Google Search Central: Creating helpful, reliable, people first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 - [Google Search Central: Guidance on using generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)

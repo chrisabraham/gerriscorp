@@ -62,6 +62,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [How to freeze an old website as static HTML without losing a single link](https://gerriscorp.com/guides/freeze-old-website/) covers the neighboring ground.
+
 ## References
 - [Stack Overflow: 2025 Developer Survey, AI](https://survey.stackoverflow.co/2025/ai)
 - [GitHub Docs: About organizations](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations)

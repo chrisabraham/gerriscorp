@@ -90,6 +90,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [Hype or real shift? Eight tests for judging a new technology wave](https://gerriscorp.com/guides/hype-or-shift/) covers the neighboring ground.
+
 ## References
 - [Search Engine Roundtable](https://www.seroundtable.com/google-business-profiles-new-performance-reports-42367.html)
 - [Chris Abraham](https://chrisabraham.net/2026/10/google-rebuilds-the-scoreboard.html)

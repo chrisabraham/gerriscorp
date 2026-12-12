@@ -51,6 +51,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [hreflang for English-language sites serving the US, UK, Canada, and Australia](https://gerriscorp.com/guides/hreflang/) covers the neighboring ground.
+
 ## References
 - [Google Search Central: Influencing your title links in search results](https://developers.google.com/search/docs/appearance/title-link)
 - [Zyppy: Google rewrites 61% of page title tags, a study of 80,959 titles from early 2022](https://zyppy.com/seo/google-title-rewrites/)

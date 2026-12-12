@@ -36,6 +36,10 @@ This guide shows you how to do it yourself. If you'd rather hand it to someone w
 
 If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
 
+## Suggested next
+
+Where to go from here: [A website handover needs more than a zip file and a password](https://gerriscorp.com/guides/website-handover/) covers the neighboring ground.
+
 ## References
 - [Google Search Central](https://developers.google.com/search/docs/essentials/spam-policies)
 
