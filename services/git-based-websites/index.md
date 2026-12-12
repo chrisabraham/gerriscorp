@@ -4,11 +4,11 @@
 
 # I work in the repository
 
-My own properties are built and maintained in public repositories, and that is the practice I sell. While most agencies hand you a report and a list of tickets for a developer you may not have, I work in the codebase itself—GitHub, Bitbucket, [GitHub Pages](https://gerriscorp.com/guides/github-pages-website/), and static-site generators—and ship [the fix as a commit you can read, diff, and roll back](https://gerris.io/process/).
+My own properties are built and maintained in public repositories, and that is the practice I sell. While most agencies hand you a report and a list of tickets for a developer you may not have, I work in the codebase itself—GitHub, Bitbucket, [GitHub Pages](https://gerriscorp.com/guides/github-pages-website/), and static-site generators—and ship the fix as a commit you can read, diff, and roll back.
 
 ## What I do in the repo
 - **Repo SEO audits**: the codebase read end to end: templates, build pipeline, feeds, sitemaps, structured data.
-- **Holistic revisions**: whole-site updates landed as [single coherent revisions](https://gerris.io/services/) at hundred-file scale, verified live page by page.
+- **Holistic revisions**: whole-site updates landed as single coherent revisions at hundred-file scale, verified live page by page.
 - **Build and repo repair**: broken pipelines, stranded work, and undeployable sites returned to shipping.
 - **Migration into git**: builder sites rebuilt as owned, versioned, static properties.
 
@@ -29,5 +29,9 @@ Owners get sold a JavaScript site, the developer moves on, and the site sits stu
 Scope and fees are settled in conversation, once I understand the problem. Choose the route that fits how your company works.
 
 [Schedule a call](https://calendly.com/chrisabraham/30) [Work with me through Upwork](https://www.upwork.com/freelancers/chrisjabraham)
+
+## Suggested next
+
+Where to go from here: [Analytics and measurement you can trust](https://gerriscorp.com/services/analytics/) covers the neighboring ground.
 
 Updated December 12, 2026

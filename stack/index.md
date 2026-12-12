@@ -90,4 +90,8 @@ I've worked under HIPAA and nondisclosure agreements on a healthcare site, and I
 
 For the person behind all this, see [About](https://gerriscorp.com/about/), and for the full career record, my [CV on chrisabraham.com](https://chrisabraham.com/cv). To put any of it to work, [tell me where your problem lives](https://gerriscorp.com/contact/).
 
+## Suggested next
+
+Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
+
 Updated December 9, 2026

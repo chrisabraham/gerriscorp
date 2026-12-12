@@ -40,4 +40,8 @@ Email [chris@gerriscorp.com](mailto:chris@gerriscorp.com) with the page address 
 
 My background is on the [About page](https://gerriscorp.com/about/), how engagements run is on [Work With Me](https://gerriscorp.com/work-with-me/), and you can reach me through the [contact page](https://gerriscorp.com/contact/).
 
+## Suggested next
+
+Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
+
 Updated October 15, 2026

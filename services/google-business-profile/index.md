@@ -54,4 +54,8 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 [Schedule a call](https://calendly.com/chrisabraham/30) [Work with me through Upwork](https://www.upwork.com/freelancers/chrisjabraham)
 
+## Suggested next
+
+Where to go from here: [AI workflow testing and acceptance reviews](https://gerriscorp.com/services/ai-workflow-testing/) covers the neighboring ground.
+
 Updated October 26, 2026

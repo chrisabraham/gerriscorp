@@ -200,4 +200,8 @@ Most of these words describe the campaigns that built my reputation before searc
 
 As an Amazon Associate I earn from qualifying purchases.
 
+## Suggested next
+
+Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
+
 Updated November 20, 2026
