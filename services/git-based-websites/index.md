@@ -4,11 +4,11 @@
 
 # I work in the repository
 
-My own properties are built and maintained in public repositories, and that is the practice I sell. While most agencies hand you a report and a list of tickets for a developer you may not have, I work in the codebase itself—GitHub, Bitbucket, [GitHub Pages](https://gerriscorp.com/guides/github-pages-website/), and static-site generators—and ship the fix as a commit you can read, diff, and roll back.
+My own properties are built and maintained in public repositories, and that is the practice I sell. While most agencies hand you a report and a list of tickets for a developer you may not have, I work in the codebase itself—GitHub, Bitbucket, [GitHub Pages](https://gerriscorp.com/guides/github-pages-website/), and static-site generators—and ship [the fix as a commit you can read, diff, and roll back](https://gerris.io/process/).
 
 ## What I do in the repo
 - **Repo SEO audits**: the codebase read end to end: templates, build pipeline, feeds, sitemaps, structured data.
-- **Holistic revisions**: whole-site updates landed as single coherent revisions at hundred-file scale, verified live page by page.
+- **Holistic revisions**: whole-site updates landed as [single coherent revisions](https://gerris.io/services/) at hundred-file scale, verified live page by page.
 - **Build and repo repair**: broken pipelines, stranded work, and undeployable sites returned to shipping.
 - **Migration into git**: builder sites rebuilt as owned, versioned, static properties.
 
