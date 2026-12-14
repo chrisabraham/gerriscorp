@@ -12,7 +12,7 @@ My own properties are built and maintained in public repositories, and that is t
 - **Build and repo repair**: broken pipelines, stranded work, and undeployable sites returned to shipping.
 - **Migration into git**: builder sites rebuilt as owned, versioned, static properties.
 
-The generators I work in include Jekyll, Hugo, Eleventy, Astro, Next.js, Nuxt, and Gatsby, and the documentation builders—Docusaurus, MkDocs, VitePress—that so many company sites quietly are. Flat-file systems are the same trade with an editing screen: Grav, Kirby, Statamic, Bludit. When a team edits through a git-based CMS—Decap, Tina, Keystatic, CloudCannon—the work goes in underneath it, because those tools are interfaces over the same commits. The repository may live on GitHub, GitLab, or Bitbucket, and the pipeline that ships it is part of the patient: GitHub Actions, GitLab CI, Bitbucket Pipelines, deploying to Vercel, Netlify, Cloudflare Pages, or GitHub Pages.
+The generators I work in include Jekyll, Hugo, Eleventy, Astro, Next.js, Nuxt, and Gatsby, and the documentation builders—Docusaurus, MkDocs, VitePress—that so many company sites quietly are. Flat-file systems are the same trade with an editing screen: Grav, Kirby, Statamic, Bludit. When a team edits through a git-based CMS—Decap, Tina, Keystatic, CloudCannon—the work goes in underneath it, because those tools are interfaces over the same commits. The repository may live on GitHub, GitLab, or Bitbucket, and the pipeline that ships it is part of the work: GitHub Actions, GitLab CI, Bitbucket Pipelines, deploying to Vercel, Netlify, Cloudflare Pages, or GitHub Pages.
 
 ## The fleet is the proof
 
