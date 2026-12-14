@@ -35,7 +35,7 @@ Diagnosis delivered and the test scoped; implementation sits with the client's c
 
 ## Suggested next
 
-Where to go from here: [Clinical practice: WordPress to Netlify, with search intact](https://gerriscorp.com/case-studies/netlify-migration/) covers the neighboring ground.
+Where to go from here: [Label printer manufacturer: a redirect plan checked rule by rule after implementation](https://gerriscorp.com/case-studies/redirect-qa/) covers the neighboring ground.
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 

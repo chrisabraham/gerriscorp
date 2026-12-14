@@ -33,6 +33,7 @@ Each case describes the problem, my role, what I did, who else did what, how the
 - [Two B2B companies on Umbraco](https://gerriscorp.com/case-studies/umbraco-operations/). 54 landing pages, steady publishing, and cache and template fixes.
 - [AI company: search visibility for recruiting engineers](https://gerriscorp.com/case-studies/ai-recruiting/). How AI answers represent an employer.
 - [A founder's public record: tracing AI errors to their sources](https://gerriscorp.com/case-studies/founder-record/). A wrong founding year, an invented rename, and a doubted award the archive proved.
+- [The founding method: Rosslyn, 2004](https://gerriscorp.com/case-studies/super-size-me-founding-method/). The Super Size Me counter campaign at New Media Strategies, where paid placement routed to third party content was first assembled.
 
 ## Data
 - [Contact data: three cleanups and an AI audit](https://gerriscorp.com/case-studies/data-cleanup/). 88,900 contacts, two merged exports, and a tracker that invented its data.

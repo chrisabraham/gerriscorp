@@ -31,7 +31,7 @@ Recovery checks under way, with possible next steps including redirects, merchan
 
 ## Suggested next
 
-Where to go from here: [Therapy practice: a suspended Google Business Profile reinstated](https://gerriscorp.com/case-studies/gbp-reinstatement/) covers the neighboring ground.
+Where to go from here: [Consumer brand: taking over a stalled React application](https://gerriscorp.com/case-studies/app-takeover/) covers the neighboring ground.
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
