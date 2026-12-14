@@ -67,7 +67,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Your Google business reports are getting a new scoreboard](https://gerriscorp.com/guides/google-business-profile-reports/) covers the neighboring ground.
+Where to go from here: [Programmatic SEO: what it is, where it works, and why Google ignores it](https://gerriscorp.com/guides/programmatic-seo/) covers the neighboring ground.
 
 ## References
 - [EUR-Lex: Directive (EU) 2019/882 on the accessibility requirements for products and services](https://eur-lex.europa.eu/eli/dir/2019/882/oj)

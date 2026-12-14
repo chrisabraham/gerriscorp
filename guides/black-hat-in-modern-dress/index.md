@@ -38,7 +38,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [A website handover needs more than a zip file and a password](https://gerriscorp.com/guides/website-handover/) covers the neighboring ground.
+Where to go from here: [B2B catalog SEO: help the right buyer choose the right part](https://gerriscorp.com/guides/b2b-catalog-seo/) covers the neighboring ground.
 
 ## References
 - [Google Search Central](https://developers.google.com/search/docs/essentials/spam-policies)

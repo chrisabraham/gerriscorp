@@ -74,7 +74,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Wikipedia and Wikidata for companies: what a company can and cannot do](https://gerriscorp.com/guides/wikipedia-and-wikidata-for-companies/) covers the neighboring ground.
+Where to go from here: [Brand mentions in AI answers and why they matter most](https://gerriscorp.com/guides/brand-mentions-in-ai-answers/) covers the neighboring ground.
 
 ## References
 - [Google Search Central: Site moves](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)

@@ -51,7 +51,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to hire and manage developers when you can't read code yourself](https://gerriscorp.com/guides/hiring-developers/) covers the neighboring ground.
+Where to go from here: [Hype or real shift? Eight tests for judging a new technology wave](https://gerriscorp.com/guides/hype-or-shift/) covers the neighboring ground.
 
 ## References
 - [Podcast Index](https://podcastindex.org/)

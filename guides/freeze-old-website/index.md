@@ -98,7 +98,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Programmatic SEO: what it is, where it works, and why Google ignores it](https://gerriscorp.com/guides/programmatic-seo/) covers the neighboring ground.
+Where to go from here: [Why reputation management only works when the behavior changes](https://gerriscorp.com/guides/reputation-management-requires-change/) covers the neighboring ground.
 
 ## References
 - [Drupal.org: Drupal 7 end of life](https://www.drupal.org/about/drupal-7/d7eol/partners)
