@@ -24,7 +24,7 @@ The migration audit work is complete and the measurements above are the audit's 
 
 ## Suggested next
 
-Where to go from here: [React event platform: 2,000 pages Google couldn't reach](https://gerriscorp.com/case-studies/react-event-platform/) covers the neighboring ground.
+Where to go from here: [Magento store: a traffic loss diagnosed as dilution, not damage](https://gerriscorp.com/case-studies/magento-traffic-loss/) covers the neighboring ground.
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 

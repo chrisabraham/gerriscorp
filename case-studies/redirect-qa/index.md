@@ -28,7 +28,7 @@ The full QA report went to the client on November 8, 2026: a 66-page PDF, a Word
 
 ## Suggested next
 
-Where to go from here: [WordPress media site: a consent banner hiding every article](https://gerriscorp.com/case-studies/consent-blocking/) covers the neighboring ground.
+Where to go from here: [The Founding Method: Rosslyn, 2004](https://gerriscorp.com/case-studies/super-size-me-founding-method/) covers the neighboring ground.
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
