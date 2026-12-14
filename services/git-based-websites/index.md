@@ -32,6 +32,6 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 ## Suggested next
 
-Where to go from here: [Analytics and measurement you can trust](https://gerriscorp.com/services/analytics/) covers the neighboring ground.
+Where to go from here: [Strategic advisory and briefings](https://gerriscorp.com/services/advisory/) covers the neighboring ground.
 
 Updated December 12, 2026

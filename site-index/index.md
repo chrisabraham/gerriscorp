@@ -1,10 +1,10 @@
 > An A to Z index of gerriscorp.com: the people, companies, tools, standards, and technical problems the pages cover, with links to every page on each one.
 >
-> Source: https://gerriscorp.com/site-index/ · Updated 2026-12-12 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/site-index/ · Updated 2026-12-14 · By Chris Abraham, Gerris Corp
 
 # Index
 
-Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 515 headings drawn from 151 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
+Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 518 headings drawn from 152 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
 
 Names of people run surname first, and "See also" leads to neighboring headings. Short definitions live in the [glossary](https://gerriscorp.com/guides/glossary/), and the [site map](https://gerriscorp.com/sitemap/) lists every page by section.
 
@@ -945,6 +945,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - National Geographic, [Colophon](https://gerriscorp.com/colophon/)
 - Netlify, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [Site Speed and CDN](https://gerriscorp.com/services/site-speed/), [Migrations](https://gerriscorp.com/services/migrations/), [Repository Access](https://gerriscorp.com/guides/repository-access/), **[Netlify Migration](https://gerriscorp.com/case-studies/netlify-migration/)**
 - New Media Strategies, [Reputation](https://gerriscorp.com/services/reputation/), [About](https://gerriscorp.com/about/)
+- new media strategies, [Founding Method](https://gerriscorp.com/case-studies/super-size-me-founding-method/)
 - New York Times, The, [About](https://gerriscorp.com/about/)
 - Next.js, [Services](https://gerriscorp.com/services/), [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [Hydration Errors](https://gerriscorp.com/guides/hydration-errors/), **[Next.js SEO Checklist](https://gerriscorp.com/guides/nextjs-seo/)**, [Migration Tools](https://gerriscorp.com/guides/migration-tools/), [Netlify Migration](https://gerriscorp.com/case-studies/netlify-migration/)
   - 308 and 307 redirects, [Next.js SEO Checklist](https://gerriscorp.com/guides/nextjs-seo/), [Migration Tools](https://gerriscorp.com/guides/migration-tools/)
@@ -1009,6 +1010,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - paid diagnostics, [Home](https://gerriscorp.com/), [Services](https://gerriscorp.com/services/), [Fractional Technical Lead](https://gerriscorp.com/services/technical-lead/), [Project Rescue](https://gerriscorp.com/services/rescue/), [Multi-Location](https://gerriscorp.com/services/multi-location/), [Reputation](https://gerriscorp.com/services/reputation/), [Google Business Profile](https://gerriscorp.com/services/google-business-profile/), [Work With Me](https://gerriscorp.com/work-with-me/), [FAQ](https://gerriscorp.com/faq/), [Contact](https://gerriscorp.com/contact/)
 - parameter URLs, [Programmatic Indexing](https://gerriscorp.com/case-studies/programmatic-indexing/)
 - parked domains, [Email and DNS](https://gerriscorp.com/services/email-and-dns/), [Email Authentication](https://gerriscorp.com/guides/email-authentication/)
+- perception management, [Founding Method](https://gerriscorp.com/case-studies/super-size-me-founding-method/)
 - Perplexity, [Services](https://gerriscorp.com/services/), [Analytics](https://gerriscorp.com/services/analytics/), [Advisory](https://gerriscorp.com/services/advisory/), [Content the Crawler Never Sees](https://gerriscorp.com/services/crawler-visibility/), [AI Search](https://gerriscorp.com/services/ai-search/), [AI Assistants](https://gerriscorp.com/guides/ai-assistants/)
 - PerplexityBot, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [AI Search](https://gerriscorp.com/services/ai-search/), [AI Assistants](https://gerriscorp.com/guides/ai-assistants/)
 - Perplexity-User, [AI Assistants](https://gerriscorp.com/guides/ai-assistants/)
@@ -1357,6 +1359,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - subdomains for marketing mail, [Email Blocklist Recovery](https://gerriscorp.com/guides/email-blocklist-recovery/), [Email Deliverability](https://gerriscorp.com/guides/email-deliverability/)
 - Sun SPARCstation and Solaris, [In Your Stack](https://gerriscorp.com/stack/)
 - Super Intelligence executive order (2026), [The SEO Superpower](https://gerriscorp.com/guides/seo-superpower/)
+- super size me, [Founding Method](https://gerriscorp.com/case-studies/super-size-me-founding-method/)
 - suppressHydrationWarning, [Hydration Errors](https://gerriscorp.com/guides/hydration-errors/)
 - SURBL, [Email Blocklist Recovery](https://gerriscorp.com/guides/email-blocklist-recovery/)
 - SvelteKit, [JavaScript SEO](https://gerriscorp.com/guides/javascript-seo/)
@@ -1546,4 +1549,4 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated December 12, 2026
+Updated December 14, 2026

@@ -64,7 +64,7 @@ FILES = ["index",
          "case-studies/shopify-migration", "case-studies/app-takeover", "case-studies/programmatic-indexing",
          "case-studies/indexing-recovery", "case-studies/multi-location-entity", "case-studies/seasonal-retailer",
          "case-studies/gbp-reinstatement", "case-studies/umbraco-operations", "case-studies/ai-recruiting",
-         "case-studies/data-cleanup", "case-studies/founder-record", "case-studies/four-site-speed-pass", "case-studies/built-with-claude-code",
+         "case-studies/data-cleanup", "case-studies/founder-record", "case-studies/four-site-speed-pass", "case-studies/built-with-claude-code", "case-studies/super-size-me-founding-method",
          "case-studies/magento-traffic-loss", "case-studies/redirect-qa", "case-studies/webflow-migration",
          "about", "stack", "work-with-me", "faq", "standards", "colophon", "contact", "privacy"]
 SERVICE_GROUPS = [

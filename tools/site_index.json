@@ -8297,6 +8297,33 @@
    "subs": {},
    "see": [],
    "main": []
+  },
+  "super size me": {
+   "kind": "topic",
+   "pages": [
+    "case-studies/super-size-me-founding-method"
+   ],
+   "subs": {},
+   "see": [],
+   "main": []
+  },
+  "perception management": {
+   "kind": "topic",
+   "pages": [
+    "case-studies/super-size-me-founding-method"
+   ],
+   "subs": {},
+   "see": [],
+   "main": []
+  },
+  "new media strategies": {
+   "kind": "topic",
+   "pages": [
+    "case-studies/super-size-me-founding-method"
+   ],
+   "subs": {},
+   "see": [],
+   "main": []
   }
  },
  "reviewed": [
@@ -8447,6 +8474,7 @@
   "case-studies/magento-traffic-loss",
   "case-studies/redirect-qa",
   "case-studies/webflow-migration",
-  "services/git-based-websites"
+  "services/git-based-websites",
+  "case-studies/super-size-me-founding-method"
  ]
 }

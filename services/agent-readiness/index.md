@@ -50,6 +50,6 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 ## Suggested next
 
-Where to go from here: [Fractional technical lead](https://gerriscorp.com/services/technical-lead/) covers the neighboring ground.
+Where to go from here: [Developer specs and implementation QA](https://gerriscorp.com/services/developers/) covers the neighboring ground.
 
 Updated October 28, 2026

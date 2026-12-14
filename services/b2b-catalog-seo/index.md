@@ -52,6 +52,6 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 ## Suggested next
 
-Where to go from here: [Strategic advisory and briefings](https://gerriscorp.com/services/advisory/) covers the neighboring ground.
+Where to go from here: [Technical SEO forensics and fixes](https://gerriscorp.com/services/technical-seo/) covers the neighboring ground.
 
 Updated October 20, 2026

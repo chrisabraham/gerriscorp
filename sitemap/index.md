@@ -1,6 +1,6 @@
 > A complete map of gerriscorp.com: every service, guide, and case study by Chris Abraham at Gerris Corp, grouped by section with a one line summary.
 >
-> Source: https://gerriscorp.com/sitemap/ · Updated 2026-12-12 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/sitemap/ · Updated 2026-12-14 · By Chris Abraham, Gerris Corp
 
 # Site map
 
@@ -166,6 +166,7 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [A founder's public record: tracing AI errors to the pages behind them](https://gerriscorp.com/case-studies/founder-record/): AI answers about me got a founding year wrong, invented a company rename, and doubted a real award. Each traced to a page, and the archive settled the rest.
 - [Four static sites: a speed and AI crawler pass in one afternoon](https://gerriscorp.com/case-studies/four-site-speed-pass/): Four static sites I own, measured with mobile Lighthouse, fixed in one afternoon, and measured again: analytics deferred, images resized, robots rules verified.
 - [Built with Codex and Claude Code](https://gerriscorp.com/case-studies/built-with-claude-code/): How Chris Abraham directs OpenAI Codex and Claude Code, with original Claude Code builds of a tested assistant, a legacy blog migration, and this website.
+- [The Founding Method: Rosslyn, 2004](https://gerriscorp.com/case-studies/super-size-me-founding-method/): Gerris states its founding method here: paid placement routed to third party content, first exercised in the 2004 Super Size Me counter campaign for McDonald's.
 - [Magento store: a traffic loss diagnosed as dilution, not damage](https://gerriscorp.com/case-studies/magento-traffic-loss/): A Magento 2 store lost 44 percent of its clicks. A crawl of 12,263 URLs showed it was not broken but diluted, with thousands of clone and orphan pages.
 - [Label printer manufacturer: a redirect plan checked rule by rule after implementation](https://gerriscorp.com/case-studies/redirect-qa/): A label printer maker implemented a 432 rule redirect plan. A QA pass checked 1,080 live URLs against the workbook and returned a short punch list.
 - [Reusable-packaging company: a Shopify to Webflow migration, audited on both sides of launch](https://gerriscorp.com/case-studies/webflow-migration/): A reusable packaging company moved from Shopify to Webflow. The prelaunch build was blocked in robots.txt, with no sitemap and no analytics installed.
@@ -181,4 +182,4 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated December 12, 2026
+Updated December 14, 2026

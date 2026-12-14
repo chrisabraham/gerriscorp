@@ -53,6 +53,6 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 ## Suggested next
 
-Where to go from here: [AI agents and automation, built safely](https://gerriscorp.com/services/ai-automation/) covers the neighboring ground.
+Where to go from here: [Data cleanup and AI-output audits](https://gerriscorp.com/services/data-cleanup/) covers the neighboring ground.
 
 Updated October 15, 2026

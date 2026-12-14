@@ -74,7 +74,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [AI agents are visitors now, and most websites are not ready](https://gerriscorp.com/guides/ai-agents-on-your-website/) covers the neighboring ground.
+Where to go from here: [Several AI agents, one repository: the house rules](https://gerriscorp.com/guides/ai-agents-one-repository/) covers the neighboring ground.
 
 ## References
 - [FTC: Trade Regulation Rule on the Use of Consumer Reviews and Testimonials, 16 CFR Part 465 (Federal Register, August 22, 2024; effective October 21, 2024)](https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials)

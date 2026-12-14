@@ -57,6 +57,6 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 ## Suggested next
 
-Where to go from here: [Project rescue, takeovers, and legacy migrations](https://gerriscorp.com/services/rescue/) covers the neighboring ground.
+Where to go from here: [AI agents and automation, built safely](https://gerriscorp.com/services/ai-automation/) covers the neighboring ground.
 
 Updated October 15, 2026
