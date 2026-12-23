@@ -99,7 +99,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to fact check a confident AI answer about SEO before you act on it](https://gerriscorp.com/guides/fact-check-ai-seo/) covers the neighboring ground.
+Where to go from here: [The seasonal SEO calendar for the 2027 selling year](https://gerriscorp.com/guides/seasonal-seo-calendar/) covers the neighboring ground.
 
 ## References
 - [Lynx project home](https://lynx.invisible-island.net/)

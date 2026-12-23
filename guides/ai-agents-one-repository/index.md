@@ -64,7 +64,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Test an AI pilot with the work it is supposed to do](https://gerriscorp.com/guides/ai-pilot-tests/) covers the neighboring ground.
+Where to go from here: [Lynx for website QA: text browser checks before every launch](https://gerriscorp.com/guides/lynx-qa/) covers the neighboring ground.
 
 ## References
 - [AGENTS.md: a simple, open format for guiding coding agents](https://agents.md/)

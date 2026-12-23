@@ -1,10 +1,10 @@
 > An A to Z index of gerriscorp.com: the people, companies, tools, standards, and technical problems the pages cover, with links to every page on each one.
 >
-> Source: https://gerriscorp.com/site-index/ · Updated 2026-12-14 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/site-index/ · Updated 2026-12-22 · By Chris Abraham, Gerris Corp
 
 # Index
 
-Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 518 headings drawn from 152 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
+Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 521 headings drawn from 155 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
 
 Names of people run surname first, and "See also" leads to neighboring headings. Short definitions live in the [glossary](https://gerriscorp.com/guides/glossary/), and the [site map](https://gerriscorp.com/sitemap/) lists every page by section.
 
@@ -893,6 +893,11 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - manipulating AI answers, [Search in 2026](https://gerriscorp.com/guides/search-in-2026/), [Self-Ranking Lists](https://gerriscorp.com/guides/self-ranking-lists/)
 - manual actions, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/), [Structured Data](https://gerriscorp.com/guides/structured-data/)
 - Markdown copies of pages, [AI Search](https://gerriscorp.com/services/ai-search/)
+- marketing seasonal trades, **[Marketing Seasonal Trades](https://gerriscorp.com/guides/marketing-seasonal-trades/)**. *See also* [seasonal businesses](https://gerriscorp.com/site-index/#ix-seasonal-businesses)
+  - roofing and pools, [Marketing Seasonal Trades](https://gerriscorp.com/guides/marketing-seasonal-trades/)
+  - winter services, [Marketing Seasonal Trades](https://gerriscorp.com/guides/marketing-seasonal-trades/)
+  - winterization, [Marketing Seasonal Trades](https://gerriscorp.com/guides/marketing-seasonal-trades/)
+
 - MCP (Model Context Protocol), **[Core Web Vitals with MCP](https://gerriscorp.com/guides/core-web-vitals-mcp/)**
 - Mea maxima culpa marketing, **[Reputation Management Requires Change](https://gerriscorp.com/guides/reputation-management-requires-change/)**. *See also* [reputation management](https://gerriscorp.com/site-index/#ix-reputation-management)
 - Memes.org, [About](https://gerriscorp.com/about/)
@@ -1216,6 +1221,11 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - change freeze at peak, [Seasonal Retailer](https://gerriscorp.com/case-studies/seasonal-retailer/)
   - reverification timing, [Seasonal Retailer](https://gerriscorp.com/case-studies/seasonal-retailer/)
 
+- seasonal SEO calendar, **[Seasonal SEO Calendar](https://gerriscorp.com/guides/seasonal-seo-calendar/)**. *See also* [seasonality](https://gerriscorp.com/site-index/#ix-seasonality)
+  - month by month planning, [Seasonal SEO Calendar](https://gerriscorp.com/guides/seasonal-seo-calendar/)
+  - refresh or retire, [Seasonal SEO Calendar](https://gerriscorp.com/guides/seasonal-seo-calendar/)
+  - September holiday build, [Seasonal SEO Calendar](https://gerriscorp.com/guides/seasonal-seo-calendar/)
+
 - seasonality, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)
 - SEC (Securities and Exchange Commission), [Vet an AI Vendor](https://gerriscorp.com/guides/ai-vendor-pitch/)
 - second opinions, [Services](https://gerriscorp.com/services/), [Advisory](https://gerriscorp.com/services/advisory/)
@@ -1254,6 +1264,10 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - recrawl after release, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/)
   - redirects in configuration, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/)
   - structured data in components, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/)
+
+- SEO is a seasonal game, **[SEO Is a Seasonal Game](https://gerriscorp.com/guides/seo-is-a-seasonal-game/)**. *See also* [seasonality](https://gerriscorp.com/site-index/#ix-seasonality)
+  - building a season ahead, [SEO Is a Seasonal Game](https://gerriscorp.com/guides/seo-is-a-seasonal-game/)
+  - demand waves, [SEO Is a Seasonal Game](https://gerriscorp.com/guides/seo-is-a-seasonal-game/)
 
 - SEO plugins, switched off, **[Indexing Recovery](https://gerriscorp.com/case-studies/indexing-recovery/)**
 - SEO superpower, **[The SEO Superpower](https://gerriscorp.com/guides/seo-superpower/)**
@@ -1549,4 +1563,4 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated December 14, 2026
+Updated December 22, 2026

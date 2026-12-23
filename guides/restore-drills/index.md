@@ -65,7 +65,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Wikipedia and Wikidata for companies: what a company can and cannot do](https://gerriscorp.com/guides/wikipedia-and-wikidata-for-companies/) covers the neighboring ground.
+Where to go from here: [Why reputation management only works when the behavior changes](https://gerriscorp.com/guides/reputation-management-requires-change/) covers the neighboring ground.
 
 ## References
 - [CISA: #StopRansomware Guide (September 2023)](https://www.cisa.gov/stopransomware/ransomware-guide)

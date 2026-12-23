@@ -1,6 +1,6 @@
 > A complete map of gerriscorp.com: every service, guide, and case study by Chris Abraham at Gerris Corp, grouped by section with a one line summary.
 >
-> Source: https://gerriscorp.com/sitemap/ · Updated 2026-12-14 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/sitemap/ · Updated 2026-12-22 · By Chris Abraham, Gerris Corp
 
 # Site map
 
@@ -146,6 +146,9 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [When two problems hit at once, keep them on separate tracks](https://gerriscorp.com/guides/two-problems-at-once/): When a traffic loss has two causes, one blended story produces the wrong fix. How to split the evidence, test each cause alone, and join them only on proof.
 - [How to vet an influencer or creator before your brand pays them](https://gerriscorp.com/guides/vet-an-influencer/): A provenance check for creators before a sponsorship: the archive, the audience, the disclosures, the claims, and what the FTC holds the brand responsible for.
 - [Build a website incident timeline before changing code](https://gerriscorp.com/guides/website-incident-timeline/): Reconstruct a website failure with dated observations, release records, cache checks, and competing explanations before choosing the next repair to make.
+- [The seasonal SEO calendar for the 2027 selling year](https://gerriscorp.com/guides/seasonal-seo-calendar/): I plan seasonal SEO a full season early. This month by month calendar shows when I build, publish, refresh, and keep pages for the 2027 selling year.
+- [Marketing the seasonal trades across the whole year](https://gerriscorp.com/guides/marketing-seasonal-trades/): I market snow, roofing, pool, plumbing, heating, and building work on a yearly cycle. Here is how I plan campaigns around the season each trade sells in.
+- [SEO is a seasonal game and the calendar always wins](https://gerriscorp.com/guides/seo-is-a-seasonal-game/): Search demand follows the weather, the holidays, and the school year. I argue that SEO rewards early builders and punishes anyone who starts at peak.
 
 ## Case studies
 - [Magento store: product content Googlebot never saw](https://gerriscorp.com/case-studies/ecommerce-rendering/): How Chris Abraham traced a Magento and Hyvä store's falling traffic to Alpine.js sections that never rendered for Googlebot, and kept two problems apart.
@@ -182,4 +185,4 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated December 14, 2026
+Updated December 22, 2026

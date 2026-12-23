@@ -56,7 +56,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [ADA website compliance for businesses: lower risk, better SEO](https://gerriscorp.com/guides/ada-website-compliance/) covers the neighboring ground.
+Where to go from here: [Podcast SEO: get every episode found in Google and AI search](https://gerriscorp.com/guides/podcast-seo/) covers the neighboring ground.
 
 ## References
 - [The llms.txt proposal](https://llmstxt.org/)

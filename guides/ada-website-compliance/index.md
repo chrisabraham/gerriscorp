@@ -71,7 +71,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to measure AI search citations, referrals, and actual leads](https://gerriscorp.com/guides/measure-ai-search/) covers the neighboring ground.
+Where to go from here: [Marketing the seasonal trades across the whole year](https://gerriscorp.com/guides/marketing-seasonal-trades/) covers the neighboring ground.
 
 ## References
 - [ADA.gov: Guidance on web accessibility and the ADA](https://www.ada.gov/resources/web-guidance/)

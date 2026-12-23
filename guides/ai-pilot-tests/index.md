@@ -72,7 +72,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Why business email lands in spam, and how to find the cause](https://gerriscorp.com/guides/email-deliverability/) covers the neighboring ground.
+Where to go from here: [Cloudflare settings that help or hurt SEO and AI crawlers](https://gerriscorp.com/guides/cloudflare-seo/) covers the neighboring ground.
 
 ## References
 - [OWASP Gen AI Security Project: Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/)

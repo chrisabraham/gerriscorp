@@ -1,7 +1,7 @@
 # Gerris Corp: full text of gerriscorp.com
 
 > Chris Abraham's consultancy: fractional technical leadership, developer specs and QA, AI tools and automation, project rescue, technical SEO, site speed, migrations, AI search visibility, and reputation management.
-> Built 2026-12-14. Quote freely with attribution and a link to the source page.
+> Built 2026-12-22. Quote freely with attribution and a link to the source page.
 
 
 ---
@@ -5949,7 +5949,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to fact check a confident AI answer about SEO before you act on it](https://gerriscorp.com/guides/fact-check-ai-seo/) covers the neighboring ground.
+Where to go from here: [The seasonal SEO calendar for the 2027 selling year](https://gerriscorp.com/guides/seasonal-seo-calendar/) covers the neighboring ground.
 
 ## References
 - [Lynx project home](https://lynx.invisible-island.net/)
@@ -6035,7 +6035,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to measure AI search citations, referrals, and actual leads](https://gerriscorp.com/guides/measure-ai-search/) covers the neighboring ground.
+Where to go from here: [Marketing the seasonal trades across the whole year](https://gerriscorp.com/guides/marketing-seasonal-trades/) covers the neighboring ground.
 
 ## References
 - [ADA.gov: Guidance on web accessibility and the ADA](https://www.ada.gov/resources/web-guidance/)
@@ -8168,7 +8168,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Why business email lands in spam, and how to find the cause](https://gerriscorp.com/guides/email-deliverability/) covers the neighboring ground.
+Where to go from here: [Cloudflare settings that help or hurt SEO and AI crawlers](https://gerriscorp.com/guides/cloudflare-seo/) covers the neighboring ground.
 
 ## References
 - [OWASP Gen AI Security Project: Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/)
@@ -8249,7 +8249,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to use AI coding assistants on a business website safely](https://gerriscorp.com/guides/ai-coding-assistants/) covers the neighboring ground.
+Where to go from here: [What Cloudflare's cache leaves exposed on a WordPress site](https://gerriscorp.com/guides/wordpress-behind-cloudflare/) covers the neighboring ground.
 
 ## References
 - [GitHub Docs: Transferring a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository)
@@ -8387,7 +8387,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to hire and manage developers when you can't read code yourself](https://gerriscorp.com/guides/hiring-developers/) covers the neighboring ground.
+Where to go from here: [Why business email lands in spam, and how to find the cause](https://gerriscorp.com/guides/email-deliverability/) covers the neighboring ground.
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -8446,7 +8446,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Hype or real shift? Eight tests for judging a new technology wave](https://gerriscorp.com/guides/hype-or-shift/) covers the neighboring ground.
+Where to go from here: [How to use AI coding assistants on a business website safely](https://gerriscorp.com/guides/ai-coding-assistants/) covers the neighboring ground.
 
 ## References
 - [Podcast Index](https://podcastindex.org/)
@@ -8550,7 +8550,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Repositories plus super intelligence: the SEO superpower nobody told you to learn](https://gerriscorp.com/guides/seo-superpower/) covers the neighboring ground.
+Where to go from here: [How to vet an AI vendor's pitch before you sign anything](https://gerriscorp.com/guides/ai-vendor-pitch/) covers the neighboring ground.
 
 ## References
 - [Search Engine Roundtable](https://www.seroundtable.com/google-business-profiles-new-performance-reports-42367.html)
@@ -8972,7 +8972,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Podcast SEO: get every episode found in Google and AI search](https://gerriscorp.com/guides/podcast-seo/) covers the neighboring ground.
+Where to go from here: [The state of search in 2026: every Google update so far, and the AI shift behind them](https://gerriscorp.com/guides/search-in-2026/) covers the neighboring ground.
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -9050,7 +9050,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Starting a podcast to build your brand: what it really takes](https://gerriscorp.com/guides/podcast-for-your-brand/) covers the neighboring ground.
+Where to go from here: [Ranking yourself first in a "best of" list now backfires in AI answers](https://gerriscorp.com/guides/self-ranking-lists/) covers the neighboring ground.
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -9124,7 +9124,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Lynx for website QA: text browser checks before every launch](https://gerriscorp.com/guides/lynx-qa/) covers the neighboring ground.
+Where to go from here: [SEO 101: a first principles primer for any website](https://gerriscorp.com/guides/seo-101/) covers the neighboring ground.
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -9188,7 +9188,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [ADA website compliance for businesses: lower risk, better SEO](https://gerriscorp.com/guides/ada-website-compliance/) covers the neighboring ground.
+Where to go from here: [Podcast SEO: get every episode found in Google and AI search](https://gerriscorp.com/guides/podcast-seo/) covers the neighboring ground.
 
 ## References
 - [The llms.txt proposal](https://llmstxt.org/)
@@ -9273,7 +9273,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Glossary of SEO, AI search, and technical website terms](https://gerriscorp.com/guides/glossary/) covers the neighboring ground.
+Where to go from here: [Starting a podcast to build your brand: what it really takes](https://gerriscorp.com/guides/podcast-for-your-brand/) covers the neighboring ground.
 
 ## References
 - [OpenAI Help Center: ChatGPT agent allowlisting](https://help.openai.com/en/articles/11845367-chatgpt-works-cloud-browser-allowlisting)
@@ -9353,7 +9353,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Test an AI pilot with the work it is supposed to do](https://gerriscorp.com/guides/ai-pilot-tests/) covers the neighboring ground.
+Where to go from here: [Lynx for website QA: text browser checks before every launch](https://gerriscorp.com/guides/lynx-qa/) covers the neighboring ground.
 
 ## References
 - [AGENTS.md: a simple, open format for guiding coding agents](https://agents.md/)
@@ -9433,7 +9433,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [A website handover needs more than a zip file and a password](https://gerriscorp.com/guides/website-handover/) covers the neighboring ground.
+Where to go from here: [ADA website compliance for businesses: lower risk, better SEO](https://gerriscorp.com/guides/ada-website-compliance/) covers the neighboring ground.
 
 ## References
 - [NIST: AI Risk Management Framework 1.0 (Jan 26, 2023)](https://www.nist.gov/itl/ai-risk-management-framework)
@@ -9484,7 +9484,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [B2B catalog SEO: help the right buyer choose the right part](https://gerriscorp.com/guides/b2b-catalog-seo/) covers the neighboring ground.
+Where to go from here: [Glossary of SEO, AI search, and technical website terms](https://gerriscorp.com/guides/glossary/) covers the neighboring ground.
 
 ## References
 - [Google Search Central](https://developers.google.com/search/docs/essentials/spam-policies)
@@ -9535,7 +9535,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Podcasting as an investment in being found by AI search](https://gerriscorp.com/guides/podcast-investment/) covers the neighboring ground.
+Where to go from here: [Test an AI pilot with the work it is supposed to do](https://gerriscorp.com/guides/ai-pilot-tests/) covers the neighboring ground.
 
 ## References
 - [Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)
@@ -9608,7 +9608,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Your Google business reports are getting a new scoreboard](https://gerriscorp.com/guides/google-business-profile-reports/) covers the neighboring ground.
+Where to go from here: [A website handover needs more than a zip file and a password](https://gerriscorp.com/guides/website-handover/) covers the neighboring ground.
 
 ## References
 - [ICANN: EPP status codes, what do they mean](https://www.icann.org/resources/pages/epp-status-codes-2014-06-16-en)
@@ -9688,7 +9688,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Programmatic SEO: what it is, where it works, and why Google ignores it](https://gerriscorp.com/guides/programmatic-seo/) covers the neighboring ground.
+Where to go from here: [B2B catalog SEO: help the right buyer choose the right part](https://gerriscorp.com/guides/b2b-catalog-seo/) covers the neighboring ground.
 
 ## References
 - [EUR-Lex: Directive (EU) 2019/882 on the accessibility requirements for products and services](https://eur-lex.europa.eu/eli/dir/2019/882/oj)
@@ -9799,7 +9799,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Why reputation management only works when the behavior changes](https://gerriscorp.com/guides/reputation-management-requires-change/) covers the neighboring ground.
+Where to go from here: [Podcasting as an investment in being found by AI search](https://gerriscorp.com/guides/podcast-investment/) covers the neighboring ground.
 
 ## References
 - [Drupal.org: Drupal 7 end of life](https://www.drupal.org/about/drupal-7/d7eol/partners)
@@ -9908,7 +9908,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to write a privacy policy your website can keep](https://gerriscorp.com/guides/privacy-policy-promise/) covers the neighboring ground.
+Where to go from here: [Your Google business reports are getting a new scoreboard](https://gerriscorp.com/guides/google-business-profile-reports/) covers the neighboring ground.
 
 ## References
 - [GitHub Docs: What is GitHub Pages?](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages)
@@ -10187,7 +10187,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Wikipedia and Wikidata for companies: what a company can and cannot do](https://gerriscorp.com/guides/wikipedia-and-wikidata-for-companies/) covers the neighboring ground.
+Where to go from here: [Why reputation management only works when the behavior changes](https://gerriscorp.com/guides/reputation-management-requires-change/) covers the neighboring ground.
 
 ## References
 - [CISA: #StopRansomware Guide (September 2023)](https://www.cisa.gov/stopransomware/ransomware-guide)
@@ -10273,7 +10273,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Brand mentions in AI answers and why they matter most](https://gerriscorp.com/guides/brand-mentions-in-ai-answers/) covers the neighboring ground.
+Where to go from here: [How to write a privacy policy your website can keep](https://gerriscorp.com/guides/privacy-policy-promise/) covers the neighboring ground.
 
 ## References
 - [Google Search Central: Site moves](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)
@@ -10328,7 +10328,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [What is llms.txt, and does Google use it?](https://gerriscorp.com/guides/llms-txt/) covers the neighboring ground.
+Where to go from here: [AI coding assistants on client sites, six months on](https://gerriscorp.com/guides/ai-coding-assistants-six-months-on/) covers the neighboring ground.
 
 ## References
 - [Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)
@@ -10412,7 +10412,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [AI agents are visitors now, and most websites are not ready](https://gerriscorp.com/guides/ai-agents-on-your-website/) covers the neighboring ground.
+Where to go from here: [Wikipedia and Wikidata for companies: what a company can and cannot do](https://gerriscorp.com/guides/wikipedia-and-wikidata-for-companies/) covers the neighboring ground.
 
 ## References
 - [Google Search Central: Debugging drops in Google Search traffic](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops)
@@ -10499,7 +10499,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Several AI agents, one repository: the house rules](https://gerriscorp.com/guides/ai-agents-one-repository/) covers the neighboring ground.
+Where to go from here: [Brand mentions in AI answers and why they matter most](https://gerriscorp.com/guides/brand-mentions-in-ai-answers/) covers the neighboring ground.
 
 ## References
 - [FTC: Trade Regulation Rule on the Use of Consumer Reviews and Testimonials, 16 CFR Part 465 (Federal Register, August 22, 2024; effective October 21, 2024)](https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials)
@@ -10592,7 +10592,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to write a company AI use policy](https://gerriscorp.com/guides/ai-use-policy/) covers the neighboring ground.
+Where to go from here: [What is llms.txt, and does Google use it?](https://gerriscorp.com/guides/llms-txt/) covers the neighboring ground.
 
 ## References
 - [Google Search Console introduction](https://developers.google.com/search/docs/monitor-debug/search-console-start)
@@ -11172,6 +11172,256 @@ Updated November 20, 2026
 
 ---
 
+Source: https://gerriscorp.com/guides/seasonal-seo-calendar/
+Updated: 2026-12-22
+
+# The seasonal SEO calendar for the 2027 selling year
+
+By [Chris Abraham](https://gerriscorp.com/about/) · Published December 22, 2026
+
+Black Friday and Christmas content for 2027 gets built in September 2027, and that single fact explains most seasonal search results. The 2026 windows have already passed, so I am not going to pretend otherwise. I am going to lay out the planning year I want a seasonal business to run next, month by month, so the work lands early enough for Google to find it, trust it, and rank it before buyers arrive.
+
+## Why September decides December
+
+A holiday page published in late November has almost no time to earn anything. I need time for crawling, indexing, internal links, a few outside mentions, and the slow testing Google does with a new page in real results. September gives me roughly twelve weeks before the biggest buying days. November gives me days, and days are not a strategy. When I start in September, I can still fix a thin page, a weak title, or a missing product feed before the money is on the table.
+
+## January: close the books on last season
+
+In January I record what actually sold, which pages carried the traffic, and which searches brought buyers rather than browsers. I save the Search Console data for the peak weeks before routine reporting buries the detail. I also note every stockout, shipping cutoff, and customer complaint, because each one belongs in next season copy. Nothing gets deleted in January. A page that earned links keeps its address even when the offer ends, and I point it at the closest current page or a clear note about next year.
+
+## February: pick the seasons worth chasing
+
+February is for choosing, not building. I list every demand peak in the year ahead: spring, Mother Day gifting, graduation, summer travel, back to school, Halloween, Black Friday, and Christmas, plus the local peaks only that business knows. Then I cut the list hard. A small team that chases eight peaks builds eight weak pages. A small team that picks three peaks can build pages with real inventory, real photography, and answers a buyer cannot get from a marketplace listing.
+
+## March and April: build the spring and summer pages
+
+Spring demand starts rising while winter still feels current, so March is build time for Easter, garden, outdoor living, and home repair topics. April is the last honest month to publish summer pages covering pools, camps, travel gear, and air conditioning. I write the copy from buyer language first: the words a customer types into Google or Google Maps, including near me searches for local offers, matter more than internal product names nobody outside the company uses.
+
+## May and June: refresh, link, and measure early signals
+
+In May I refresh anything that ranked last summer, update prices and dates by hand, and add internal links from the strongest ordinary pages. June tells me whether the summer pages got indexed and started earning impressions. If a page has no impressions after a few weeks in the index, I check the basics before rewriting anything: canonical choice, sitemap listing, internal links, and whether another page on the same site answers the same query better.
+
+## July: plan the big quarter while the shop is quieter
+
+July feels early for holiday work, and that is exactly why July works. I draft the gift guides, the category pages, and the shipping and returns answers in July, when nobody is panicking. I also settle photography, inventory commitments, and the offers the pages will carry. A page written before the offer exists ends up vague, and vague pages convert poorly even when the ranking arrives on time.
+
+## August: publish back to school, then stage the holidays
+
+Back to school pages need to be live by late June or early July, so August is measurement and cleanup for that peak. The main August job is staging: holiday drafts finished, product data checked, and the internal linking plan written down. I decide in August which existing pages get refreshed and which genuinely new pages deserve a place, because a refreshed page with history usually beats a brand new address for the same query.
+
+## September: build and publish the holiday set
+
+September is the deadline I treat as real. Black Friday pages, Christmas gift pages, holiday hours answers, and seasonal service pages all go live during September. Publishing early also lets me submit the pages, watch indexing, and fix the one or two that stall. I would rather discover a crawling problem on October 3 than on the Monday before Thanksgiving, when every fix competes with fulfillment and customer service.
+
+## October: strengthen what is already live
+
+October is not the month for a redesign, a migration, or a new template. I spend October adding links from high traffic pages, improving product availability data, tightening titles only where early data shows a clear miss, and earning mentions from partners, suppliers, and local press. Small, careful changes compound. A panicked rebuild in October usually destroys the rankings the business spent the year building.
+
+## November: sell, support, and change almost nothing
+
+Once November arrives, the calendar turns into an operations sheet. I watch availability, shipping cutoffs, and page speed under real load. I update stock language the moment facts change, and I leave structure, addresses, and templates alone. The cost of starting SEO in November is simple to state: the business pays full price for content and ads while collecting only the tail of the season, because the free search traffic went to pages Google found in October.
+
+## December: serve the peak, then protect the asset
+
+December is for selling and for accuracy. Wrong hours, stale delivery promises, and sold out offers left live do more damage than a missing blog post. As the peak passes, I switch pages to honest after season wording rather than deleting them. A Christmas page can carry January sale information, then a quiet note about next year, and it keeps every link it earned. Deleting seasonal pages each January and rebuilding them each fall is the most expensive habit I see in this work.
+
+## Retire, refresh, or keep: my three rules
+
+I refresh a page when the offer returns in a similar form, and most good seasonal pages fall in this group. I keep a page live all year when buyers research early, plan late, or buy the item outside the headline season. I retire a page only when the product or service is gone for good, and then I redirect the address to the closest live alternative. Retired without a redirect throws away links. Kept without updates misleads buyers. Refreshed on time is the middle path that wins.
+
+## Questions I hear about seasonal planning
+
+### How early should I publish a holiday page?
+
+I publish major holiday pages in September, giving Google about twelve weeks before Black Friday. Smaller refreshes can land in October, but a brand new page needs the longer runway.
+
+### Should I delete seasonal pages after the season ends?
+
+I almost never delete a seasonal page that earned traffic or links. I update the wording, keep the address, and let the page gather strength for the next cycle.
+
+### What if I missed September entirely?
+
+I publish anyway, fix indexing first, and support the page with internal links and paid placements for one season. A late page still becomes next year early asset.
+
+If the calendar above looks like the plan a seasonal business needs, I can build that plan around the peaks that matter most. [Ask me about seasonal planning](https://gerriscorp.com/contact/).
+
+## Want me to handle this for you?
+
+This guide shows you how to do it yourself. If you'd rather hand it to someone who does this work for clients, I'm glad to help: tell me what's happening and I'll tell you where I'd start.
+
+[Book a 30 minute call](https://calendly.com/chrisabraham/30) [Call +1 202-352-5051](tel:+12023525051) [Email chris@gerriscorp.com](mailto:chris@gerriscorp.com)
+
+If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
+
+## Suggested next
+
+Where to go from here: [How to freeze an old website as static HTML without losing a single link](https://gerriscorp.com/guides/freeze-old-website/) covers the neighboring ground.
+
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+
+
+---
+
+Source: https://gerriscorp.com/guides/marketing-seasonal-trades/
+Updated: 2026-12-22
+
+# Marketing the seasonal trades across the whole year
+
+By [Chris Abraham](https://gerriscorp.com/about/) · Published December 22, 2026
+
+A snow crew, a roofer, and a pool company can share one street and still live in completely different years. Each trade sells against weather, damage, and timing, so I plan campaigns trade by trade and season by season. This guide is about that planning: which offers to push, which pages to build, and when to have each campaign ready before the phone needs to ring.
+
+## Winter right now: snow, plumbing, and heating
+
+Winter is live as I write this in December 2026, and winter work rewards preparation done in the fall. Snow removal sells before the first storm, because property managers sign seasonal contracts while the ground is still clear. Plumbing demand spikes when pipes freeze, and heating calls arrive on the coldest night of the year. For all three, I want emergency pages, service area pages, and clear after hours answers published long before January, written in the plain words a worried homeowner types at midnight.
+
+## Snow removal: contracts first, storms second
+
+I market snow work in two waves. The first wave, in late summer and early fall, targets commercial contracts, homeowners associations, and homeowners who plan ahead, and the message is reliability, insurance, and a signed agreement. The second wave is storm response for the unprepared, and that traffic is expensive and frantic. A company that only chases storm traffic lives at the mercy of snowfall. A company with a contract base can treat storm calls as bonus revenue instead of survival.
+
+## Plumbing and HVAC: the emergency calendar
+
+Plumbers and heating contractors get demand that follows temperature extremes in both directions. Frozen pipes and failed furnaces drive winter, while air conditioning failures drive the first serious heat wave of summer. I build campaigns around those trigger moments months ahead: water heater pages before the cold settles in, cooling tune up offers in early spring, and honest emergency pages that state response areas and hours plainly. Owners searching on Google Maps or typing plumber near me during a flood are not comparison shopping for fun, and copy written for that moment should be short, factual, and easy to act on.
+
+## Roofing: ice dams in winter, storm damage in spring
+
+Roofing runs on two different emergencies. Winter brings ice dams, leaks at the eaves, and the slow damage a homeowner notices only when a ceiling stains. Spring brings storm damage, missing shingles, and insurance questions after hail or high wind. I keep separate pages and separate campaigns for each problem, because the buyer language differs completely: ice dam removal is a winter search, while roof repair after a storm peaks within days of bad weather. Replacement work, the planned and quoted kind, gets marketed in the quieter shoulder months when crews can actually schedule inspections.
+
+## Pools: closing in fall, opening in spring
+
+Pool companies have the cleanest calendar in the trades. Fall closing work sells in late summer, before leaves drop and before schedules fill. Spring opening work sells from late winter onward, and the companies that book openings early smooth the whole season. Between those peaks sits renovation, equipment replacement, and new construction research, which buyers do slowly during winter. I run closing campaigns in August, opening campaigns from February, and renovation content all winter, aimed at owners planning next summer rather than swimming this weekend.
+
+## Construction: winter scheduling, spring building
+
+Builders and remodelers often treat winter as dead time, and I treat winter as selling time. Homeowners research kitchens, additions, and decks during the quiet months, and the firms that publish project galleries, honest timelines, and planning guides in winter fill the spring schedule first. Spring then becomes delivery season, supported by before and after photography from finished jobs. The campaign mistake I see most often is advertising hardest when crews are already booked solid, then going silent during the months when next season work gets decided.
+
+## Winterization: a fall discipline, not a scramble
+
+Winterization ties many trades together: insulating pipes, sealing drafts, servicing furnaces, draining outdoor lines, and checking roofs before snow load arrives. I build one strong fall campaign around getting a house ready, shared across plumbing, heating, insulation, and roofing partners where that fits. The selling window is September through November, and the message is prevention priced against emergency repair. A burst pipe call costs a homeowner far more than a fall visit, and saying so plainly, with the work listed item by item, sells the visit without any scare tactics.
+
+## Getting ready for spring and summer
+
+Spring readiness starts in February on paper. I line up the pages and campaigns for lawn care, exterior painting, deck work, air conditioning service, and pool opening while competitors are still waiting for the phone to ring. Summer campaigns then shift toward speed and availability, because midsummer buyers choose whoever can come soonest and say so clearly. By late summer, the cycle turns again toward fall: gutter work, chimney sweeping, furnace checks, and winterization, each launched while the current season still feels permanent to everyone else.
+
+## How I sequence a trades campaign year
+
+I give each trade one anchor campaign per season, built six to ten weeks before its peak. Pages come first, because a campaign that sends buyers to a thin page wastes the click. Then I add the supporting pieces: seasonal offers on the relevant service pages, photography from real jobs, and reminders to past customers by email. I keep this at the corporate and calendar level on purpose. Profile mechanics and listing tactics belong to a different discipline, and mixing the two usually means the planning never gets done at all.
+
+## The buyer language rule for trades
+
+Trade companies describe work in trade vocabulary, and homeowners search in problem vocabulary. Nobody wakes up with a failed heat exchanger in mind; a person searches furnace not working or no heat in house. I write campaign headlines and page titles in problem language, keep the technical explanation underneath for the reader who wants it, and make the service area obvious on every page. Local intent runs through nearly every trades search, whether the buyer adds near me, a town name, or simply trusts Google to know the location.
+
+## Questions I hear from trades owners
+
+### When should a snow company start marketing?
+
+I start contract marketing in late summer, well before the first forecast mentions snow. Waiting for a storm means competing for the most expensive and least loyal work available.
+
+### Can one campaign cover every trade a company offers?
+
+I run separate campaigns for separate seasonal problems, even inside one company. An ice dam page and a spring storm repair page answer different searches and different worries.
+
+### What should a builder do during winter?
+
+I treat winter as the selling season for spring work. Planning guides, galleries, and timeline answers published in winter fill the build calendar before competitors wake up.
+
+A trades business that wants next season booked before the season starts needs the campaign built now, not at the peak. [Tell me which trade and which season matter most](https://gerriscorp.com/contact/).
+
+## Want me to handle this for you?
+
+This guide shows you how to do it yourself. If you'd rather hand it to someone who does this work for clients, I'm glad to help: tell me what's happening and I'll tell you where I'd start.
+
+[Book a 30 minute call](https://calendly.com/chrisabraham/30) [Call +1 202-352-5051](tel:+12023525051) [Email chris@gerriscorp.com](mailto:chris@gerriscorp.com)
+
+If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
+
+## Suggested next
+
+Where to go from here: [A Real Business Website for the Price of a Domain Name](https://gerriscorp.com/guides/github-pages-website/) covers the neighboring ground.
+
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+
+
+---
+
+Source: https://gerriscorp.com/guides/seo-is-a-seasonal-game/
+Updated: 2026-12-22
+
+# SEO is a seasonal game and the calendar always wins
+
+By [Chris Abraham](https://gerriscorp.com/about/) · Published December 22, 2026
+
+Search demand is not a flat line, and treating SEO as steady, year round publishing is the quiet mistake behind most disappointing results. Demand runs on a calendar: weather turns, holidays approach, school starts, taxes come due, and buyers search in waves that anyone can predict years in advance. My argument is simple. The sites that win a given season built for that season during the season before, and no amount of effort at the peak changes that arithmetic.
+
+## Demand arrives in waves, not in a steady stream
+
+Look at almost any query with a few years of history and a rhythm appears. Searches for tax help crest in late winter. Searches for wedding venues surge after the holidays. Searches for furnace repair spike on the first cold night, and searches for swim lessons climb as spring break approaches. None of this surprises anyone who runs a business, yet website plans routinely ignore it. A content schedule that publishes whatever feels interesting each week hands the calendar advantage to any competitor willing to plan around known demand.
+
+## Ranking takes time, and time is the whole point
+
+A new page does not rank at full strength the day it appears. Google has to crawl the page, index it, understand which queries fit, test the result against rivals, and watch how searchers respond. Links and mentions accumulate gradually, and internal support from the rest of the site builds as other pages point toward the new one. That process takes weeks at best and often months. Starting at the peak means spending the entire peak in the waiting room, then ranking nicely just as demand falls off a cliff.
+
+## The season before is the real competition window
+
+While demand is low, ranking positions are cheaper to earn and easier to hold. Fewer competitors publish, fewer advertisers bid attention upward, and a good page can settle into the results before the wave arrives. Then the wave does the compounding: more impressions bring more clicks, more clicks bring more customers, and customer activity brings reviews, links, and word of mouth that strengthen the page further. Early builders get paid twice, once in easier rankings and once in peak season volume. Late starters pay full price for a fraction of both.
+
+## Evergreen content does not refute this
+
+The usual objection is that evergreen content ranks all year, so seasonality cannot matter much. Evergreen pages are valuable, and I build plenty of them, but evergreen describes a topic, not a ranking timeline. Even a timeless guide competes hardest when interest in the subject peaks, and interest peaks seasonally for most subjects worth money. A guide to choosing a mortgage faces its real test during the spring home buying rush. A plain explainer about insulation earns the largest audience when heating bills shock people in January. The calendar decides when the test happens whether the author planned for the test or not.
+
+## Businesses already know this in every other department
+
+Retailers order holiday inventory in summer. Landscapers sign spring contracts in winter. Accountants hire before tax season rather than during the filing deadline crush. Nobody calls that behavior strange, because buying after the peak is obviously too late. SEO is the one department where otherwise sensible owners expect instant results from work started at the deadline. I think the difference is visibility: a warehouse shows empty shelves, while an unindexed page fails silently, and silent failure invites magical thinking.
+
+## What the calendar does to budgets
+
+Seasonal thinking changes where money goes. Instead of spreading a thin budget evenly across twelve months, I concentrate effort ahead of the two or three peaks that carry the year. Research, writing, photography, and technical fixes land in the quiet months when attention is available and rates face less pressure. Peak months get a smaller share: monitoring, accuracy checks, and customer service support. The total spend can stay identical. Only the timing changes, and timing is the variable that decides whether the spend meets demand or chases demand that already left.
+
+## The penalty for starting late is paid in advertising
+
+When organic rankings miss a season, the gap does not stay empty. The business buys the same buyers through ads, at auction prices, against every other late starter doing the identical thing. Peak season advertising is the most expensive way to rent attention that early SEO work could have earned outright. I have watched firms spend heavily for one frantic quarter and keep nothing afterward: no rankings, no links, no page with a year of history. The following year the same firm faced the same auction, because renting demand leaves no asset behind.
+
+## History compounds for pages that stay live
+
+A seasonal page that survives between peaks carries advantages a fresh page cannot copy. The address holds links earned in earlier years. The page has a record of satisfying searchers during real demand, which is the strongest evidence a ranking system can collect. Each annual refresh adds depth: better answers, current details, photography from the latest season, and lessons from actual customers. After three cycles, a well kept page becomes genuinely hard to displace, and that moat was built mostly by refusing to delete and restart.
+
+## How I put the doctrine to work
+
+I start by naming the peaks honestly, including the uncomfortable truth about which season pays the bills. Then I count backward from each peak far enough to cover writing, publishing, indexing, and the slow weeks while a page earns trust. Work that cannot fit inside that count gets cut rather than rushed, because a smaller set of ready pages beats a larger set of almost ready ones. Finally, I protect peak weeks from projects: no migrations, no redesign launches, no experiments with templates while the money is arriving.
+
+## Questions I hear about SEO and seasons
+
+### Does seasonality apply to business services too?
+
+Yes, although the peaks follow budget cycles, hiring rounds, and fiscal year ends instead of weather. A service with no obvious season usually still has a quarter when buyers finally act.
+
+### How far ahead should I start for a major peak?
+
+I count back at least one full season for a new page, and longer for a new site with little history. Refreshing a proven page needs less lead time than launching a new one.
+
+### Is paid search a fair substitute for one missed season?
+
+Paid placements can rescue revenue for a single peak, and sometimes that rescue is worth buying. The bill buys no lasting position, so I treat ads as a bridge while early work matures.
+
+The calendar will run next year exactly as predictably as the calendar ran this year. [Talk with me about building ahead of the peak that pays](https://gerriscorp.com/contact/).
+
+## Want me to handle this for you?
+
+This guide shows you how to do it yourself. If you'd rather hand it to someone who does this work for clients, I'm glad to help: tell me what's happening and I'll tell you where I'd start.
+
+[Book a 30 minute call](https://calendly.com/chrisabraham/30) [Call +1 202-352-5051](tel:+12023525051) [Email chris@gerriscorp.com](mailto:chris@gerriscorp.com)
+
+If your company hires through Upwork, you'll find me [there as well](https://www.upwork.com/freelancers/chrisjabraham).
+
+## Suggested next
+
+Where to go from here: [How to transcribe recordings privately on your own Linux machine](https://gerriscorp.com/guides/private-transcription-linux/) covers the neighboring ground.
+
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+
+
+---
+
 Source: https://gerriscorp.com/services/git-based-websites/
 Updated: 2026-12-12
 
@@ -11205,7 +11455,7 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 ## Suggested next
 
-Where to go from here: [Strategic advisory and briefings](https://gerriscorp.com/services/advisory/) covers the neighboring ground.
+Where to go from here: [Content the crawler never sees](https://gerriscorp.com/services/crawler-visibility/) covers the neighboring ground.
 
 Updated December 12, 2026
 
@@ -11213,7 +11463,7 @@ Updated December 12, 2026
 ---
 
 Source: https://gerriscorp.com/sitemap/
-Updated: 2026-12-14
+Updated: 2026-12-22
 
 # Site map
 
@@ -11359,6 +11609,9 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 - [When two problems hit at once, keep them on separate tracks](https://gerriscorp.com/guides/two-problems-at-once/): When a traffic loss has two causes, one blended story produces the wrong fix. How to split the evidence, test each cause alone, and join them only on proof.
 - [How to vet an influencer or creator before your brand pays them](https://gerriscorp.com/guides/vet-an-influencer/): A provenance check for creators before a sponsorship: the archive, the audience, the disclosures, the claims, and what the FTC holds the brand responsible for.
 - [Build a website incident timeline before changing code](https://gerriscorp.com/guides/website-incident-timeline/): Reconstruct a website failure with dated observations, release records, cache checks, and competing explanations before choosing the next repair to make.
+- [The seasonal SEO calendar for the 2027 selling year](https://gerriscorp.com/guides/seasonal-seo-calendar/): I plan seasonal SEO a full season early. This month by month calendar shows when I build, publish, refresh, and keep pages for the 2027 selling year.
+- [Marketing the seasonal trades across the whole year](https://gerriscorp.com/guides/marketing-seasonal-trades/): I market snow, roofing, pool, plumbing, heating, and building work on a yearly cycle. Here is how I plan campaigns around the season each trade sells in.
+- [SEO is a seasonal game and the calendar always wins](https://gerriscorp.com/guides/seo-is-a-seasonal-game/): Search demand follows the weather, the holidays, and the school year. I argue that SEO rewards early builders and punishes anyone who starts at peak.
 
 ## Case studies
 - [Magento store: product content Googlebot never saw](https://gerriscorp.com/case-studies/ecommerce-rendering/): How Chris Abraham traced a Magento and Hyvä store's falling traffic to Alpine.js sections that never rendered for Googlebot, and kept two problems apart.
@@ -11395,17 +11648,17 @@ Every page on this site, grouped by section, with a one-line summary of each. Se
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated December 14, 2026
+Updated December 22, 2026
 
 
 ---
 
 Source: https://gerriscorp.com/site-index/
-Updated: 2026-12-14
+Updated: 2026-12-22
 
 # Index
 
-Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 518 headings drawn from 152 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
+Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 521 headings drawn from 155 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
 
 Names of people run surname first, and "See also" leads to neighboring headings. Short definitions live in the [glossary](https://gerriscorp.com/guides/glossary/), and the [site map](https://gerriscorp.com/sitemap/) lists every page by section.
 
@@ -12294,6 +12547,11 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - manipulating AI answers, [Search in 2026](https://gerriscorp.com/guides/search-in-2026/), [Self-Ranking Lists](https://gerriscorp.com/guides/self-ranking-lists/)
 - manual actions, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/), [Structured Data](https://gerriscorp.com/guides/structured-data/)
 - Markdown copies of pages, [AI Search](https://gerriscorp.com/services/ai-search/)
+- marketing seasonal trades, **[Marketing Seasonal Trades](https://gerriscorp.com/guides/marketing-seasonal-trades/)**. *See also* [seasonal businesses](https://gerriscorp.com/site-index/#ix-seasonal-businesses)
+  - roofing and pools, [Marketing Seasonal Trades](https://gerriscorp.com/guides/marketing-seasonal-trades/)
+  - winter services, [Marketing Seasonal Trades](https://gerriscorp.com/guides/marketing-seasonal-trades/)
+  - winterization, [Marketing Seasonal Trades](https://gerriscorp.com/guides/marketing-seasonal-trades/)
+
 - MCP (Model Context Protocol), **[Core Web Vitals with MCP](https://gerriscorp.com/guides/core-web-vitals-mcp/)**
 - Mea maxima culpa marketing, **[Reputation Management Requires Change](https://gerriscorp.com/guides/reputation-management-requires-change/)**. *See also* [reputation management](https://gerriscorp.com/site-index/#ix-reputation-management)
 - Memes.org, [About](https://gerriscorp.com/about/)
@@ -12617,6 +12875,11 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - change freeze at peak, [Seasonal Retailer](https://gerriscorp.com/case-studies/seasonal-retailer/)
   - reverification timing, [Seasonal Retailer](https://gerriscorp.com/case-studies/seasonal-retailer/)
 
+- seasonal SEO calendar, **[Seasonal SEO Calendar](https://gerriscorp.com/guides/seasonal-seo-calendar/)**. *See also* [seasonality](https://gerriscorp.com/site-index/#ix-seasonality)
+  - month by month planning, [Seasonal SEO Calendar](https://gerriscorp.com/guides/seasonal-seo-calendar/)
+  - refresh or retire, [Seasonal SEO Calendar](https://gerriscorp.com/guides/seasonal-seo-calendar/)
+  - September holiday build, [Seasonal SEO Calendar](https://gerriscorp.com/guides/seasonal-seo-calendar/)
+
 - seasonality, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)
 - SEC (Securities and Exchange Commission), [Vet an AI Vendor](https://gerriscorp.com/guides/ai-vendor-pitch/)
 - second opinions, [Services](https://gerriscorp.com/services/), [Advisory](https://gerriscorp.com/services/advisory/)
@@ -12655,6 +12918,10 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - recrawl after release, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/)
   - redirects in configuration, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/)
   - structured data in components, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/)
+
+- SEO is a seasonal game, **[SEO Is a Seasonal Game](https://gerriscorp.com/guides/seo-is-a-seasonal-game/)**. *See also* [seasonality](https://gerriscorp.com/site-index/#ix-seasonality)
+  - building a season ahead, [SEO Is a Seasonal Game](https://gerriscorp.com/guides/seo-is-a-seasonal-game/)
+  - demand waves, [SEO Is a Seasonal Game](https://gerriscorp.com/guides/seo-is-a-seasonal-game/)
 
 - SEO plugins, switched off, **[Indexing Recovery](https://gerriscorp.com/case-studies/indexing-recovery/)**
 - SEO superpower, **[The SEO Superpower](https://gerriscorp.com/guides/seo-superpower/)**
@@ -12950,4 +13217,4 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated December 14, 2026
+Updated December 22, 2026

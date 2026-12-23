@@ -32,6 +32,6 @@ Scope and fees are settled in conversation, once I understand the problem. Choos
 
 ## Suggested next
 
-Where to go from here: [Strategic advisory and briefings](https://gerriscorp.com/services/advisory/) covers the neighboring ground.
+Where to go from here: [Content the crawler never sees](https://gerriscorp.com/services/crawler-visibility/) covers the neighboring ground.
 
 Updated December 12, 2026

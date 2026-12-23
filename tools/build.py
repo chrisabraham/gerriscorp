@@ -120,6 +120,9 @@ FILES += ["guides/ai-agents-on-your-website", "guides/ai-agents-one-repository",
 # first person plural throughout, which the checks below reject, so it cannot
 # join the build until its copy gets a voice pass. It stays live as committed.
 
+# Seasonal guides, December 22, 2026.
+FILES += ["guides/seasonal-seo-calendar", "guides/marketing-seasonal-trades", "guides/seo-is-a-seasonal-game"]
+
 # The git-based websites page, December 12, 2026: first rank of Search and site performance.
 FILES += ["services/git-based-websites"]
 SERVICE_GROUPS[1][1].insert(0, "services/git-based-websites/")

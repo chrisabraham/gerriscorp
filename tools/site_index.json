@@ -8324,6 +8324,72 @@
    "subs": {},
    "see": [],
    "main": []
+  },
+  "seasonal SEO calendar": {
+   "kind": "topic",
+   "pages": [
+    "guides/seasonal-seo-calendar"
+   ],
+   "subs": {
+    "month by month planning": [
+     "guides/seasonal-seo-calendar"
+    ],
+    "September holiday build": [
+     "guides/seasonal-seo-calendar"
+    ],
+    "refresh or retire": [
+     "guides/seasonal-seo-calendar"
+    ]
+   },
+   "see": [
+    "seasonality"
+   ],
+   "main": [
+    "guides/seasonal-seo-calendar"
+   ]
+  },
+  "marketing seasonal trades": {
+   "kind": "topic",
+   "pages": [
+    "guides/marketing-seasonal-trades"
+   ],
+   "subs": {
+    "winter services": [
+     "guides/marketing-seasonal-trades"
+    ],
+    "roofing and pools": [
+     "guides/marketing-seasonal-trades"
+    ],
+    "winterization": [
+     "guides/marketing-seasonal-trades"
+    ]
+   },
+   "see": [
+    "seasonal businesses"
+   ],
+   "main": [
+    "guides/marketing-seasonal-trades"
+   ]
+  },
+  "SEO is a seasonal game": {
+   "kind": "topic",
+   "pages": [
+    "guides/seo-is-a-seasonal-game"
+   ],
+   "subs": {
+    "demand waves": [
+     "guides/seo-is-a-seasonal-game"
+    ],
+    "building a season ahead": [
+     "guides/seo-is-a-seasonal-game"
+    ]
+   },
+   "see": [
+    "seasonality"
+   ],
+   "main": [
+    "guides/seo-is-a-seasonal-game"
+   ]
   }
  },
  "reviewed": [
@@ -8475,6 +8541,9 @@
   "case-studies/redirect-qa",
   "case-studies/webflow-migration",
   "services/git-based-websites",
-  "case-studies/super-size-me-founding-method"
+  "case-studies/super-size-me-founding-method",
+  "guides/seasonal-seo-calendar",
+  "guides/marketing-seasonal-trades",
+  "guides/seo-is-a-seasonal-game"
  ]
 }
