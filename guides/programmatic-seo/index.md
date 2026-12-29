@@ -1,6 +1,6 @@
 > What programmatic SEO is, where database driven pages earn their place, why Google leaves them unindexed, and the playbook that fixes a set at scale.
 >
-> Source: https://gerriscorp.com/guides/programmatic-seo/ · Updated 2026-11-02 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/programmatic-seo/ · Updated 2026-11-02 · By Chris Abraham, Gerris
 
 # Programmatic SEO: what it is, where it works, and why Google ignores it
 
@@ -93,4 +93,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Google Search Central: Managing crawl budget for large sites](https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget)
 - [Google Search Central: Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

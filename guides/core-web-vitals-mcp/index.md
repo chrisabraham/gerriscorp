@@ -1,6 +1,6 @@
 > How to diagnose LCP, INP, and CLS with an AI coding assistant through MCP: Chrome DevTools traces, real-user CrUX data, and Screaming Frog at scale.
 >
-> Source: https://gerriscorp.com/guides/core-web-vitals-mcp/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/core-web-vitals-mcp/ · Updated 2026-10-15 · By Chris Abraham, Gerris
 
 # Diagnosing Core Web Vitals with MCP and an AI coding assistant
 
@@ -82,4 +82,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Chrome for Developers: CrUX API](https://developer.chrome.com/docs/crux/api)
 - [Screaming Frog: SEO Spider configuration (MCP server and PageSpeed Insights)](https://www.screamingfrog.co.uk/seo-spider/user-guide/configuration/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

@@ -1,6 +1,6 @@
 > Gerris audits how AI answers describe your business, corrects the sources they rely on across Google, ChatGPT, Perplexity, and Gemini, and measures monthly.
 >
-> Source: https://gerriscorp.com/services/ai-visibility/ · Updated 2026-11-29 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/ai-visibility/ · Updated 2026-11-29 · By Chris Abraham, Gerris
 
 # Your customers meet an AI answer before they meet you. I help you check whether it names you.
 

@@ -1,6 +1,6 @@
 > A Magento 2 store lost 44 percent of its clicks. A crawl of 12,263 URLs showed it was not broken but diluted, with thousands of clone and orphan pages.
 >
-> Source: https://gerriscorp.com/case-studies/magento-traffic-loss/ · Updated 2026-12-09 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/magento-traffic-loss/ · Updated 2026-12-09 · By Chris Abraham, Gerris
 
 # Magento store: a traffic loss diagnosed as dilution, not damage
 
@@ -31,6 +31,6 @@ Stage 1 closed on November 28, 2026, at the client's word, with implementation i
 
 Where to go from here: [Built with Codex and Claude Code](https://gerriscorp.com/case-studies/built-with-claude-code/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated December 9, 2026

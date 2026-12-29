@@ -1,6 +1,6 @@
 > What the ADA expects of business websites, the six fixes that cover most of the risk, what to skip, and why the same work improves search, AI answers, trust.
 >
-> Source: https://gerriscorp.com/guides/ada-website-compliance/ · Updated 2026-10-06 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/ada-website-compliance/ · Updated 2026-10-06 · By Chris Abraham, Gerris
 
 # ADA website compliance for businesses: lower risk, better SEO
 
@@ -80,4 +80,4 @@ Where to go from here: [Marketing the seasonal trades across the whole year](htt
 - [WebAIM: The WebAIM Million, 2026 report](https://webaim.org/projects/million/)
 - [Overlay Fact Sheet](https://overlayfactsheet.com/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

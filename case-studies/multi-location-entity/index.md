@@ -1,6 +1,6 @@
 > A custom closets brand with locations in several states and one website: Chris Abraham separated the parent brand from its first location in schema.
 >
-> Source: https://gerriscorp.com/case-studies/multi-location-entity/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/multi-location-entity/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Multi-location brand: untangling the parent from its first location
 
@@ -44,6 +44,6 @@ Delivered. See [multi-location and connected businesses](https://gerriscorp.com/
 
 Where to go from here: [Programmatic site: managing crawling and indexing at scale](https://gerriscorp.com/case-studies/programmatic-indexing/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 5, 2026

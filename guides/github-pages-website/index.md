@@ -1,6 +1,6 @@
 > A business website on GitHub Pages with a wholesale Cloudflare domain and an AI doing the typing: hosting $0, about $10 a year all in. Steps and limits.
 >
-> Source: https://gerriscorp.com/guides/github-pages-website/ · Updated 2026-11-03 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/github-pages-website/ · Updated 2026-11-03 · By Chris Abraham, Gerris
 
 # A Real Business Website for the Price of a Domain Name
 
@@ -106,4 +106,4 @@ Where to go from here: [Podcasting as an investment in being found by AI search]
 - [Cloudflare Docs: Manage DNS records](https://developers.cloudflare.com/dns/manage-dns-records/)
 - [GitHub Pricing](https://github.com/pricing)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

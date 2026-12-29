@@ -1,6 +1,6 @@
 > Pages that look complete to visitors and empty to Google and AI crawlers: how Chris Abraham finds the cause on Magento, WordPress, and React sites.
 >
-> Source: https://gerriscorp.com/services/crawler-visibility/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/crawler-visibility/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Content the crawler never sees
 

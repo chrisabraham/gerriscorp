@@ -1,6 +1,6 @@
 > Gerris states its founding method here: paid placement routed to third party content, first exercised in the 2004 Super Size Me counter campaign for McDonald's.
 >
-> Source: https://gerriscorp.com/case-studies/super-size-me-founding-method/ · Updated 2026-12-14 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/super-size-me-founding-method/ · Updated 2026-12-14 · By Chris Abraham, Gerris
 
 # The Founding Method: Rosslyn, 2004
 
@@ -22,6 +22,6 @@ The campaign's documentary status is stated plainly. The published record of McD
 
 Where to go from here: [Four static sites: a speed and AI crawler pass in one afternoon](https://gerriscorp.com/case-studies/four-site-speed-pass/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated December 14, 2026

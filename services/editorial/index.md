@@ -1,6 +1,6 @@
 > I write articles, essays, and pages in your voice from your own material, then check every name, date, number, and quote against its source before it goes live.
 >
-> Source: https://gerriscorp.com/services/editorial/ · Updated 2026-12-12 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/editorial/ · Updated 2026-12-12 · By Chris Abraham, Gerris
 
 # Fact-checked writing in your voice
 

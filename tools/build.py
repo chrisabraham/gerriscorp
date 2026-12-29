@@ -131,7 +131,7 @@ SERVICE_GROUPS[1][1].insert(0, "services/git-based-websites/")
 MIN_WORDS = {"guide": 700, "service": 450, "case": 250, "page": 250}
 TODAY = datetime.date.today().isoformat()
 os.chdir(os.path.join(os.path.dirname(__file__), ".."))
-AUTHOR = "https://chrisabraham.com/#person"
+AUTHOR = "https://christopherabraham.com/#person"  # one Person @id across the fleet (Kay, Dec 29, 2026)
 # Contact details: the only ones the site publishes. Change EMAIL here to switch every page.
 EMAIL = "chris@gerriscorp.com"
 PHONE = "+1 202-352-5051"
@@ -218,7 +218,7 @@ def site_map_body():
 pages.append(finish({
     "name": "Site Map", "src": "(generated)", "path": "sitemap/", "tab": "sitemap/", "kind": "page",
     "title": "Site map of gerriscorp.com: every page, with a summary",
-    "description": "A complete map of gerriscorp.com: every service, guide, and case study by Chris Abraham at Gerris Corp, grouped by section with a one line summary.",
+    "description": "A complete map of gerriscorp.com: every service, guide, and case study by Chris Abraham at Gerris, grouped by section with a one line summary.",
     "body": site_map_body()}))
 
 
@@ -283,7 +283,7 @@ def site_index_body():
 
 pages.append(finish({
     "name": "Index", "src": "(generated)", "path": "site-index/", "tab": "site-index/", "kind": "page",
-    "title": "Index of the people, tools, and problems on Gerris Corp",
+    "title": "Index of the people, tools, and problems on Gerris",
     "description": "An A to Z index of gerriscorp.com: the people, companies, tools, standards, and technical problems the pages cover, with links to every page on each one.",
     "body": site_index_body()}))
 by_path = {p["path"]: p for p in pages}
@@ -384,16 +384,17 @@ AREA_SERVED = ([{"@type": "AdministrativeArea", "name": "Washington, DC metropol
                + ["Worldwide"])
 ADDRESS = {"@type": "PostalAddress", "addressLocality": "Arlington", "addressRegion": "VA", "postalCode": "22204",
            "addressCountry": "US"}
-HOME = {"@type": "Place", "@id": SITE + "#place", "name": "South Arlington, Arlington, Virginia",
-        "alternateName": ["Arlington Heights, Arlington, Virginia", "Arlington, VA 22204"],
+HOME = {"@type": "Place", "@id": SITE + "#place", "name": "South Arlington, Virginia",
+        "alternateName": ["South Arlington, Arlington, Virginia", "Arlington Heights, Arlington, Virginia", "Arlington, VA 22204"],
         "address": ADDRESS, "geo": {"@type": "GeoCoordinates", "latitude": 38.86, "longitude": -77.10},
         "containedInPlace": {"@type": "AdministrativeArea", "name": "Arlington County, Virginia",
                              "containedInPlace": {"@type": "State", "name": "Virginia"}}}
 ORG = {
-    "@type": "ProfessionalService", "@id": SITE + "#org", "name": "Gerris Corp",
-    "alternateName": ["Gerris"], "url": SITE, "logo": SITE + "logo.png", "image": SITE + "social-card.png",
+    "@type": "ProfessionalService", "@id": SITE + "#org", "name": "Gerris",
+    "legalName": "Gerris Corp", "url": SITE, "logo": SITE + "logo.png", "image": SITE + "social-card.png",
     "description": "Chris Abraham's consultancy: fractional technical leadership, developer specs and QA, AI tools and automation, project rescue, technical SEO, site speed, migrations, AI search visibility, and reputation management.",
     "foundingDate": "2012", "founder": {"@id": AUTHOR}, "employee": {"@id": AUTHOR},
+    "subOrganization": [{"@id": "https://gerris.ai/#organization"}, {"@id": "https://gerris.io/#organization"}],
     "slogan": "Experienced help for the digital work your business needs done",
     "email": EMAIL, "telephone": "+1-202-352-5051",
     "address": ADDRESS, "location": {"@id": SITE + "#place"},
@@ -409,10 +410,10 @@ ORG = {
     "publishingPrinciples": SITE + "standards/",
 }
 PERSON = {
-    "@type": "Person", "@id": AUTHOR, "name": "Chris Abraham", "alternateName": "Christopher Abraham",
+    "@type": "Person", "@id": AUTHOR, "name": "Chris Abraham", "alternateName": ["Christopher Abraham", "Christopher James Abraham"],
     "image": {"@type": "ImageObject", "url": SITE + "chris-abraham.jpg", "width": 320, "height": 320,
-              "caption": "Chris Abraham, founder of Gerris Corp"},
-    "url": "https://chrisabraham.com/", "jobTitle": "Founder and principal consultant",
+              "caption": "Chris Abraham, founder of Gerris"},
+    "url": "https://christopherabraham.com/", "jobTitle": "Founder and principal consultant",
     "worksFor": {"@id": SITE + "#org"},
     "alumniOf": [{"@type": "CollegeOrUniversity", "name": "The George Washington University",
                   "sameAs": "https://en.wikipedia.org/wiki/George_Washington_University"},
@@ -425,17 +426,14 @@ PERSON = {
                       "skills": "Technical SEO, developer specifications, Git, Linux, Cloudflare, migrations, AI search, AI tools and automation"},
     "knowsAbout": KNOWS,
     "email": EMAIL, "telephone": "+1-202-352-5051",
-    "sameAs": ["https://chrisabraham.com/", "https://gerris.ai/", "https://gerris.io/", "https://gerriscorp.com/",
-               "https://christopherabraham.com/", "https://chrisabraham.net/", "https://thechrisabrahamshow.com/",
-               "https://objectivedailynews.com/", "https://www.upwork.com/freelancers/chrisjabraham", "https://hillmole.com/", "https://mastodon.social/@chrisa",
-               "https://www.youtube.com/@ChrisAbrahamShow", "https://adage.com/author/chris-abraham/1797"],
+    "sameAs": ["https://chrisabraham.com/", "https://christopherabraham.com/", "https://gerriscorp.com/", "https://gerris.ai/", "https://gerris.io/", "https://gerrisgbp.com/", "https://chrisabraham.net/", "https://thechrisabrahamshow.com/", "https://objectivedailynews.com/", "https://www.linkedin.com/in/chrisabraham", "https://x.com/chrisabraham", "https://github.com/chrisabraham", "https://www.upwork.com/freelancers/chrisjabraham", "https://www.youtube.com/@ChrisAbrahamShow", "https://www.youtube.com/chrisabraham", "https://mastodon.social/@chrisa", "https://www.reddit.com/user/chrisabraham/", "https://muckrack.com/chrisabraham", "https://www.huffpost.com/author/chris-abraham", "https://biznology.com/author/chrisabraham/", "https://rheingold.com/Associates/team_abraham.html", "https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20", "https://chrisabraham.substack.com/", "https://hillmole.com/"],
 }
-WEBSITE = {"@type": "WebSite", "@id": SITE + "#website", "url": SITE, "name": "Gerris Corp",
-           "alternateName": "Gerris", "inLanguage": "en-US", "publisher": {"@id": SITE + "#org"},
+WEBSITE = {"@type": "WebSite", "@id": SITE + "#website", "url": SITE, "name": "Gerris",
+           "inLanguage": "en-US", "publisher": {"@id": SITE + "#org"},
            "publishingPrinciples": SITE + "standards/"}
 
 
-ORG["hasOfferCatalog"] = {"@type": "OfferCatalog", "name": "Gerris Corp services", "itemListElement": [
+ORG["hasOfferCatalog"] = {"@type": "OfferCatalog", "name": "Gerris services", "itemListElement": [
     {"@type": "OfferCatalog", "name": title, "itemListElement": [
         {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": SITE + path + "#service", "name": by_path[path]["h1"],
                                            "url": SITE + path}} for path in paths]}
@@ -558,7 +556,7 @@ def body_html(p, *, contents=True):
         body += f"""
 <aside class="author-box" aria-label="About the author">
   <img src="{r}chris-abraham.jpg" width="72" height="72" alt="">
-  <p>Written by <a href="{r}about/">Chris Abraham</a>, founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. <a href="{r}standards/">Editorial standards</a> · <a href="https://www.upwork.com/freelancers/chrisjabraham">Upwork profile</a></p>
+  <p>Written by <a href="{r}about/">Chris Abraham</a>, founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. <a href="{r}standards/">Editorial standards</a> · <a href="https://www.upwork.com/freelancers/chrisjabraham">Upwork profile</a></p>
 </aside>"""
     if p["kind"] != "guide":
         body += f'\n<p class="updated">Updated <time datetime="{p["updated"]}">{nice(p["updated"])}</time></p>'
@@ -628,9 +626,9 @@ def keywords(p):
     if p.get("keywords"):
         return p["keywords"]
     if p["path"] == "":
-        return KEYWORDS_HOME + ", Gerris Corp, Chris Abraham"
+        return KEYWORDS_HOME + ", Gerris, Chris Abraham"
     own = [p["name"]] if p["kind"] in ("service", "guide", "case") else []
-    terms = own + [KEYWORDS_SECTION.get(p["tab"], "technical SEO consultant"), "Gerris Corp", "Chris Abraham"]
+    terms = own + [KEYWORDS_SECTION.get(p["tab"], "technical SEO consultant"), "Gerris", "Chris Abraham"]
     return ", ".join(dict.fromkeys(terms))
 
 # Per-page share cards (tools/cards.py): the water strider, the logo's colors, Gerris orange.
@@ -698,7 +696,7 @@ def render(p):
 <link rel="sitemap" type="application/xml" href="{r}sitemap.xml">
 <meta name="theme-color" content="#ffffff">{GA}{MAILERLITE}{SPECULATION}{RELME}
 <link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
-<meta property="og:site_name" content="Gerris Corp">
+<meta property="og:site_name" content="Gerris">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{e(p["title"])}">
@@ -740,7 +738,7 @@ def render(p):
 </main>
 <footer class="site-footer">
   <p><a href="mailto:{EMAIL}">{EMAIL}</a>&nbsp;· <a href="tel:{TEL}">{PHONE}</a>&nbsp;· <a href="https://calendly.com/chrisabraham/30">Book a call</a>&nbsp;· <a href="https://www.upwork.com/freelancers/chrisjabraham">Upwork</a>&nbsp;· <a href="https://www.youtube.com/@ChrisAbrahamShow">YouTube</a></p>
-  <p>© {TODAY[:4]} Gerris Corp, Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}standards/">Standards</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>&nbsp;· <a href="https://gerris.io/">Gerris.io</a>&nbsp;· <a href="https://christopherabraham.com/">christopherabraham.com</a>&nbsp;· <a href="https://chrisabraham.net/">chrisabraham.net</a>&nbsp;· <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a>&nbsp;· <a href="https://objectivedailynews.com/">Objective Daily News</a></p>
+  <p>© {TODAY[:4]} Gerris Corp, South Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}standards/">Standards</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>&nbsp;· <a href="https://gerris.io/">Gerris.io</a>&nbsp;· <a href="https://christopherabraham.com/">christopherabraham.com</a>&nbsp;· <a href="https://chrisabraham.net/">chrisabraham.net</a>&nbsp;· <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a>&nbsp;· <a href="https://objectivedailynews.com/">Objective Daily News</a></p>
   <p>Licensed <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> except where noted: copy, adapt, and share this work with attribution to Gerris&nbsp;Corp and a&nbsp;link.</p>
   <div class="ml-embedded" data-form="ElPrLi"></div>
 </footer>
@@ -804,7 +802,7 @@ for p in pages:
     os.makedirs(p["path"] or ".", exist_ok=True)
     open(os.path.join(p["path"], "index.html"), "w", encoding="utf-8").write(render(p))
     # No YAML front matter: Jekyll would convert the file to HTML instead of serving it as Markdown.
-    md = (f"> {p['description']}\n>\n> Source: {p['url']} · Updated {p['updated']} · By Chris Abraham, Gerris Corp\n\n"
+    md = (f"> {p['description']}\n>\n> Source: {p['url']} · Updated {p['updated']} · By Chris Abraham, Gerris\n\n"
           + markdown(p) + "\n")
     open(os.path.join(p["path"], "index.md"), "w", encoding="utf-8").write(md)
 
@@ -888,7 +886,7 @@ open("sitemap.xsl", "w", encoding="utf-8").write(f"""<?xml version="1.0" encodin
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="robots" content="noindex"/>
-<title>XML sitemap: Gerris Corp</title>
+<title>XML sitemap: Gerris</title>
 <style>{CSS}</style>
 </head>
 <body>
@@ -1029,9 +1027,9 @@ open(".well-known/security.txt", "w", encoding="utf-8").write(
 sections = [("Services", [by_path["services/"]])] + [(title, [by_path[x] for x in paths]) for title, paths in SERVICE_GROUPS] + [
     ("Guides", [p for p in pages if p["tab"] == "guides/"]),
     ("About and working together", [p for p in pages if p["tab"] in ("", "case-studies/", "about/", "work-with-me/", "contact/", "sitemap/", "site-index/", "privacy/")])]
-llms = f"""# Gerris Corp
+llms = f"""# Gerris
 
-> {ORG["description"]} Run by Chris Abraham in Arlington, Virginia. Chris has built websites since 1994; Gerris Corp was founded in 2012.
+> {ORG["description"]} Run by Chris Abraham in South Arlington, Virginia. Chris has built websites since 1994; Gerris (legally Gerris Corp) was founded in 2012.
 
 Every engagement starts with a prepaid diagnostic. Contact: {EMAIL}, {PHONE}, https://calendly.com/chrisabraham/30, or https://www.upwork.com/freelancers/chrisjabraham. Each link below goes to the Markdown version of a page; the HTML version is the same URL without index.md.
 """ + "".join(f"\n## {title}\n\n" + "".join(f"- [{p['h1']}]({p['url']}index.md): {p['description']}\n" for p in group)
@@ -1040,7 +1038,7 @@ Every engagement starts with a prepaid diagnostic. Contact: {EMAIL}, {PHONE}, ht
 
 - [Full text of this site]({SITE}llms-full.txt)
 - [Chris Abraham's personal site](https://chrisabraham.com/)
-- [Gerris AI](https://gerris.ai/): the AI search visibility practice of Gerris Corp.
+- [Gerris AI](https://gerris.ai/): the AI search visibility practice of Gerris.
 - [Gerris.io](https://gerris.io/): repo-native website operations, the git-based-sites practice.
 - [Christopher Abraham](https://christopherabraham.com/): Chris Abraham's SEO consultancy site.
 - [Chris Abraham's weblog](https://chrisabraham.net/)
@@ -1049,7 +1047,7 @@ Every engagement starts with a prepaid diagnostic. Contact: {EMAIL}, {PHONE}, ht
 """
 open("llms.txt", "w", encoding="utf-8").write(llms)
 open("llm.txt", "w", encoding="utf-8").write(llms)
-full = (f"# Gerris Corp: full text of gerriscorp.com\n\n> {ORG['description']}\n> Built {TODAY}. "
+full = (f"# Gerris: full text of gerriscorp.com\n\n> {ORG['description']}\n> Built {TODAY}. "
         "Quote freely with attribution and a link to the source page.\n")
 for p in pages:
     full += f"\n\n---\n\nSource: {p['url']}\nUpdated: {p['updated']}\n\n" + markdown(p) + "\n"

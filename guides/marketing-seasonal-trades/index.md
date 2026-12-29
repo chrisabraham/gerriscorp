@@ -1,6 +1,6 @@
 > I market snow, roofing, pool, plumbing, heating, and building work on a yearly cycle. Here is how I plan campaigns around the season each trade sells in.
 >
-> Source: https://gerriscorp.com/guides/marketing-seasonal-trades/ · Updated 2026-12-22 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/marketing-seasonal-trades/ · Updated 2026-12-22 · By Chris Abraham, Gerris
 
 # Marketing the seasonal trades across the whole year
 
@@ -76,4 +76,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 Where to go from here: [How to freeze an old website as static HTML without losing a single link](https://gerriscorp.com/guides/freeze-old-website/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

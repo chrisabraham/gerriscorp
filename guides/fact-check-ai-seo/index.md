@@ -1,6 +1,6 @@
 > A claim by claim method for checking polished AI answers about SEO, using a real exchange about brand names in page titles and what the evidence supports.
 >
-> Source: https://gerriscorp.com/guides/fact-check-ai-seo/ · Updated 2026-10-13 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/fact-check-ai-seo/ · Updated 2026-10-13 · By Chris Abraham, Gerris
 
 # How to fact check a confident AI answer about SEO before you act on it
 
@@ -59,4 +59,4 @@ Where to go from here: [hreflang for English-language sites serving the US, UK, 
 - [Google Search Central: Influencing your title links in search results](https://developers.google.com/search/docs/appearance/title-link)
 - [Zyppy: Google rewrites 61% of page title tags, a study of 80,959 titles from early 2022](https://zyppy.com/seo/google-title-rewrites/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

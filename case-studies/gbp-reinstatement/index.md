@@ -1,6 +1,6 @@
 > A hypnotherapy practice's suspended Google Business Profile, reinstated in February 2025 after Chris Abraham reviewed the listing and built a documented appeal.
 >
-> Source: https://gerriscorp.com/case-studies/gbp-reinstatement/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/gbp-reinstatement/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Therapy practice: a suspended Google Business Profile reinstated
 
@@ -36,6 +36,6 @@ Every case is different, and Google decides each one on its own schedule. That's
 
 Where to go from here: [Multi-location brand: untangling the parent from its first location](https://gerriscorp.com/case-studies/multi-location-entity/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 5, 2026

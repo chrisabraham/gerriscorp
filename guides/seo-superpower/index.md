@@ -1,6 +1,6 @@
 > Repositories and AI coding assistants help SEOs ship fixes. How Git, OpenAI Codex, Claude Code, and GitHub Copilot connect search findings to changes in code.
 >
-> Source: https://gerriscorp.com/guides/seo-superpower/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/seo-superpower/ · Updated 2026-10-15 · By Chris Abraham, Gerris
 
 # Repositories plus super intelligence: the SEO superpower nobody told you to learn
 
@@ -64,4 +64,4 @@ Where to go from here: [How to transcribe recordings privately on your own Linux
 - [Anthropic: Claude Code overview](https://code.claude.com/docs/en/overview)
 - [GitHub Docs: GitHub Copilot on GitHub.com](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

@@ -1,6 +1,6 @@
 > A bilingual WordPress review site indexed on Bing but barely in Google: Chris Abraham traced it to consent blocking that left article tabs empty.
 >
-> Source: https://gerriscorp.com/case-studies/consent-blocking/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/consent-blocking/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # WordPress media site: a consent banner hiding every article
 
@@ -33,6 +33,6 @@ Consent platforms are now on almost every site, and their default settings can h
 
 Where to go from here: [Reusable-packaging company: a Shopify to Webflow migration, audited on both sides of launch](https://gerriscorp.com/case-studies/webflow-migration/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 5, 2026

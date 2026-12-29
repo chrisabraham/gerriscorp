@@ -1,6 +1,6 @@
 > Anonymized case studies from Chris Abraham: JavaScript rendering failures, migrations, developer specs, app takeovers, multi-location schema, and data cleanup.
 >
-> Source: https://gerriscorp.com/case-studies/ · Updated 2026-12-09 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/ · Updated 2026-12-09 · By Chris Abraham, Gerris
 
 # Case studies
 

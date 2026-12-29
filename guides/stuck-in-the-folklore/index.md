@@ -1,6 +1,6 @@
 > A reader asked which tier of the AI search avoid list traps most teams. The answer is tier two, folklore: purchasable ritual in the shape of a mechanism.
 >
-> Source: https://gerriscorp.com/guides/stuck-in-the-folklore/ · Updated 2026-10-27 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/stuck-in-the-folklore/ · Updated 2026-10-27 · By Chris Abraham, Gerris
 
 # Where Teams Get Stuck in AI Search: The Folklore Tier
 
@@ -49,4 +49,4 @@ Where to go from here: [How to write a privacy policy your website can keep](htt
 ## References
 - [Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

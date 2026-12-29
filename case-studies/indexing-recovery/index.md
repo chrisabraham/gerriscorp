@@ -1,6 +1,6 @@
 > A WooCommerce health testing store lost indexing, traffic, and AI referrals after its SEO plugin was briefly disabled: how the recovery was checked.
 >
-> Source: https://gerriscorp.com/case-studies/indexing-recovery/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/indexing-recovery/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Health-testing store: recovering after an SEO plugin outage
 
@@ -33,6 +33,6 @@ Recovery checks under way, with possible next steps including redirects, merchan
 
 Where to go from here: [Consumer brand: taking over a stalled React application](https://gerriscorp.com/case-studies/app-takeover/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 5, 2026

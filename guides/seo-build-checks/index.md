@@ -1,6 +1,6 @@
 > Automated SEO checks that run on every build and pull request: titles, descriptions, canonicals, noindex, schema, sitemaps, headings, and links, with examples.
 >
-> Source: https://gerriscorp.com/guides/seo-build-checks/ · Updated 2026-10-13 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/seo-build-checks/ · Updated 2026-10-13 · By Chris Abraham, Gerris
 
 # How to add SEO regression tests to your website's build
 
@@ -96,4 +96,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Google Search Central: Control your snippets](https://developers.google.com/search/docs/appearance/snippet)
 - [Google Search Central: General structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

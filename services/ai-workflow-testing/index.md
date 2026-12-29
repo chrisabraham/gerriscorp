@@ -1,6 +1,6 @@
 > Test an AI pilot against real tasks before expanding it. Chris Abraham checks outputs, permissions, failure handling, and evidence with a repeatable test set.
 >
-> Source: https://gerriscorp.com/services/ai-workflow-testing/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/ai-workflow-testing/ · Updated 2026-10-15 · By Chris Abraham, Gerris
 
 # AI workflow testing and acceptance reviews
 

@@ -1,6 +1,6 @@
 > Chris Abraham diagnoses traffic drops, indexing problems, slow pages, and redirect errors with evidence, then works with your developers until the fixes ship.
 >
-> Source: https://gerriscorp.com/services/technical-seo/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/technical-seo/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Technical SEO forensics and fixes
 

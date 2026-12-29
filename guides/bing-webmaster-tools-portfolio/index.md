@@ -1,6 +1,6 @@
 > How I move a whole portfolio of company websites into Bing Webmaster Tools from Search Console, who should own the account, and how to keep it verified.
 >
-> Source: https://gerriscorp.com/guides/bing-webmaster-tools-portfolio/ · Updated 2026-12-29 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/bing-webmaster-tools-portfolio/ · Updated 2026-12-29 · By Chris Abraham, Gerris
 
 # How to put every company website in Bing Webmaster Tools in one sitting
 
@@ -93,4 +93,4 @@ Where to go from here: [Website restore drills](https://gerriscorp.com/guides/re
 - [DuckDuckGo Help Pages: Where results come from](https://duckduckgo.com/duckduckgo-help-pages/results/sources)
 - [IndexNow frequently asked questions](https://www.indexnow.org/faq)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

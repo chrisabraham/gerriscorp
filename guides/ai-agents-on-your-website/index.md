@@ -1,6 +1,6 @@
 > AI agents now browse, fill in forms, and shop for people. How to recognize them, keep your firewall from turning them away, and guard pages from planted text.
 >
-> Source: https://gerriscorp.com/guides/ai-agents-on-your-website/ · Updated 2026-10-28 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/ai-agents-on-your-website/ · Updated 2026-10-28 · By Chris Abraham, Gerris
 
 # AI agents are visitors now, and most websites are not ready
 
@@ -82,4 +82,4 @@ Where to go from here: [Podcast SEO: get every episode found in Google and AI se
 - [OWASP Gen AI Security Project: Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)
 - [PPC Land: Cloudflare pay per answer and September 15 defaults](https://ppc.land/cloudflare-stops-charging-ai-per-crawl-and-starts-paying-per-answer/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

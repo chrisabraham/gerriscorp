@@ -1,6 +1,6 @@
 > Chris Abraham turns a diagnosis into a prioritized developer spec with evidence and acceptance criteria, then verifies on the live site that the fix shipped.
 >
-> Source: https://gerriscorp.com/services/developers/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/developers/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Developer specs and implementation QA
 

@@ -1,6 +1,6 @@
 > Chris Abraham advises founders and executives on AI, search, reputation, and technology, and writes second opinions on rebuilds, migrations, and vendor plans.
 >
-> Source: https://gerriscorp.com/services/advisory/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/advisory/ · Updated 2026-10-26 · By Chris Abraham, Gerris
 
 # Strategic advisory and briefings
 

@@ -1,6 +1,6 @@
 > Chris Abraham builds AI tools and automations for real workflows: human approval on every action, automated tests, secrets outside Git, and tested backups.
 >
-> Source: https://gerriscorp.com/services/ai-automation/ · Updated 2026-12-12 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/ai-automation/ · Updated 2026-12-12 · By Chris Abraham, Gerris
 
 # AI agents and automation, built safely
 

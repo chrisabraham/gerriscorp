@@ -1,6 +1,6 @@
 > Claude Code, Codex, and other agents can share one website repository safely: separate checkouts, fetch first, no force pushes, one rule file, loud checks.
 >
-> Source: https://gerriscorp.com/guides/ai-agents-one-repository/ · Updated 2026-10-28 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/ai-agents-one-repository/ · Updated 2026-10-28 · By Chris Abraham, Gerris
 
 # Several AI agents, one repository: the house rules
 
@@ -73,4 +73,4 @@ Where to go from here: [Starting a podcast to build your brand: what it really t
 - [Git documentation: git-worktree](https://git-scm.com/docs/git-worktree)
 - [Git documentation: git-update-index, --chmod](https://git-scm.com/docs/git-update-index)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

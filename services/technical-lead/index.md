@@ -1,6 +1,6 @@
 > Chris Abraham owns your web stack part time: diagnoses problems, writes specs, directs developers and vendors, ships fixes, and reports in plain English.
 >
-> Source: https://gerriscorp.com/services/technical-lead/ · Updated 2026-10-24 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/technical-lead/ · Updated 2026-10-24 · By Chris Abraham, Gerris
 
 # Fractional technical lead
 

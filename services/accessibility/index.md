@@ -1,6 +1,6 @@
 > Chris Abraham fixes the accessibility barriers in your website templates, tests with keyboards and screen readers, and documents the work for ADA and EAA.
 >
-> Source: https://gerriscorp.com/services/accessibility/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/accessibility/ · Updated 2026-10-26 · By Chris Abraham, Gerris
 
 # Website accessibility remediation
 

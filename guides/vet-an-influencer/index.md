@@ -1,6 +1,6 @@
 > A provenance check for creators before a sponsorship: the archive, the audience, the disclosures, the claims, and what the FTC holds the brand responsible for.
 >
-> Source: https://gerriscorp.com/guides/vet-an-influencer/ · Updated 2026-10-24 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/vet-an-influencer/ · Updated 2026-10-24 · By Chris Abraham, Gerris
 
 # How to vet an influencer or creator before your brand pays them
 
@@ -82,4 +82,4 @@ Where to go from here: [Wikipedia and Wikidata for companies: what a company can
 - [FTC: FTC's Endorsement Guides: What People Are Asking](https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides)
 - [eCFR: Guides Concerning the Use of Endorsements and Testimonials in Advertising, 16 CFR Part 255](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

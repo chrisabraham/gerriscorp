@@ -1,6 +1,6 @@
 > How Chris Abraham traced a Magento and Hyvä store's falling traffic to Alpine.js sections that never rendered for Googlebot, and kept two problems apart.
 >
-> Source: https://gerriscorp.com/case-studies/ecommerce-rendering/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/ecommerce-rendering/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Magento store: product content Googlebot never saw
 
@@ -37,6 +37,6 @@ Diagnosis delivered and the test scoped; implementation sits with the client's c
 
 Where to go from here: [Label printer manufacturer: a redirect plan checked rule by rule after implementation](https://gerriscorp.com/case-studies/redirect-qa/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 5, 2026

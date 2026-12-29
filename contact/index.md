@@ -1,6 +1,6 @@
-> Email Chris Abraham at Gerris Corp with your site, the problem, and your budget, or call or text. Every engagement is scoped in writing before work starts.
+> Email Chris Abraham at Gerris with your site, the problem, and your budget, or call or text. Every engagement is scoped in writing before work starts.
 >
-> Source: https://gerriscorp.com/contact/ · Updated 2026-10-27 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/contact/ · Updated 2026-12-29 · By Chris Abraham, Gerris
 
 # Contact
 
@@ -36,10 +36,10 @@ Tell me what's going on with your site. Include the address, what you're seeing,
 - You'd like a small AI tool built safely, or a second opinion on someone else's plan.
 - Email from your domain is landing in spam.
 
-Gerris Corp is based in South Arlington, Arlington, Virginia 22204, and takes on work from anywhere, with clients so far in the US, Canada, the UK, Ireland, Australia, and New Zealand. I work in US Eastern time and schedule calls across time zones. See [Work With Me](https://gerriscorp.com/work-with-me/) for how engagements run, or the [FAQ](https://gerriscorp.com/faq/).
+Gerris is based in South Arlington, Virginia 22204, and takes on work from anywhere, with clients so far in the US, Canada, the UK, Ireland, Australia, and New Zealand. I work in US Eastern time and schedule calls across time zones. See [Work With Me](https://gerriscorp.com/work-with-me/) for how engagements run, or the [FAQ](https://gerriscorp.com/faq/).
 
 ## Suggested next
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated October 27, 2026
+Updated December 29, 2026

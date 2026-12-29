@@ -1,6 +1,6 @@
 > Reconstruct a website failure with dated observations, release records, cache checks, and competing explanations before choosing the next repair to make.
 >
-> Source: https://gerriscorp.com/guides/website-incident-timeline/ · Updated 2026-10-24 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/website-incident-timeline/ · Updated 2026-10-24 · By Chris Abraham, Gerris
 
 # Build a website incident timeline before changing code
 
@@ -84,4 +84,4 @@ Where to go from here: [Brand mentions in AI answers and why they matter most](h
 ## References
 - [Google Search Console introduction](https://developers.google.com/search/docs/monitor-debug/search-console-start)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

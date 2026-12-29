@@ -1,6 +1,6 @@
 > A label printer maker implemented a 432 rule redirect plan. A QA pass checked 1,080 live URLs against the workbook and returned a short punch list.
 >
-> Source: https://gerriscorp.com/case-studies/redirect-qa/ · Updated 2026-12-09 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/redirect-qa/ · Updated 2026-12-09 · By Chris Abraham, Gerris
 
 # Label printer manufacturer: a redirect plan checked rule by rule after implementation
 
@@ -30,6 +30,6 @@ The full QA report went to the client on November 8, 2026: a 66-page PDF, a Word
 
 Where to go from here: [The Founding Method: Rosslyn, 2004](https://gerriscorp.com/case-studies/super-size-me-founding-method/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated December 9, 2026

@@ -1,6 +1,6 @@
 > How Chris Abraham directs OpenAI Codex and Claude Code, with original Claude Code builds of a tested assistant, a legacy blog migration, and this website.
 >
-> Source: https://gerriscorp.com/case-studies/built-with-claude-code/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/built-with-claude-code/ · Updated 2026-10-15 · By Chris Abraham, Gerris
 
 # Built with Codex and Claude Code
 
@@ -56,6 +56,6 @@ Building software with [AI coding assistants](https://gerriscorp.com/guides/ai-c
 
 Where to go from here: [A founder's public record: tracing AI errors to the pages behind them](https://gerriscorp.com/case-studies/founder-record/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 15, 2026

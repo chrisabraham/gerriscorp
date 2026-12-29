@@ -1,6 +1,6 @@
 > Search demand follows the weather, the holidays, and the school year. I argue that SEO rewards early builders and punishes anyone who starts at peak.
 >
-> Source: https://gerriscorp.com/guides/seo-is-a-seasonal-game/ · Updated 2026-12-22 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/seo-is-a-seasonal-game/ · Updated 2026-12-22 · By Chris Abraham, Gerris
 
 # SEO is a seasonal game and the calendar always wins
 
@@ -72,4 +72,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 Where to go from here: [A Real Business Website for the Price of a Domain Name](https://gerriscorp.com/guides/github-pages-website/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

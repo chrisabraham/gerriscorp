@@ -1,6 +1,6 @@
 > How gerriscorp.com handles your information: Google Analytics for visit statistics, no advertising or tracking cookies in the UK and EU, and email you send me.
 >
-> Source: https://gerriscorp.com/privacy/ · Updated 2026-10-16 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/privacy/ · Updated 2026-10-16 · By Chris Abraham, Gerris
 
 # Privacy
 

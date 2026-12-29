@@ -1,6 +1,6 @@
 > What SPF, DKIM, and DMARC records do, example records, the Gmail, Yahoo, and Microsoft sender requirements, and how to reach DMARC enforcement safely.
 >
-> Source: https://gerriscorp.com/guides/email-authentication/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/email-authentication/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # SPF, DKIM, and DMARC for every domain that sends email
 
@@ -87,4 +87,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [RFC 7489: DMARC](https://www.rfc-editor.org/rfc/rfc7489)
 - [Google Workspace Admin Help: Email sender guidelines](https://support.google.com/a/answer/81126)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

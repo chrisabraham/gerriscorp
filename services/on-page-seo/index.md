@@ -1,6 +1,6 @@
 > Chris Abraham makes each page say plainly what it covers: titles, descriptions, headings, internal links, images, and structured data, written and published.
 >
-> Source: https://gerriscorp.com/services/on-page-seo/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/on-page-seo/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # On-page SEO
 

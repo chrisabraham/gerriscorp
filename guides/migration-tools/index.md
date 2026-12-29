@@ -1,6 +1,6 @@
 > The tools that carry a website migration safely: crawlers, Search Console, redirect testing, crawl comparison, and analytics, with the job each one does.
 >
-> Source: https://gerriscorp.com/guides/migration-tools/ · Updated 2026-10-13 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/migration-tools/ · Updated 2026-10-13 · By Chris Abraham, Gerris
 
 # The SEO tools for a website migration, and the job each one does
 
@@ -70,4 +70,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Screaming Frog: How to compare crawls](https://www.screamingfrog.co.uk/seo-spider/tutorials/how-to-compare-crawls/)
 - [Next.js: redirects](https://nextjs.org/docs/app/api-reference/config/next-config-js/redirects)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

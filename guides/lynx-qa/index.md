@@ -1,6 +1,6 @@
 > How to use the Lynx text browser to check content, links, and noindex tags across a whole site before launch, plus online options for teams without a terminal.
 >
-> Source: https://gerriscorp.com/guides/lynx-qa/ · Updated 2026-10-06 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/lynx-qa/ · Updated 2026-10-06 · By Chris Abraham, Gerris
 
 # Lynx for website QA: text browser checks before every launch
 
@@ -108,4 +108,4 @@ Where to go from here: [The seasonal SEO calendar for the 2027 selling year](htt
 - [Microsoft Learn: Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
 - [W3C: Easy checks, a first review of web accessibility](https://www.w3.org/WAI/test-evaluate/preliminary/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

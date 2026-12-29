@@ -1,6 +1,6 @@
 > Thirty years of writing myself into the record taught me what AI search now shows every buyer: who wrote the praise. Provenance is the new reference check.
 >
-> Source: https://gerriscorp.com/guides/citation-provenance/ · Updated 2026-10-27 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/citation-provenance/ · Updated 2026-10-27 · By Chris Abraham, Gerris
 
 # Citation Provenance: Who Really Said That About You
 
@@ -45,4 +45,4 @@ Where to go from here: [Glossary of SEO, AI search, and technical website terms]
 ## References
 - [Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

@@ -1,6 +1,6 @@
-> Practical answers about working with Chris Abraham at Gerris Corp: how projects start, timelines, payment, access, platforms, and confidentiality.
+> Practical answers about working with Chris Abraham at Gerris: how projects start, timelines, payment, access, platforms, and confidentiality.
 >
-> Source: https://gerriscorp.com/faq/ · Updated 2026-12-08 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/faq/ · Updated 2026-12-29 · By Chris Abraham, Gerris
 
 # Frequently asked questions
 
@@ -18,7 +18,7 @@ The first conversation is free and short, enough to tell whether I can help and 
 
 ### Who does the work?
 
-I do, personally, on every engagement. Gerris Corp is my consultancy.
+I do, personally, on every engagement. Gerris is my consultancy.
 
 ### What kinds of clients do you work with?
 
@@ -102,4 +102,4 @@ Something else? [Ask me directly](https://gerriscorp.com/contact/).
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated December 8, 2026
+Updated December 29, 2026

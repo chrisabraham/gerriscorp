@@ -1,6 +1,6 @@
 > Chris Abraham manages crawling and indexing on large and programmatic sites: segmented sitemaps, parameter URLs, index bloat, internal linking, and quality.
 >
-> Source: https://gerriscorp.com/services/large-sites/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/large-sites/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # SEO for large and programmatic sites
 

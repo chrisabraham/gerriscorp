@@ -1,18 +1,18 @@
-> Chris Abraham has built websites since 1994, worked at New Media Strategies and Edelman, and runs Gerris Corp, founded in 2012, from Arlington, Virginia.
+> Chris Abraham has built websites since 1994, worked at New Media Strategies and Edelman, and runs Gerris, founded in 2012, from South Arlington, Virginia.
 >
-> Source: https://gerriscorp.com/about/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/about/ · Updated 2026-12-29 · By Chris Abraham, Gerris
 
 # About Chris Abraham
 
-I'm Chris Abraham. Gerris Corp is my consultancy, and I'm the person who does the work. I've lived in the Washington, DC area since 1988 and work from South Arlington, in Arlington, Virginia. Clients like that I'm a US-based business, and I work with them across the country and the English-speaking world.
+I'm Chris Abraham. Gerris is my consultancy, and I'm the person who does the work. I've lived in the Washington, DC area since 1988 and work from South Arlington, Virginia. Clients like that I'm a US-based business, and I work with them across the country and the English-speaking world.
 
 ## At a glance
-| Business | Gerris Corp, founded in 2012 |
+| Business | Gerris (legally Gerris Corp), founded in 2012 |
 | Principal | Chris Abraham (also Christopher Abraham) |
 | Location | South Arlington (Arlington Heights), Arlington, Virginia 22204, across the river from Washington, DC |
 | Clients | Across the United States and the English-speaking world: Canada, the United Kingdom, Ireland, Australia, and New Zealand |
 | Focus | Technical consulting and direction, developer specs, AI tools built with OpenAI Codex and Claude Code, project rescue, technical SEO, site speed and Cloudflare, Search Console, migrations, AI search visibility |
-| Upwork | Top Rated, 100% Job Success, 132 jobs and 4,155 hours (November 2026) |
+| Upwork | Top Rated, 100% Job Success, 146 jobs and $300K+ earned (December 2026) |
 | Working online since | Building websites since 1994; in digital marketing since 2002 |
 | Education | BA in American Literature, The George Washington University |
 | Contact | [chris@gerriscorp.com](mailto:chris@gerriscorp.com) · [+1 202-352-5051](tel:+12023525051) |
@@ -33,7 +33,7 @@ I provision and harden my own Linux servers on DigitalOcean: key-only SSH, root 
 - Employee number 13 at New Media Strategies, where online reputation management grew up as a practice.
 - Senior account supervisor on Edelman's digital public affairs team in Washington, where I vetted online influencers for a genuine, multi-year track record before clients engaged them.
 - Co-founder of Abraham Harrison, launched with Mark Harrison in 2007.
-- Founder of Gerris Corp, started with Dan Krueger in 2012.
+- Founder of Gerris, started with Dan Krueger in 2012.
 - Reputation and executive privacy work at Reputation.com.
 - In 1996, a member of the Proxima team (later Proxicom) that launched Owens Corning's Pink Panther website, a deep, interactive site with a homeowner discussion forum that took the first BOTI award for Best Web Site Design ([press release, archived](https://web.archive.org/web/19980117033913/http://www.proxicom.com:80/press/owens.html)).
 - Earlier, work with Howard Rheingold at Rheingold Associates, and internet infrastructure work in the Treasury Department's Office of the CIO, on an intranet where the job was the reverse of SEO: keeping every spider and bot out.
@@ -92,4 +92,4 @@ Gerris is distinct from chrisabraham.com: this site covers the consultancy and i
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated October 15, 2026
+Updated December 29, 2026

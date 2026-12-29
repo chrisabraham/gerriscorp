@@ -1,6 +1,6 @@
 > A reusable packaging company moved from Shopify to Webflow. The prelaunch build was blocked in robots.txt, with no sitemap and no analytics installed.
 >
-> Source: https://gerriscorp.com/case-studies/webflow-migration/ · Updated 2026-12-09 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/webflow-migration/ · Updated 2026-12-09 · By Chris Abraham, Gerris
 
 # Reusable-packaging company: a Shopify to Webflow migration, audited on both sides of launch
 
@@ -26,6 +26,6 @@ The migration audit work is complete and the measurements above are the audit's 
 
 Where to go from here: [Magento store: a traffic loss diagnosed as dilution, not damage](https://gerriscorp.com/case-studies/magento-traffic-loss/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated December 9, 2026

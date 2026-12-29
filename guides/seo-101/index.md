@@ -1,6 +1,6 @@
 > SEO from first principles for absolute beginners: how search works, people-first content, E-E-A-T, titles, links, alt text, speed, and accessibility.
 >
-> Source: https://gerriscorp.com/guides/seo-101/ · Updated 2026-10-09 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/seo-101/ · Updated 2026-10-09 · By Chris Abraham, Gerris
 
 # SEO 101: a first principles primer for any website
 
@@ -109,4 +109,4 @@ Where to go from here: [When two problems hit at once, keep them on separate tra
 - [web.dev: Web Vitals](https://web.dev/articles/vitals)
 - [W3C: WCAG 2.2 quick reference](https://www.w3.org/WAI/WCAG22/quickref/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

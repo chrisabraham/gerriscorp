@@ -1,6 +1,6 @@
 > Chris Abraham fixes ecommerce SEO at the template level: product data, duplicate URLs, faceted navigation, product schema, rendering, and migrations.
 >
-> Source: https://gerriscorp.com/services/ecommerce/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/ecommerce/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # E-commerce SEO: templates, catalogs, and product data
 

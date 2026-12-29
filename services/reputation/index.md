@@ -1,6 +1,6 @@
 > Discreet perception management from Chris Abraham: search results, data broker removal, AI answers, and monthly reporting for founders and executives.
 >
-> Source: https://gerriscorp.com/services/reputation/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/reputation/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Reputation and perception management
 

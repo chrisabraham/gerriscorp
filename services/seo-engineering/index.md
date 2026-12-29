@@ -1,6 +1,6 @@
 > On sites built in code, titles, canonicals, sitemaps, redirects, and schema are code. Chris Abraham writes them, tests each build, and checks the release.
 >
-> Source: https://gerriscorp.com/services/seo-engineering/ · Updated 2026-10-13 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/seo-engineering/ · Updated 2026-10-13 · By Chris Abraham, Gerris
 
 # SEO engineering for sites built in code
 

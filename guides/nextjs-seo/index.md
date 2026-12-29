@@ -1,6 +1,6 @@
 > A Next.js App Router SEO checklist: metadata, canonicals, title templates, streamed metadata, sitemap.ts, robots.ts, 308 redirects, real 404s, and schema.
 >
-> Source: https://gerriscorp.com/guides/nextjs-seo/ · Updated 2026-10-13 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/nextjs-seo/ · Updated 2026-10-13 · By Chris Abraham, Gerris
 
 # A Next.js SEO checklist for the App Router
 
@@ -78,4 +78,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Next.js: Link component](https://nextjs.org/docs/app/api-reference/components/link)
 - [Next.js source: HTML limited bot list](https://github.com/vercel/next.js/blob/canary/packages/next/src/shared/lib/router/utils/html-bots.ts)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

@@ -1,6 +1,6 @@
 > What React error 418 and other hydration mismatches are, why Google usually still indexes the page, what they cost in speed and analytics, and how to find them.
 >
-> Source: https://gerriscorp.com/guides/hydration-errors/ · Updated 2026-10-13 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/hydration-errors/ · Updated 2026-10-13 · By Chris Abraham, Gerris
 
 # React hydration errors and what they mean for SEO
 
@@ -71,4 +71,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Google Search Central: Understand the JavaScript SEO basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics)
 - [Next.js: generateMetadata](https://nextjs.org/docs/app/api-reference/functions/generate-metadata)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

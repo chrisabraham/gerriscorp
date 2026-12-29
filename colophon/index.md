@@ -1,6 +1,6 @@
 > How gerriscorp.com is made: the water strider logo by Oliver Uberti, a Plone inspired design, a Python generator, GitHub Pages, and checks every page passes.
 >
-> Source: https://gerriscorp.com/colophon/ · Updated 2026-12-07 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/colophon/ · Updated 2026-12-07 · By Chris Abraham, Gerris
 
 # Colophon
 

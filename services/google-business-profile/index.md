@@ -1,6 +1,6 @@
 > Suspended, unverifiable, or split Google Business Profiles: Chris Abraham starts with a written diagnostic and then scopes any appeal as its own step.
 >
-> Source: https://gerriscorp.com/services/google-business-profile/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/google-business-profile/ · Updated 2026-10-26 · By Chris Abraham, Gerris
 
 # Google Business Profile hard cases
 

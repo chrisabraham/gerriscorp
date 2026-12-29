@@ -1,6 +1,6 @@
 > A recovery plan for a small business whose email lands in spam or bounces: find the listing, fix the cause, request removal, and rebuild your reputation.
 >
-> Source: https://gerriscorp.com/guides/email-blocklist-recovery/ · Updated 2026-10-13 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/email-blocklist-recovery/ · Updated 2026-10-13 · By Chris Abraham, Gerris
 
 # How to get your email off a blocklist and back into the inbox
 
@@ -82,4 +82,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Yahoo Sender Hub: Best practices](https://senders.yahooinc.com/best-practices/)
 - [Barracuda Central: Removal request](https://www.barracudacentral.org/rbl/removal-request)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

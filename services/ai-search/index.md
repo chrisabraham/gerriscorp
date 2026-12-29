@@ -1,6 +1,6 @@
 > How ChatGPT, Claude, Gemini, Perplexity, and Google AI Overviews describe your business, where those answers come from, and the work that improves them.
 >
-> Source: https://gerriscorp.com/services/ai-search/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/ai-search/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # AI search visibility
 

@@ -1,6 +1,6 @@
 > When a traffic loss has two causes, one blended story produces the wrong fix. How to split the evidence, test each cause alone, and join them only on proof.
 >
-> Source: https://gerriscorp.com/guides/two-problems-at-once/ · Updated 2026-10-24 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/two-problems-at-once/ · Updated 2026-10-24 · By Chris Abraham, Gerris
 
 # When two problems hit at once, keep them on separate tracks
 
@@ -80,4 +80,4 @@ Where to go from here: [AI coding assistants on client sites, six months on](htt
 - [Search Console Help: Performance report](https://support.google.com/webmasters/answer/7576553)
 - [Search Console Help: URL Inspection tool](https://support.google.com/webmasters/answer/9012289)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

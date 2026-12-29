@@ -1,6 +1,6 @@
 > AI answers repeat brand associations learned from press, reviews, forums, and directories. A mention carries no link and still shapes what buyers read first.
 >
-> Source: https://gerriscorp.com/guides/brand-mentions-in-ai-answers/ · Updated 2026-12-03 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/brand-mentions-in-ai-answers/ · Updated 2026-12-03 · By Chris Abraham, Gerris
 
 # Brand mentions in AI answers and why they matter most
 
@@ -68,4 +68,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 Where to go from here: [Ranking yourself first in a "best of" list now backfires in AI answers](https://gerriscorp.com/guides/self-ranking-lists/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

@@ -1,6 +1,6 @@
 > A technical and indexing audit for a flat $750, invoiced in advance: full crawl, Search Console and Bing diagnosis, backlink review, and a fix list.
 >
-> Source: https://gerriscorp.com/services/indexing-audit/ · Updated 2026-11-02 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/indexing-audit/ · Updated 2026-11-02 · By Chris Abraham, Gerris
 
 # Indexing audit
 

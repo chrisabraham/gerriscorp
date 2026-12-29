@@ -1,14 +1,21 @@
-> Chris Abraham diagnoses web problems, directs developers, and builds with OpenAI Codex and Claude Code. Consulting, automation, and SEO from Gerris Corp.
+> Chris Abraham diagnoses web problems, directs developers, and builds with OpenAI Codex and Claude Code. Consulting, automation, and SEO from Gerris.
 >
-> Source: https://gerriscorp.com/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/ · Updated 2026-12-29 · By Chris Abraham, Gerris
 
 # Experienced help for the digital work your business needs done
 
 I'm Chris Abraham, and Gerris is my consultancy. I'm the person you call when the technical side of your web presence is a mess and nobody owns it. I find out what's wrong, write the plan, direct the developers, human and AI, ship what I can myself, and explain all of it in plain English.
 
-I've built websites since 1994 and started Gerris in 2012. I'm based in Arlington, Virginia, just outside Washington, DC, and work with clients across the United States and the English-speaking world. Technical SEO is my deepest specialty and often how clients find me: crawling, indexing, site speed, Cloudflare, 301 redirects, Search Console, and migrations. Around that core I work as a fractional technical lead, write developer specs and check what ships, rescue stalled projects, and build small AI tools with OpenAI Codex, Claude Code, and Git.
+I've built websites since 1994 and started Gerris in 2012. I'm based in South Arlington, Virginia, just outside Washington, DC, and work with clients across the United States and the English-speaking world. Technical SEO is my deepest specialty and often how clients find me: crawling, indexing, site speed, Cloudflare, 301 redirects, Search Console, and migrations. Around that core I work as a fractional technical lead, write developer specs and check what ships, rescue stalled projects, and build small AI tools with OpenAI Codex, Claude Code, and Git.
 
 OpenAI Codex and Claude Code are my main coding tools. I also work with GitHub Copilot, Gemini, and Grok, and sometimes Perplexity. I am platform agnostic: the job determines the tool, and I take responsibility for what ships.
+
+## Which Gerris door fits
+- **Gerris, this site:** my consultancy for technical SEO, reputation management, developer direction, and AI tools, when the trouble spans the whole web presence.
+- **[Gerris AI](https://gerris.ai/):** the Gerris practice for AI search visibility, for a business that ChatGPT, Perplexity, or Google's AI Overviews describe wrongly or leave out.
+- **[Gerris.io](https://gerris.io/):** the Gerris practice for websites that live in a Git repository, such as GitHub Pages, Hugo, Jekyll, or Astro sites. It repairs the site you have; it doesn't do new builds, WordPress, or page builders.
+- **[gerrisgbp.com](https://gerrisgbp.com/):** Google Business Profile suspensions, reinstatements, and verification.
+- **[Meritus Media](https://meritusmedia.com/):** a digital PR and marketing agency where I work as a digital strategist, for campaigns where PR leads and search follows.
 
 ## When to call me
 - **Nobody owns the website.** You have a developer, a few vendors, and logins scattered across old inboxes. I can be your [fractional technical lead](https://gerriscorp.com/services/technical-lead/).
@@ -52,4 +59,4 @@ Email [chris@gerriscorp.com](mailto:chris@gerriscorp.com) or call or text [+1 20
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated October 15, 2026
+Updated December 29, 2026

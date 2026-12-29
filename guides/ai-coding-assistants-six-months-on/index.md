@@ -1,6 +1,6 @@
 > What a season of client work taught me about running AI coding assistants with specs, one branch per job, build gates, and read back checks on each claim made.
 >
-> Source: https://gerriscorp.com/guides/ai-coding-assistants-six-months-on/ · Updated 2026-12-03 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/ai-coding-assistants-six-months-on/ · Updated 2026-12-03 · By Chris Abraham, Gerris
 
 # AI coding assistants on client sites, six months on
 
@@ -78,4 +78,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 Where to go from here: [Build a podcast website with Codex or Claude Code, GitHub Pages, and Cloudflare](https://gerriscorp.com/guides/podcast-website/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

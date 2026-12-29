@@ -1,6 +1,6 @@
 > Google is testing rebuilt performance reports for business profiles, with five new sections. I explain what each one tells an owner and what to check monthly.
 >
-> Source: https://gerriscorp.com/guides/google-business-profile-reports/ · Updated 2026-10-24 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/google-business-profile-reports/ · Updated 2026-10-24 · By Chris Abraham, Gerris
 
 # Your Google business reports are getting a new scoreboard
 
@@ -98,4 +98,4 @@ Where to go from here: [How to use AI coding assistants on a business website sa
 - [Search Engine Roundtable](https://www.seroundtable.com/google-business-profiles-new-performance-reports-42367.html)
 - [Chris Abraham](https://chrisabraham.net/2026/10/google-rebuilds-the-scoreboard.html)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

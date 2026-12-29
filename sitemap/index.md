@@ -1,25 +1,25 @@
-> A complete map of gerriscorp.com: every service, guide, and case study by Chris Abraham at Gerris Corp, grouped by section with a one line summary.
+> A complete map of gerriscorp.com: every service, guide, and case study by Chris Abraham at Gerris, grouped by section with a one line summary.
 >
-> Source: https://gerriscorp.com/sitemap/ · Updated 2026-12-29 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/sitemap/ · Updated 2026-12-29 · By Chris Abraham, Gerris
 
 # Site map
 
 Every page on this site, grouped by section, with a one-line summary of each. Search engines read the same list in [sitemap.xml](https://gerriscorp.com/sitemap.xml), and AI tools in [llms.txt](https://gerriscorp.com/llms.txt).
 
 ## Main pages
-- [Experienced help for the digital work your business needs done](https://gerriscorp.com/): Chris Abraham diagnoses web problems, directs developers, and builds with OpenAI Codex and Claude Code. Consulting, automation, and SEO from Gerris Corp.
+- [Experienced help for the digital work your business needs done](https://gerriscorp.com/): Chris Abraham diagnoses web problems, directs developers, and builds with OpenAI Codex and Claude Code. Consulting, automation, and SEO from Gerris.
 - [Services](https://gerriscorp.com/services/): Every Gerris service: fractional technical lead, developer specs, AI automation, project rescue, technical SEO, site speed, migrations, AI search, and more.
 - [Products: the price is part of the page](https://gerriscorp.com/products/): Fixed scope products from Gerris with prices up front: AI answer measurement, Search Console and analytics reports, local visibility, and reinstatement cases.
 - [Guides](https://gerriscorp.com/guides/): Plain, current guides by Chris Abraham to technical SEO, Cloudflare, Core Web Vitals, AI search, migrations, analytics, and email, and the fix for each problem.
 - [Case studies](https://gerriscorp.com/case-studies/): Anonymized case studies from Chris Abraham: JavaScript rendering failures, migrations, developer specs, app takeovers, multi-location schema, and data cleanup.
-- [About Chris Abraham](https://gerriscorp.com/about/): Chris Abraham has built websites since 1994, worked at New Media Strategies and Edelman, and runs Gerris Corp, founded in 2012, from Arlington, Virginia.
+- [About Chris Abraham](https://gerriscorp.com/about/): Chris Abraham has built websites since 1994, worked at New Media Strategies and Edelman, and runs Gerris, founded in 2012, from South Arlington, Virginia.
 - [What I can take on in your stack, layer by layer](https://gerriscorp.com/stack/): Every layer of a website Chris Abraham works in, from Linux servers and DNS to repositories, build pipelines, rendering, schema, and data, with proof for each.
 - [Work with me](https://gerriscorp.com/work-with-me/): How engagements with Chris Abraham work: a paid diagnostic first, then implementation, migration reviews, advisory, or support, all tracked in writing.
-- [Testimonials from clients, partners, and peers](https://gerriscorp.com/testimonials/): What clients, partners, students, and peers have said about my campaigns, outreach, strategy, and teaching, from Gerris Corp and the Abraham Harrison years.
-- [Frequently asked questions](https://gerriscorp.com/faq/): Practical answers about working with Chris Abraham at Gerris Corp: how projects start, timelines, payment, access, platforms, and confidentiality.
+- [Testimonials from clients, partners, and peers](https://gerriscorp.com/testimonials/): What clients, partners, students, and peers have said about my campaigns, outreach, strategy, and teaching, from Gerris and the Abraham Harrison years.
+- [Frequently asked questions](https://gerriscorp.com/faq/): Practical answers about working with Chris Abraham at Gerris: how projects start, timelines, payment, access, platforms, and confidentiality.
 - [Editorial standards](https://gerriscorp.com/standards/): How Chris Abraham writes the guides and case studies on gerriscorp.com: firsthand work, cited documentation, checked AI drafts, anonymous clients, corrections.
 - [Colophon](https://gerriscorp.com/colophon/): How gerriscorp.com is made: the water strider logo by Oliver Uberti, a Plone inspired design, a Python generator, GitHub Pages, and checks every page passes.
-- [Contact](https://gerriscorp.com/contact/): Email Chris Abraham at Gerris Corp with your site, the problem, and your budget, or call or text. Every engagement is scoped in writing before work starts.
+- [Contact](https://gerriscorp.com/contact/): Email Chris Abraham at Gerris with your site, the problem, and your budget, or call or text. Every engagement is scoped in writing before work starts.
 - [Privacy](https://gerriscorp.com/privacy/): How gerriscorp.com handles your information: Google Analytics for visit statistics, no advertising or tracking cookies in the UK and EU, and email you send me.
 - [Index](https://gerriscorp.com/site-index/): an A to Z list of the people, companies, tools, and problems the site covers, each linked to its pages.
 

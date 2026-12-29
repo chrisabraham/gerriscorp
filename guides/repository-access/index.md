@@ -1,6 +1,6 @@
 > A safe setup for letting an SEO consultant into your GitHub or GitLab repository: one repo, the Read role first, reviewed pull requests, and no secrets.
 >
-> Source: https://gerriscorp.com/guides/repository-access/ · Updated 2026-10-13 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/repository-access/ · Updated 2026-10-13 · By Chris Abraham, Gerris
 
 # How to give an outside SEO safe access to your code repository
 
@@ -79,4 +79,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Netlify Docs: Deploy Previews](https://docs.netlify.com/site-deploys/deploy-previews/)
 - [Vercel Docs: Preview deployments](https://vercel.com/docs/deployments/preview-deployments)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

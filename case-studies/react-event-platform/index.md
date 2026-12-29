@@ -1,6 +1,6 @@
 > A Create React App event platform with 2,000 pages Google never found: Chris Abraham wrote a 13 page developer spec ranked P0 to P3 and verified the fixes.
 >
-> Source: https://gerriscorp.com/case-studies/react-event-platform/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/react-event-platform/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # React event platform: 2,000 pages Google couldn't reach
 
@@ -32,6 +32,6 @@ Reports delivered and acknowledged; verification of the developer's fixes in pro
 
 Where to go from here: [Magento store: product content Googlebot never saw](https://gerriscorp.com/case-studies/ecommerce-rendering/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 5, 2026

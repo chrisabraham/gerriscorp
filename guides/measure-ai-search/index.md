@@ -1,6 +1,6 @@
 > Build an honest AI search report that separates citations, referral visits, and leads using Bing Webmaster Tools, GA4, repeatable checks, and clear limits.
 >
-> Source: https://gerriscorp.com/guides/measure-ai-search/ · Updated 2026-11-29 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/measure-ai-search/ · Updated 2026-11-29 · By Chris Abraham, Gerris
 
 # How to measure AI search citations, referrals, and actual leads
 
@@ -91,4 +91,4 @@ Where to go from here: [Core Web Vitals explained: LCP, INP, CLS, and the fixes 
 - [Google Analytics default channel groups](https://support.google.com/analytics/answer/9756891)
 - [Presscart: AI Search vs. Google AI Overviews 2026 Citation Benchmark](https://www.presscart.com/blog/ai-search-citation-benchmark-2026)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

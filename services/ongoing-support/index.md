@@ -1,6 +1,6 @@
 > A set amount of experienced help each month from Chris Abraham: SEO fixes, publishing, Search Console monitoring, troubleshooting, and developer coordination.
 >
-> Source: https://gerriscorp.com/services/ongoing-support/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/ongoing-support/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Ongoing SEO and website support
 

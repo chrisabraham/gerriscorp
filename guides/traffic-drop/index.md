@@ -1,6 +1,6 @@
 > A step-by-step method for finding why organic traffic fell: confirm the drop is real, isolate pages and queries, check updates and indexing, and name the cause.
 >
-> Source: https://gerriscorp.com/guides/traffic-drop/ · Updated 2026-10-06 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/traffic-drop/ · Updated 2026-10-06 · By Chris Abraham, Gerris
 
 # How to diagnose a Google traffic drop in Search Console
 
@@ -79,4 +79,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Google Search Status Dashboard](https://status.search.google.com/)
 - [Search Console Help: Page indexing report](https://support.google.com/webmasters/answer/7440203)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

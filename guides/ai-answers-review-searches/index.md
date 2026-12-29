@@ -1,6 +1,6 @@
 > Google's AI Overviews now answer most review searches. What the machines say about untended businesses, and the audit, sprint, and measurement that fix it.
 >
-> Source: https://gerriscorp.com/guides/ai-answers-review-searches/ · Updated 2026-10-29 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/ai-answers-review-searches/ · Updated 2026-10-29 · By Chris Abraham, Gerris
 
 # When a Customer Asks for the Best, a Machine Answers
 
@@ -58,4 +58,4 @@ Where to go from here: [How to hire and manage developers when you can't read co
 - [Search Engine Land: Google AI Overviews nearly double on commercial keywords (reporting Semrush tracking, 2026)](https://searchengineland.com/google-ai-overviews-nearly-double-commercial-keywords-498078)
 - [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

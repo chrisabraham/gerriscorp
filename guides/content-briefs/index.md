@@ -1,6 +1,6 @@
 > A one page brief that fixes the question, answer, evidence, and limits before anyone writes, so the finished page answers first and holds up when quoted.
 >
-> Source: https://gerriscorp.com/guides/content-briefs/ · Updated 2026-10-14 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/content-briefs/ · Updated 2026-10-14 · By Chris Abraham, Gerris
 
 # How to write a content brief for pages AI search will quote
 
@@ -64,4 +64,4 @@ Where to go from here: [What Cloudflare's cache leaves exposed on a WordPress si
 - [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
 - [Google Search Central: Control your snippets in search results](https://developers.google.com/search/docs/appearance/snippet)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

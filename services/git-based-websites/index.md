@@ -1,6 +1,6 @@
 > Gerris works where your site actually lives: the repository. Repo SEO audits, holistic revisions, build repair, and migration into git, shipped as commits.
 >
-> Source: https://gerriscorp.com/services/git-based-websites/ · Updated 2026-12-12 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/git-based-websites/ · Updated 2026-12-12 · By Chris Abraham, Gerris
 
 # I work in the repository
 

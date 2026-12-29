@@ -1,6 +1,6 @@
 > Eight tests for telling a lasting technology shift from a hype cycle, drawn from online communities, blogs, social media, crypto, and the AI wave of 2026.
 >
-> Source: https://gerriscorp.com/guides/hype-or-shift/ · Updated 2026-10-13 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/hype-or-shift/ · Updated 2026-10-13 · By Chris Abraham, Gerris
 
 # Hype or real shift? Eight tests for judging a new technology wave
 
@@ -60,4 +60,4 @@ Where to go from here: [A Real Business Website for the Price of a Domain Name](
 - [Wikipedia: Gartner hype cycle](https://en.wikipedia.org/wiki/Gartner_hype_cycle)
 - [Stack Overflow: 2025 Developer Survey, AI](https://survey.stackoverflow.co/2025/ai)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

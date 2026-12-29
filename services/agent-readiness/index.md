@@ -1,6 +1,6 @@
 > Chris Abraham runs ChatGPT, Gemini, and other AI agents through your key tasks, then fixes the firewall rules, forms, and markup that stop them before the sale.
 >
-> Source: https://gerriscorp.com/services/agent-readiness/ · Updated 2026-10-28 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/agent-readiness/ · Updated 2026-10-28 · By Chris Abraham, Gerris
 
 # Agent readiness review for your website
 

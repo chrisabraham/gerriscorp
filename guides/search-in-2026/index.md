@@ -1,6 +1,6 @@
 > Every 2026 Google core and spam update with dates, the new spam rule against manipulating AI answers, what Bing and ChatGPT now report, and what to do now.
 >
-> Source: https://gerriscorp.com/guides/search-in-2026/ · Updated 2026-10-09 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/search-in-2026/ · Updated 2026-10-09 · By Chris Abraham, Gerris
 
 # The state of search in 2026: every Google update so far, and the AI shift behind them
 
@@ -79,4 +79,4 @@ Where to go from here: [Turn an SEO audit into developer tickets that get shippe
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/)
 - [OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/docs/bots)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

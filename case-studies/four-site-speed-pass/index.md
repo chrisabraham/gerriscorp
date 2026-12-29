@@ -1,6 +1,6 @@
 > Four static sites I own, measured with mobile Lighthouse, fixed in one afternoon, and measured again: analytics deferred, images resized, robots rules verified.
 >
-> Source: https://gerriscorp.com/case-studies/four-site-speed-pass/ · Updated 2026-10-14 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/four-site-speed-pass/ · Updated 2026-10-14 · By Chris Abraham, Gerris
 
 # Four static sites: a speed and AI crawler pass in one afternoon
 
@@ -53,6 +53,6 @@ A fast site can still carry one expensive habit, and the fix is often a single d
 
 Where to go from here: [Contact data: three cleanups and an AI audit](https://gerriscorp.com/case-studies/data-cleanup/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 14, 2026

@@ -1,6 +1,6 @@
 > The Cloudflare settings that decide whether Googlebot, Bingbot, and AI crawlers can reach your site, plus the caching, HTTPS, and redirect choices that help.
 >
-> Source: https://gerriscorp.com/guides/cloudflare-seo/ · Updated 2026-10-09 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/cloudflare-seo/ · Updated 2026-10-09 · By Chris Abraham, Gerris
 
 # Cloudflare settings that help or hurt SEO and AI crawlers
 
@@ -88,4 +88,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Cloudflare Docs: Cache](https://developers.cloudflare.com/cache/)
 - [Google Search Central: Introduction to robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

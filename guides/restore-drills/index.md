@@ -1,6 +1,6 @@
 > A backup is only proven when you have restored from it. How I run a website restore drill, what to time and record, and the gaps it usually uncovers.
 >
-> Source: https://gerriscorp.com/guides/restore-drills/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/restore-drills/ · Updated 2026-10-26 · By Chris Abraham, Gerris
 
 # Website restore drills
 
@@ -71,4 +71,4 @@ Where to go from here: [Programmatic SEO: what it is, where it works, and why Go
 - [CISA: #StopRansomware Guide (September 2023)](https://www.cisa.gov/stopransomware/ransomware-guide)
 - [NIST: Contingency Planning Guide for Federal Information Systems, SP 800-34 Rev. 1](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

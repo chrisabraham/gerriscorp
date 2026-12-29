@@ -1,6 +1,6 @@
 > Chris Abraham helps you change platforms, domains, or URL structures and keep your search visibility, with URL inventories, 301 redirect maps, and checks.
 >
-> Source: https://gerriscorp.com/services/migrations/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/migrations/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Website migrations
 

@@ -1,6 +1,6 @@
 > Build a reliable publishing workflow for AI search with IndexNow, Bing Webmaster Tools, tested deployments, full-text feeds, and measurable checkpoints.
 >
-> Source: https://gerriscorp.com/guides/indexnow-ai-search/ · Updated 2026-10-12 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/indexnow-ai-search/ · Updated 2026-10-12 · By Chris Abraham, Gerris
 
 # IndexNow, Bing, and a practical AI search workflow for fall 2026
 
@@ -78,4 +78,4 @@ Where to go from here: [How to use AI coding assistants on a business website sa
 - [IndexNow frequently asked questions](https://www.indexnow.org/faq)
 - [Google guidance for AI search features](https://developers.google.com/search/docs/appearance/ai-features)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

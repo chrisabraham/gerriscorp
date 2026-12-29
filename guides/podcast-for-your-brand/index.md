@@ -1,6 +1,6 @@
 > What a podcast does for a personal or business brand, the commitment behind it, and the cheap gear and AI tools that take the friction out of every episode.
 >
-> Source: https://gerriscorp.com/guides/podcast-for-your-brand/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/podcast-for-your-brand/ · Updated 2026-10-15 · By Chris Abraham, Gerris
 
 # Starting a podcast to build your brand: what it really takes
 
@@ -71,4 +71,4 @@ Where to go from here: [Build a website incident timeline before changing code](
 - [YouTube Help: Deliver podcasts using an RSS feed](https://support.google.com/youtube/answer/13525207)
 - [Google NotebookLM](https://notebooklm.google.com/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

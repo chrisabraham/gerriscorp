@@ -1,6 +1,6 @@
 > I plan seasonal SEO a full season early. This month by month calendar shows when I build, publish, refresh, and keep pages for the 2027 selling year.
 >
-> Source: https://gerriscorp.com/guides/seasonal-seo-calendar/ · Updated 2026-12-22 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/seasonal-seo-calendar/ · Updated 2026-12-22 · By Chris Abraham, Gerris
 
 # The seasonal SEO calendar for the 2027 selling year
 
@@ -84,4 +84,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 Where to go from here: [The European Accessibility Act for US companies](https://gerriscorp.com/guides/european-accessibility-act/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

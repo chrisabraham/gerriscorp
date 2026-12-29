@@ -1,6 +1,6 @@
 > I build a podcast a website it owns: every episode on its own page with a transcript, generated from the RSS feed, hosted free, and refreshed every morning.
 >
-> Source: https://gerriscorp.com/services/podcast-sites/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/podcast-sites/ · Updated 2026-10-26 · By Chris Abraham, Gerris
 
 # Podcast websites, built and run for you
 

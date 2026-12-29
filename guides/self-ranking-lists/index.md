@@ -1,6 +1,6 @@
 > How self-ranked best agency lists came to steer AI answers, why Google, Anthropic, and the data now push back, and what earns a real AI recommendation instead.
 >
-> Source: https://gerriscorp.com/guides/self-ranking-lists/ · Updated 2026-10-09 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/self-ranking-lists/ · Updated 2026-10-09 · By Chris Abraham, Gerris
 
 # Ranking yourself first in a "best of" list now backfires in AI answers
 
@@ -62,4 +62,4 @@ Where to go from here: [Where Teams Get Stuck in AI Search: The Folklore Tier](h
 - [Tobe Agency: 12 best AI SEO, AEO and GEO agencies in 2026, scored](https://www.tobeagency.co/learn/12-best-ai-seo-agencies-in-2026-scored-on-what-they-can-prove)
 - [Optimist: The 7 best GEO agencies driving real revenue from AI in 2026](https://www.yesoptimist.com/best-geo-agencies)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

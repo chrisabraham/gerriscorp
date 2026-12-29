@@ -1,6 +1,6 @@
 > Chris Abraham builds a hand-made A to Z index and a plain-language glossary for content-heavy websites, so readers, crawlers, and AI tools can find every topic.
 >
-> Source: https://gerriscorp.com/services/site-index-and-glossary/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/site-index-and-glossary/ · Updated 2026-10-26 · By Chris Abraham, Gerris
 
 # Site indexes and glossaries
 

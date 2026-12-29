@@ -1,6 +1,6 @@
 > Your privacy policy is a promise nobody audits and anyone can hold you to. Inventory the stack first, fix the risky sentences, and keep the policy true.
 >
-> Source: https://gerriscorp.com/guides/privacy-policy-promise/ · Updated 2026-11-28 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/privacy-policy-promise/ · Updated 2026-11-28 · By Chris Abraham, Gerris
 
 # How to write a privacy policy your website can keep
 
@@ -87,4 +87,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 ## References
 - [Federal Trade Commission: FTC to Ban BetterHelp from Revealing Consumers' Data](https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook ; Tucker Ellis LLP: The CIPA Demand Letter Tsunami | https://www.tuckerellis.com/alerts/the-cipa-demand-letter-tsunami-what-you-need-to-know-and-what-you-can-do-about-it/pdf)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

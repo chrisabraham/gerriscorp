@@ -1,6 +1,6 @@
 > How engagements with Chris Abraham work: a paid diagnostic first, then implementation, migration reviews, advisory, or support, all tracked in writing.
 >
-> Source: https://gerriscorp.com/work-with-me/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/work-with-me/ · Updated 2026-10-26 · By Chris Abraham, Gerris
 
 # Work with me
 

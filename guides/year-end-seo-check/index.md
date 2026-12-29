@@ -1,6 +1,6 @@
 > A one-afternoon year-end SEO check for small and midsize sites: indexing, sitemaps, analytics retention, domains and certificates, listings, and AI answers.
 >
-> Source: https://gerriscorp.com/guides/year-end-seo-check/ · Updated 2026-10-07 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/year-end-seo-check/ · Updated 2026-10-07 · By Chris Abraham, Gerris
 
 # The year-end SEO check: one afternoon that protects next year
 
@@ -76,4 +76,4 @@ Where to go from here: [Your Google business reports are getting a new scoreboar
 - [Analytics Help: Data retention](https://support.google.com/analytics/answer/7667196)
 - [Google Business Profile Help: How to set special hours](https://support.google.com/business/answer/6303076)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

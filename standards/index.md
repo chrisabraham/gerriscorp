@@ -1,10 +1,10 @@
 > How Chris Abraham writes the guides and case studies on gerriscorp.com: firsthand work, cited documentation, checked AI drafts, anonymous clients, corrections.
 >
-> Source: https://gerriscorp.com/standards/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/standards/ · Updated 2026-12-29 · By Chris Abraham, Gerris
 
 # Editorial standards
 
-Gerris Corp is one consultant, so every guide, case study, and service page on this site is mine to stand behind. These are the rules I hold them to.
+Gerris is one consultant, so every guide, case study, and service page on this site is mine to stand behind. These are the rules I hold them to.
 
 ## Experience comes first
 
@@ -44,4 +44,4 @@ My background is on the [About page](https://gerriscorp.com/about/), how engagem
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated October 15, 2026
+Updated December 29, 2026

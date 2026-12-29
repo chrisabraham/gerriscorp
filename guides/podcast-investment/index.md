@@ -1,6 +1,6 @@
 > A podcast is an asset that keeps paying. Each episode's notes are copied word for word by hundreds of directories, and AI answers quote them for years to come.
 >
-> Source: https://gerriscorp.com/guides/podcast-investment/ · Updated 2026-10-24 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/podcast-investment/ · Updated 2026-10-24 · By Chris Abraham, Gerris
 
 # Podcasting as an investment in being found by AI search
 
@@ -57,4 +57,4 @@ Where to go from here: [Why business email lands in spam, and how to find the ca
 - [Podcast Index](https://podcastindex.org/)
 - [Apple Podcasts for Podcasters](https://podcasters.apple.com/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

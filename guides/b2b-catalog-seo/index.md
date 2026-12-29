@@ -1,6 +1,6 @@
 > Help technical buyers find specifications, compare parts, and request a useful quote. A B2B catalog SEO guide with a pilot and measurement plan.
 >
-> Source: https://gerriscorp.com/guides/b2b-catalog-seo/ · Updated 2026-10-20 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/b2b-catalog-seo/ · Updated 2026-10-20 · By Chris Abraham, Gerris
 
 # B2B catalog SEO: help the right buyer choose the right part
 
@@ -68,4 +68,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 Where to go from here: [Google Consent Mode v2 for GA4: a practical setup guide](https://gerriscorp.com/guides/ga4-consent-mode/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

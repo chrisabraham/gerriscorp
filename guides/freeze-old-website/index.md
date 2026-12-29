@@ -1,6 +1,6 @@
 > Retire a website stuck on a dead CMS without losing its links: count every URL, keep addresses exactly, handle feeds and query strings, and cut over safely.
 >
-> Source: https://gerriscorp.com/guides/freeze-old-website/ · Updated 2026-10-24 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/freeze-old-website/ · Updated 2026-10-24 · By Chris Abraham, Gerris
 
 # How to freeze an old website as static HTML without losing a single link
 
@@ -106,4 +106,4 @@ Where to go from here: [B2B catalog SEO: help the right buyer choose the right p
 - [Internet Archive: Wayback CDX Server API](https://github.com/internetarchive/wayback/tree/master/wayback-cdx-server)
 - [Cloudflare Docs: Bulk Redirects](https://developers.cloudflare.com/rules/url-forwarding/bulk-redirects/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

@@ -1,6 +1,6 @@
 > A practical workflow for OpenAI Codex, Claude Code, and GitHub Copilot on business websites: written specs, project context, automated checks, and human review.
 >
-> Source: https://gerriscorp.com/guides/ai-coding-assistants/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/ai-coding-assistants/ · Updated 2026-10-15 · By Chris Abraham, Gerris
 
 # How to use AI coding assistants on a business website safely
 
@@ -63,4 +63,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [OpenAI: Codex for code generation](https://developers.openai.com/api/docs/guides/code-generation)
 - [Anthropic: Claude Code overview](https://docs.anthropic.com/en/docs/claude-code/overview)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

@@ -1,6 +1,6 @@
 > Chris Abraham sets up SPF, DKIM, and DMARC, diagnoses deliverability, consolidates domains, and moves DNS and hosting without breaking email or search.
 >
-> Source: https://gerriscorp.com/services/email-and-dns/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/email-and-dns/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Email authentication and DNS
 

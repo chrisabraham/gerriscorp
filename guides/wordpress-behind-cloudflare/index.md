@@ -1,6 +1,6 @@
 > Full-page caching keeps most visitors away from WordPress and MySQL. Here is the traffic that still reaches your server, and how to harden each path it takes.
 >
-> Source: https://gerriscorp.com/guides/wordpress-behind-cloudflare/ · Updated 2026-10-14 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/wordpress-behind-cloudflare/ · Updated 2026-10-14 · By Chris Abraham, Gerris
 
 # What Cloudflare's cache leaves exposed on a WordPress site
 
@@ -58,4 +58,4 @@ Where to go from here: [How to write a company AI use policy](https://gerriscorp
 - [Cloudflare Docs: Cache Rules](https://developers.cloudflare.com/cache/how-to/cache-rules/)
 - [Cloudflare Docs: Rate limiting rules](https://developers.cloudflare.com/waf/rate-limiting-rules/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

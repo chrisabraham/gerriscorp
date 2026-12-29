@@ -1,6 +1,6 @@
 > llms.txt is a plain text file that states what a business is for the machines that read it. What it does, what Google says it does not do, and who reads it.
 >
-> Source: https://gerriscorp.com/guides/llms-txt/ · Updated 2026-11-29 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/llms-txt/ · Updated 2026-11-29 · By Chris Abraham, Gerris
 
 # What is llms.txt, and does Google use it?
 
@@ -63,4 +63,4 @@ Where to go from here: [SEO 101: a first principles primer for any website](http
 - [Google Search Central: Control how your content is used for generative AI at Google](https://developers.google.com/search/docs/fundamentals/gen-ai-controls)
 - [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

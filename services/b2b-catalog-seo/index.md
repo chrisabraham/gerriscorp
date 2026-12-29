@@ -1,6 +1,6 @@
 > B2B catalog SEO for manufacturers and distributors: product specifications, part discovery, crawlable templates, and quote paths tested on a focused pilot.
 >
-> Source: https://gerriscorp.com/services/b2b-catalog-seo/ · Updated 2026-10-20 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/b2b-catalog-seo/ · Updated 2026-10-20 · By Chris Abraham, Gerris
 
 # B2B catalog SEO for manufacturers and distributors
 

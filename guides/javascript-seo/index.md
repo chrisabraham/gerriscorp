@@ -1,6 +1,6 @@
 > A practical test for JavaScript SEO: compare raw and rendered HTML, check Search Console, find content that needs a scroll or click, and fix it on the server.
 >
-> Source: https://gerriscorp.com/guides/javascript-seo/ · Updated 2026-12-08 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/javascript-seo/ · Updated 2026-12-08 · By Chris Abraham, Gerris
 
 # How to tell if JavaScript is hiding your content from Google and AI
 
@@ -82,4 +82,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Google Search Central: JavaScript SEO basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics)
 - [OpenAI: Overview of OpenAI crawlers](https://platform.openai.com/docs/bots)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

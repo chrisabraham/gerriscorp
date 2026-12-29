@@ -1,6 +1,6 @@
 > Migration oversight for a clinical practice leaving WordPress: redirect decisions for every URL, an AI-assisted repository analysis, and a careful disavow.
 >
-> Source: https://gerriscorp.com/case-studies/netlify-migration/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/case-studies/netlify-migration/ · Updated 2026-10-15 · By Chris Abraham, Gerris
 
 # Clinical practice: WordPress to Netlify, with search intact
 
@@ -42,6 +42,6 @@ Migration oversight and post-launch investigation delivered; further work under 
 
 Where to go from here: [WordPress media site: a consent banner hiding every article](https://gerriscorp.com/case-studies/consent-blocking/) covers the neighboring ground.
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
 Updated October 15, 2026

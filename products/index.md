@@ -1,6 +1,6 @@
 > Fixed scope products from Gerris with prices up front: AI answer measurement, Search Console and analytics reports, local visibility, and reinstatement cases.
 >
-> Source: https://gerriscorp.com/products/ · Updated 2026-10-29 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/products/ · Updated 2026-10-29 · By Chris Abraham, Gerris
 
 # Products: the price is part of the page
 

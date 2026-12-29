@@ -1,6 +1,6 @@
 > Chris Abraham works inside agencies' client relationships as a technical SEO and AI search specialist, under NDA, in your Basecamp, with your branding.
 >
-> Source: https://gerriscorp.com/services/agency-partner/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/agency-partner/ · Updated 2026-10-26 · By Chris Abraham, Gerris
 
 # Agency partner and white-label support
 

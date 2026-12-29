@@ -1,6 +1,6 @@
 > Chris Abraham learns how your staff already use AI, writes a two-page policy they will follow, picks the approved tools, and trains the team with real examples.
 >
-> Source: https://gerriscorp.com/services/ai-policy/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/ai-policy/ · Updated 2026-10-26 · By Chris Abraham, Gerris
 
 # AI use policy and staff training
 

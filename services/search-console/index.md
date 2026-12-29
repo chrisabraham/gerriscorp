@@ -1,6 +1,6 @@
 > Chris Abraham sets up Google Search Console and Bing Webmaster Tools properly, reads the indexing reports, and fixes the problems they reveal, page by page.
 >
-> Source: https://gerriscorp.com/services/search-console/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/search-console/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Google Search Console setup, cleanup, and indexing fixes
 

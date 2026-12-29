@@ -1,6 +1,6 @@
 > What happens when a site prunes hundreds of city or area code landing pages: why core pages can drop, how to decide each URL's fate, and how to recover.
 >
-> Source: https://gerriscorp.com/guides/removed-location-pages/ · Updated 2026-10-07 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/removed-location-pages/ · Updated 2026-10-07 · By Chris Abraham, Gerris
 
 # Deleting hundreds of location pages: why core rankings fall, and the fix
 
@@ -69,4 +69,4 @@ Where to go from here: [Podcasting as an investment in being found by AI search]
 - [Google Search Central: How HTTP status codes affect Google's crawlers](https://developers.google.com/search/docs/crawling-indexing/http-network-errors)
 - [Google Search Central: Redirects and Google Search](https://developers.google.com/search/docs/crawling-indexing/301-redirects)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

@@ -1,6 +1,6 @@
 > How data brokers and people search sites get your information, how to opt out, how Google Results about you works, and what California's DROP changes.
 >
-> Source: https://gerriscorp.com/guides/personal-information-removal/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/personal-information-removal/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # How to remove your personal information from data brokers and search
 
@@ -70,4 +70,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [FTC Consumer Advice: People search sites that sell your information](https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information)
 - [California Privacy Protection Agency: Data broker registry](https://cppa.ca.gov/data_broker_registry/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

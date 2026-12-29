@@ -1,6 +1,6 @@
 > Chris Abraham audits GA4 and Search Console data, removes ghost traffic, fixes conversion tracking, and explains what your numbers can and can't actually prove.
 >
-> Source: https://gerriscorp.com/services/analytics/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/analytics/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Analytics and measurement you can trust
 

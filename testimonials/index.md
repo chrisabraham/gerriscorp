@@ -1,10 +1,10 @@
-> What clients, partners, students, and peers have said about my campaigns, outreach, strategy, and teaching, from Gerris Corp and the Abraham Harrison years.
+> What clients, partners, students, and peers have said about my campaigns, outreach, strategy, and teaching, from Gerris and the Abraham Harrison years.
 >
-> Source: https://gerriscorp.com/testimonials/ · Updated 2026-11-20 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/testimonials/ · Updated 2026-12-29 · By Chris Abraham, Gerris
 
 # Testimonials from clients, partners, and peers
 
-These are the words of the people who hired me, worked beside me, or sat in a room while I taught. They come from client testimonials and LinkedIn recommendations collected across Gerris Corp and Abraham Harrison, the firm I co-founded before it. Each one is quoted as its author wrote it, with the author's title as they gave it, shortened where it ran long. Where I cut a passage, an ellipsis marks the cut.
+These are the words of the people who hired me, worked beside me, or sat in a room while I taught. They come from client testimonials and LinkedIn recommendations collected across Gerris and Abraham Harrison, the firm I co-founded before it. Each one is quoted as its author wrote it, with the author's title as they gave it, shortened where it ran long. Where I cut a passage, an ellipsis marks the cut.
 
 ## Campaign clients
 
@@ -204,4 +204,4 @@ As an Amazon Associate I earn from qualifying purchases.
 
 Where to go from here: [Services](https://gerriscorp.com/services/) covers the neighboring ground.
 
-Updated November 20, 2026
+Updated December 29, 2026

@@ -1,6 +1,6 @@
 > Chris Abraham makes sites fast on real phones: Core Web Vitals, image and script optimization, caching, and Cloudflare CDN setup, rules, and redirects.
 >
-> Source: https://gerriscorp.com/services/site-speed/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/site-speed/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # Site speed, Core Web Vitals, and Cloudflare
 

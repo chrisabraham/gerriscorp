@@ -1,6 +1,6 @@
 > Connect your website's services, articles, products, and case studies with an internal linking plan: crawl evidence, clear anchors, and verified changes.
 >
-> Source: https://gerriscorp.com/services/internal-linking/ · Updated 2026-10-15 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/internal-linking/ · Updated 2026-10-15 · By Chris Abraham, Gerris
 
 # Internal linking strategy and implementation
 

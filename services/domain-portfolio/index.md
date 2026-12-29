@@ -1,6 +1,6 @@
 > Chris Abraham inventories every domain a company holds, moves each into a company-owned account, locks it down, and documents renewals, DNS, and access.
 >
-> Source: https://gerriscorp.com/services/domain-portfolio/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/domain-portfolio/ · Updated 2026-10-26 · By Chris Abraham, Gerris
 
 # Domain portfolio audit
 

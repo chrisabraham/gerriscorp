@@ -1,6 +1,6 @@
 > What Google Search Console's Crawled, currently not indexed status means, how it differs from Discovered, and a step-by-step method to find the real cause.
 >
-> Source: https://gerriscorp.com/guides/crawled-not-indexed/ · Updated 2026-10-05 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/crawled-not-indexed/ · Updated 2026-10-05 · By Chris Abraham, Gerris
 
 # "Crawled, currently not indexed": what it means and how to fix it
 
@@ -60,4 +60,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Search Console Help: Page indexing report](https://support.google.com/webmasters/answer/7440203)
 - [Google Search Central: JavaScript SEO basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

@@ -1,6 +1,6 @@
 > Reputation work can push bad results down and build a better record. It cannot outrun the behavior that caused the damage. Change first, then it holds.
 >
-> Source: https://gerriscorp.com/guides/reputation-management-requires-change/ · Updated 2026-11-14 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/reputation-management-requires-change/ · Updated 2026-11-14 · By Chris Abraham, Gerris
 
 # Why reputation management only works when the behavior changes
 
@@ -74,4 +74,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Biznology: Mea maxima culpa marketing](https://biznology.com/2013/02/mea-maxima-culpa-marketing/)
 - [Chris Abraham: Reputation management is not about dressing up mistakes](https://chrisabraham.com/blog/reputation-management-is-not-about-dressing-up-mistakes)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

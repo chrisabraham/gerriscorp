@@ -1,6 +1,6 @@
 > For WordPress sites that are slow, exposed, or costly to keep: Cloudflare page caching, hardening for what the cache can't shield, or a move to static pages.
 >
-> Source: https://gerriscorp.com/services/wordpress-care/ · Updated 2026-10-26 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/wordpress-care/ · Updated 2026-10-26 · By Chris Abraham, Gerris
 
 # WordPress care: caching, hardening, or moving off
 

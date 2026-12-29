@@ -1,6 +1,6 @@
 > How to find out why legitimate business email lands in spam or bounces: authentication results, reputation, blocklists, content, list hygiene, and tools.
 >
-> Source: https://gerriscorp.com/guides/email-deliverability/ · Updated 2026-10-06 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/guides/email-deliverability/ · Updated 2026-10-06 · By Chris Abraham, Gerris
 
 # Why business email lands in spam, and how to find the cause
 
@@ -63,4 +63,4 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 - [Google Workspace Admin Help: Email sender guidelines](https://support.google.com/a/answer/81126)
 - [Yahoo Sender Hub: Best practices](https://senders.yahooinc.com/best-practices/)
 
-Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
+Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

@@ -1,6 +1,6 @@
 > Every layer of a website Chris Abraham works in, from Linux servers and DNS to repositories, build pipelines, rendering, schema, and data, with proof for each.
 >
-> Source: https://gerriscorp.com/stack/ · Updated 2026-12-09 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/stack/ · Updated 2026-12-09 · By Chris Abraham, Gerris
 
 # What I can take on in your stack, layer by layer
 

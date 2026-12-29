@@ -1,6 +1,6 @@
 > Chris Abraham takes over stalled or inherited web projects: inventories code, servers, accounts, and DNS, stabilizes them, and moves sites off dead software.
 >
-> Source: https://gerriscorp.com/services/rescue/ · Updated 2026-10-24 · By Chris Abraham, Gerris Corp
+> Source: https://gerriscorp.com/services/rescue/ · Updated 2026-10-24 · By Chris Abraham, Gerris
 
 # Project rescue, takeovers, and legacy migrations
 
