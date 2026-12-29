@@ -74,7 +74,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to write a privacy policy your website can keep](https://gerriscorp.com/guides/privacy-policy-promise/) covers the neighboring ground.
+Where to go from here: [Why reputation management only works when the behavior changes](https://gerriscorp.com/guides/reputation-management-requires-change/) covers the neighboring ground.
 
 ## References
 - [Google Search Central: Site moves](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)

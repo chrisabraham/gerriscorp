@@ -62,7 +62,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [A website handover needs more than a zip file and a password](https://gerriscorp.com/guides/website-handover/) covers the neighboring ground.
+Where to go from here: [Test an AI pilot with the work it is supposed to do](https://gerriscorp.com/guides/ai-pilot-tests/) covers the neighboring ground.
 
 ## References
 - [ICANN: EPP status codes, what do they mean](https://www.icann.org/resources/pages/epp-status-codes-2014-06-16-en)

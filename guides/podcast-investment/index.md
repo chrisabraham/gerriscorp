@@ -51,7 +51,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to use AI coding assistants on a business website safely](https://gerriscorp.com/guides/ai-coding-assistants/) covers the neighboring ground.
+Where to go from here: [Why business email lands in spam, and how to find the cause](https://gerriscorp.com/guides/email-deliverability/) covers the neighboring ground.
 
 ## References
 - [Podcast Index](https://podcastindex.org/)

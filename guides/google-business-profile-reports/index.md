@@ -92,7 +92,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [How to vet an AI vendor's pitch before you sign anything](https://gerriscorp.com/guides/ai-vendor-pitch/) covers the neighboring ground.
+Where to go from here: [How to use AI coding assistants on a business website safely](https://gerriscorp.com/guides/ai-coding-assistants/) covers the neighboring ground.
 
 ## References
 - [Search Engine Roundtable](https://www.seroundtable.com/google-business-profiles-new-performance-reports-42367.html)

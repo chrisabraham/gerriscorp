@@ -125,6 +125,7 @@ FILES += ["guides/seasonal-seo-calendar", "guides/marketing-seasonal-trades", "g
 
 # The git-based websites page, December 12, 2026: first rank of Search and site performance.
 FILES += ["services/git-based-websites"]
+FILES += ["guides/bing-webmaster-tools-portfolio"]
 SERVICE_GROUPS[1][1].insert(0, "services/git-based-websites/")
 
 MIN_WORDS = {"guide": 700, "service": 450, "case": 250, "page": 250}

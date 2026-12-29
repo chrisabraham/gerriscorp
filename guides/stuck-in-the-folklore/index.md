@@ -44,7 +44,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [AI coding assistants on client sites, six months on](https://gerriscorp.com/guides/ai-coding-assistants-six-months-on/) covers the neighboring ground.
+Where to go from here: [How to write a privacy policy your website can keep](https://gerriscorp.com/guides/privacy-policy-promise/) covers the neighboring ground.
 
 ## References
 - [Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)

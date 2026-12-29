@@ -98,7 +98,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Podcasting as an investment in being found by AI search](https://gerriscorp.com/guides/podcast-investment/) covers the neighboring ground.
+Where to go from here: [B2B catalog SEO: help the right buyer choose the right part](https://gerriscorp.com/guides/b2b-catalog-seo/) covers the neighboring ground.
 
 ## References
 - [Drupal.org: Drupal 7 end of life](https://www.drupal.org/about/drupal-7/d7eol/partners)

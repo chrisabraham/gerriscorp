@@ -73,7 +73,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Wikipedia and Wikidata for companies: what a company can and cannot do](https://gerriscorp.com/guides/wikipedia-and-wikidata-for-companies/) covers the neighboring ground.
+Where to go from here: [AI coding assistants on client sites, six months on](https://gerriscorp.com/guides/ai-coding-assistants-six-months-on/) covers the neighboring ground.
 
 ## References
 - [Google Search Central: Debugging drops in Google Search traffic](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops)

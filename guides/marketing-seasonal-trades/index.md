@@ -74,6 +74,6 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [A Real Business Website for the Price of a Domain Name](https://gerriscorp.com/guides/github-pages-website/) covers the neighboring ground.
+Where to go from here: [How to freeze an old website as static HTML without losing a single link](https://gerriscorp.com/guides/freeze-old-website/) covers the neighboring ground.
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris Corp in Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

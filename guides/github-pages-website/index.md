@@ -95,7 +95,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Your Google business reports are getting a new scoreboard](https://gerriscorp.com/guides/google-business-profile-reports/) covers the neighboring ground.
+Where to go from here: [Podcasting as an investment in being found by AI search](https://gerriscorp.com/guides/podcast-investment/) covers the neighboring ground.
 
 ## References
 - [GitHub Docs: What is GitHub Pages?](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages)

@@ -139,6 +139,7 @@ Every engagement starts with a prepaid diagnostic. Contact: chris@gerriscorp.com
 - [The seasonal SEO calendar for the 2027 selling year](https://gerriscorp.com/guides/seasonal-seo-calendar/index.md): I plan seasonal SEO a full season early. This month by month calendar shows when I build, publish, refresh, and keep pages for the 2027 selling year.
 - [Marketing the seasonal trades across the whole year](https://gerriscorp.com/guides/marketing-seasonal-trades/index.md): I market snow, roofing, pool, plumbing, heating, and building work on a yearly cycle. Here is how I plan campaigns around the season each trade sells in.
 - [SEO is a seasonal game and the calendar always wins](https://gerriscorp.com/guides/seo-is-a-seasonal-game/index.md): Search demand follows the weather, the holidays, and the school year. I argue that SEO rewards early builders and punishes anyone who starts at peak.
+- [How to put every company website in Bing Webmaster Tools in one sitting](https://gerriscorp.com/guides/bing-webmaster-tools-portfolio/index.md): How I move a whole portfolio of company websites into Bing Webmaster Tools from Search Console, who should own the account, and how to keep it verified.
 
 ## About and working together
 

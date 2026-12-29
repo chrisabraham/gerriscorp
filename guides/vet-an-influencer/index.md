@@ -74,7 +74,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Brand mentions in AI answers and why they matter most](https://gerriscorp.com/guides/brand-mentions-in-ai-answers/) covers the neighboring ground.
+Where to go from here: [Wikipedia and Wikidata for companies: what a company can and cannot do](https://gerriscorp.com/guides/wikipedia-and-wikidata-for-companies/) covers the neighboring ground.
 
 ## References
 - [FTC: Trade Regulation Rule on the Use of Consumer Reviews and Testimonials, 16 CFR Part 465 (Federal Register, August 22, 2024; effective October 21, 2024)](https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials)

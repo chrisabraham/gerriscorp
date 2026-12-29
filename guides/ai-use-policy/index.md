@@ -65,7 +65,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [ADA website compliance for businesses: lower risk, better SEO](https://gerriscorp.com/guides/ada-website-compliance/) covers the neighboring ground.
+Where to go from here: [Lynx for website QA: text browser checks before every launch](https://gerriscorp.com/guides/lynx-qa/) covers the neighboring ground.
 
 ## References
 - [NIST: AI Risk Management Framework 1.0 (Jan 26, 2023)](https://www.nist.gov/itl/ai-risk-management-framework)

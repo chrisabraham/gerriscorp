@@ -64,7 +64,7 @@ If your company hires through Upwork, you'll find me [there as well](https://www
 
 ## Suggested next
 
-Where to go from here: [Lynx for website QA: text browser checks before every launch](https://gerriscorp.com/guides/lynx-qa/) covers the neighboring ground.
+Where to go from here: [Starting a podcast to build your brand: what it really takes](https://gerriscorp.com/guides/podcast-for-your-brand/) covers the neighboring ground.
 
 ## References
 - [AGENTS.md: a simple, open format for guiding coding agents](https://agents.md/)
