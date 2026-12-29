@@ -426,7 +426,7 @@ PERSON = {
                       "skills": "Technical SEO, developer specifications, Git, Linux, Cloudflare, migrations, AI search, AI tools and automation"},
     "knowsAbout": KNOWS,
     "email": EMAIL, "telephone": "+1-202-352-5051",
-    "sameAs": ["https://chrisabraham.com/", "https://christopherabraham.com/", "https://gerriscorp.com/", "https://gerris.ai/", "https://gerris.io/", "https://gerrisgbp.com/", "https://chrisabraham.net/", "https://thechrisabrahamshow.com/", "https://objectivedailynews.com/", "https://www.linkedin.com/in/chrisabraham", "https://x.com/chrisabraham", "https://github.com/chrisabraham", "https://www.upwork.com/freelancers/chrisjabraham", "https://www.youtube.com/@ChrisAbrahamShow", "https://www.youtube.com/chrisabraham", "https://mastodon.social/@chrisa", "https://www.reddit.com/user/chrisabraham/", "https://muckrack.com/chrisabraham", "https://www.huffpost.com/author/chris-abraham", "https://biznology.com/author/chrisabraham/", "https://rheingold.com/Associates/team_abraham.html", "https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20", "https://chrisabraham.substack.com/", "https://hillmole.com/"],
+    "sameAs": ["https://chrisabraham.com/", "https://christopherabraham.com/", "https://gerriscorp.com/", "https://gerris.ai/", "https://gerris.io/", "https://gerrisgbp.com/", "https://chrisabraham.net/", "https://objectivedailynews.com/", "https://www.linkedin.com/in/chrisabraham", "https://x.com/chrisabraham", "https://github.com/chrisabraham", "https://www.upwork.com/freelancers/chrisjabraham", "https://www.youtube.com/chrisabraham", "https://mastodon.social/@chrisa", "https://www.reddit.com/user/chrisabraham/", "https://muckrack.com/chrisabraham", "https://www.huffpost.com/author/chris-abraham", "https://biznology.com/author/chrisabraham/", "https://rheingold.com/Associates/team_abraham.html", "https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20", "https://chrisabraham.substack.com/", "https://hillmole.com/"],
 }
 WEBSITE = {"@type": "WebSite", "@id": SITE + "#website", "url": SITE, "name": "Gerris",
            "inLanguage": "en-US", "publisher": {"@id": SITE + "#org"},
@@ -737,8 +737,8 @@ def render(p):
 {body_html(p)}
 </main>
 <footer class="site-footer">
-  <p><a href="mailto:{EMAIL}">{EMAIL}</a>&nbsp;· <a href="tel:{TEL}">{PHONE}</a>&nbsp;· <a href="https://calendly.com/chrisabraham/30">Book a call</a>&nbsp;· <a href="https://www.upwork.com/freelancers/chrisjabraham">Upwork</a>&nbsp;· <a href="https://www.youtube.com/@ChrisAbrahamShow">YouTube</a></p>
-  <p>© {TODAY[:4]} Gerris Corp, South Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}standards/">Standards</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>&nbsp;· <a href="https://gerris.io/">Gerris.io</a>&nbsp;· <a href="https://christopherabraham.com/">christopherabraham.com</a>&nbsp;· <a href="https://chrisabraham.net/">chrisabraham.net</a>&nbsp;· <a href="https://thechrisabrahamshow.com/">The Chris Abraham Show</a>&nbsp;· <a href="https://objectivedailynews.com/">Objective Daily News</a></p>
+  <p><a href="mailto:{EMAIL}">{EMAIL}</a>&nbsp;· <a href="tel:{TEL}">{PHONE}</a>&nbsp;· <a href="https://calendly.com/chrisabraham/30">Book a call</a>&nbsp;· <a href="https://www.upwork.com/freelancers/chrisjabraham">Upwork</a>&nbsp;· <a href="https://www.youtube.com/chrisabraham">YouTube</a></p>
+  <p>© {TODAY[:4]} Gerris Corp, South Arlington,&nbsp;Virginia&nbsp;· <a href="{r}faq/">FAQ</a>&nbsp;· <a href="{r}standards/">Standards</a>&nbsp;· <a href="{r}privacy/">Privacy</a>&nbsp;· <a href="{r}sitemap/">Site map</a>&nbsp;· <a href="{r}site-index/">Index</a>&nbsp;· <a href="{r}guides/glossary/">Glossary</a>&nbsp;· <a href="{r}colophon/">Colophon</a>&nbsp;· <a href="{r}llms.txt">llms.txt</a>&nbsp;· <a href="{r}rss.xml">RSS</a>&nbsp;· <a href="https://chrisabraham.com/">chrisabraham.com</a>&nbsp;· <a href="https://gerris.ai/">Gerris AI</a>&nbsp;· <a href="https://gerris.io/">Gerris.io</a>&nbsp;· <a href="https://christopherabraham.com/">christopherabraham.com</a>&nbsp;· <a href="https://chrisabraham.net/">chrisabraham.net</a>&nbsp;· <a href="https://objectivedailynews.com/">Objective Daily News</a></p>
   <p>Licensed <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> except where noted: copy, adapt, and share this work with attribution to Gerris&nbsp;Corp and a&nbsp;link.</p>
   <div class="ml-embedded" data-form="ElPrLi"></div>
 </footer>
@@ -1042,7 +1042,6 @@ Every engagement starts with a prepaid diagnostic. Contact: {EMAIL}, {PHONE}, ht
 - [Gerris.io](https://gerris.io/): repo-native website operations, the git-based-sites practice.
 - [Christopher Abraham](https://christopherabraham.com/): Chris Abraham's SEO consultancy site.
 - [Chris Abraham's weblog](https://chrisabraham.net/)
-- [The Chris Abraham Show](https://thechrisabrahamshow.com/)
 - [Objective Daily News](https://objectivedailynews.com/)
 """
 open("llms.txt", "w", encoding="utf-8").write(llms)
