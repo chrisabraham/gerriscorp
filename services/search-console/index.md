@@ -23,6 +23,10 @@ The report that explains why pages aren't in Google: "Crawled, currently not ind
 
 Clicks, impressions, and positions by query and page, which show what you rank for, what's slipping, and which pages earn impressions without clicks because their titles undersell them.
 
+### Generative AI performance
+
+December 2026 adds detailed impressions, clicks, CTR, grouped queries, and AI impression share to Google's separate generative AI reporting. I check available filters and property eligibility, compare the correct time periods, and use the Search Analytics API's generative AI scope where an export is warranted. Query-level rows and average position are not available in that scope. Bing AI Performance and Topics Portfolio provide separate citation evidence; I keep these measures separate from inquiries and analytics traffic. See my [measurement guide](https://gerriscorp.com/guides/measure-ai-search/). The Search generative AI eligibility control is not a switch for hiding report data.
+
 ### URL Inspection
 
 The live test shows the HTML Google rendered for a page, which is how I prove whether content is visible to Googlebot.

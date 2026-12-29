@@ -1,10 +1,10 @@
 > Build an honest AI search report that separates citations, referral visits, and leads using Bing Webmaster Tools, GA4, repeatable checks, and clear limits.
 >
-> Source: https://gerriscorp.com/guides/measure-ai-search/ · Updated 2026-11-29 · By Chris Abraham, Gerris
+> Source: https://gerriscorp.com/guides/measure-ai-search/ · Updated 2026-12-29 · By Chris Abraham, Gerris
 
 # How to measure AI search citations, referrals, and actual leads
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 12, 2026 · Updated November 29, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 12, 2026 · Updated December 29, 2026
 
 An AI answer mentions your business. Someone sends a screenshot. Another person asks whether revenue has increased. Those are three different observations, and a useful report keeps them separate. I would build a small measurement routine around citations, identifiable visits, and business outcomes, with a note explaining what each source can and cannot see.
 
@@ -20,7 +20,7 @@ I would avoid combining these into an invented visibility score. A score can hid
 
 Bing Webmaster Tools provides an AI Performance report for Microsoft Copilot, Bing, and selected partner experiences. Microsoft's June 2026 update added preview capabilities for intent, topic, citation share, and period comparisons. These are provider observations, not a census of every AI product.
 
-Review the cited pages and the retrieval queries associated with them. A [grounding](https://gerriscorp.com/guides/glossary/#grounding) query reflects the system's search for supporting material; do not present it as a verbatim customer question. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.
+Review the cited pages and the retrieval queries associated with them. A [grounding](https://gerriscorp.com/guides/glossary/#grounding) query reflects the system's search for supporting material; do not present it as a verbatim customer question. The October Topics Portfolio beta groups topics and compares visibility and changes over time; use it to prioritize content gaps, not infer traffic. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.
 
 Microsoft defines citation share around the citations for a particular grounding query. It is not traffic share or a content quality score. When reporting a change, retain the dates and scope of the comparison. A movement may reflect demand, system changes, or other sources as well as your own revisions.
 
@@ -36,9 +36,11 @@ For links you control in a campaign, consistent tagging can help attribution. Yo
 
 ## Keep Google's reporting distinct
 
-Google documents traffic from its AI search features within the [Search Console](https://christopherabraham.com/services/search-console/) Performance report's Web search type. That aggregate is not a dedicated citation inventory. Do not label a change in all Google impressions as a measured change in [AI citations](https://gerris.ai/guides/how-to-write-content-for-ai-citations/).
+Google's December releases make it possible to inspect a distinct Search Console Generative AI performance report. Review impressions, clicks, click-through rate, query groups, and AI impression share where available. The ordinary Web performance aggregate remains useful, but it is not a standalone measure of generated answers. Avoid adding the two reports together as if they represented independent visits.
 
-Search Console also carries a Generative AI performance report, the first-party count of how your content surfaces in Google's generative AI features. File it beside the answer log below, on the same cycle. The report counts appearances; the log records what the answers actually said. Where the two disagree, the disagreement is the finding, and it is worth more than either number alone.
+For a query group with more than 100 AI impressions, Google displays a five-band range estimating how often its generative AI responses in that group link to the property. It is not share of all Search impressions, or an exact competitor market share. The query groups card is rolling out gradually in Search Console Insights. Query groups summarize patterns rather than supplying a list of exact user prompts. Choose the same property, time period, and filters for comparisons. Verified social and video platform properties can supply additional evidence about off-site content in Google Search.
+
+For recurring reporting, Google's December 9 Search Analytics API release adds the `scope=generativeAi` option. Historical data begins May 18, 2026. The scope does not expose query rows or average position; do not fill those gaps with estimates. Report missing data explicitly. Google's report observes search appearances and clicks, not the language of the answer, so keep the answer log below as a separate record.
 
 Use page and query comparisons to locate changes in search performance, then investigate them. A title revision, a changed canonical, seasonality, or an indexing issue may matter. A chart moving after a publishing change establishes timing; it does not prove the change caused the movement.
 
@@ -87,8 +89,11 @@ Where to go from here: [Core Web Vitals explained: LCP, INP, CLS, and the fixes 
 
 ## References
 - [Microsoft Bing AI visibility reporting update](https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/)
-- [Google Search Central AI features and reporting](https://developers.google.com/search/docs/appearance/ai-features)
+- [Google Search Central AI features and reporting](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 - [Google Analytics default channel groups](https://support.google.com/analytics/answer/9756891)
 - [Presscart: AI Search vs. Google AI Overviews 2026 Citation Benchmark](https://www.presscart.com/blog/ai-search-citation-benchmark-2026)
+- [Google Search Central: December generative AI insights](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
+- [Google Search Central: Generative AI API data](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)
+- [Microsoft Bing: Topics Portfolio beta](https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/)
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

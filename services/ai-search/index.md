@@ -32,11 +32,13 @@ For founders, experts, and brands: consistent facts across your site and the pro
 - Important text present in the HTML your server sends, because most AI crawlers don't run JavaScript.
 - Deliberate robots rules for AI crawlers such as GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and [Google-Extended](https://gerriscorp.com/guides/glossary/#google-extended).
 - An [llms.txt](https://gerriscorp.com/guides/glossary/#llms-txt) file and Markdown versions of key pages for language models.
-- Fast indexing through XML sitemaps and IndexNow, which notifies Bing and other engines of changes within minutes.
+- Discovery through accurate XML sitemaps and IndexNow notifications to participating engines. Submission is not a promise of indexing.
 
 ## Measurement
 
 AI answers vary by phrasing, location, and time, so I measure with a [fixed prompt set run on a schedule](https://gerriscorp.com/guides/measure-ai-search/), plus referral traffic from [AI assistants](https://gerriscorp.com/guides/ai-assistants/) in analytics. I report trends and specific corrections, and I'm candid about what the data can and can't show.
+
+For a verified property, I also inspect Google's dedicated AI performance report and Bing's AI Performance and Topics Portfolio data. Each has its own denominator: Google impressions and clicks, Microsoft citations, and identifiable visits and inquiries in analytics. I compare periods within each source and preserve the exact prompts used in answer tests. The reporting plan distinguishes retrieval, accurate representation, and demand rather than selling one blended score. See [how I measure AI search](https://gerriscorp.com/guides/measure-ai-search/).
 
 This site follows its own advice: static HTML, structured data on every page, an [llms.txt](https://gerriscorp.com/llms.txt) file, Markdown versions of every page, and a full-text [llms-full.txt](https://gerriscorp.com/llms-full.txt).
 

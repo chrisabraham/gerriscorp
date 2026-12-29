@@ -1,10 +1,10 @@
 > Every 2026 Google core and spam update with dates, the new spam rule against manipulating AI answers, what Bing and ChatGPT now report, and what to do now.
 >
-> Source: https://gerriscorp.com/guides/search-in-2026/ · Updated 2026-10-09 · By Chris Abraham, Gerris
+> Source: https://gerriscorp.com/guides/search-in-2026/ · Updated 2026-12-29 · By Chris Abraham, Gerris
 
 # The state of search in 2026: every Google update so far, and the AI shift behind them
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 9, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 9, 2026 · Updated December 29, 2026
 
 2026 has been the busiest year for Google's ranking systems in a long time: two core updates, four spam updates, and a rule change that brings [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and AI Mode under the spam policies. Here is what happened, in order, from Google's own records, along with what Bing and OpenAI now let site owners see, and what all of it means for anyone who publishes on the web.
 
@@ -38,13 +38,17 @@ Google's policy defines scaled content abuse by intent and outcome: many pages m
 
 ## What Google says about optimizing for AI Overviews
 
-Google's own documentation is blunt: there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations, files, or schema are needed. A page has to be indexed and eligible to show a snippet. The recommended practices are the ordinary ones: allow crawling, link pages internally, keep important content in text, and make structured data match the visible page. Traffic from both features is counted in [Search Console](https://christopherabraham.com/services/search-console/)'s Performance report under the Web search type. Every vendor selling a secret AI Overview formula is selling something Google says doesn't exist.
+Google's own documentation is blunt: there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations, files, or schema are needed. A page has to be indexed and eligible to show a snippet. The recommended practices are the ordinary ones: allow crawling, link pages internally, keep important content in text, and make structured data match the visible page. Traffic from both features is counted in [Search Console](https://christopherabraham.com/services/search-console/)'s Performance report under the Web search type. Every vendor selling a secret AI Overview formula is selling something Google says doesn't exist. Google also says llms.txt is not required and is not used by Google Search; the file can be useful to other tools, not a Google ranking shortcut.
+
+## December: Google opens up the AI measurement layer
+
+Google's separate Generative AI performance report now provides impressions, clicks, CTR, query groups and AI impression share. The December 9 API release adds a generative AI scope, with data available from May 18, but no query-level rows or average position. Verified social and video properties extend the view beyond the main website. None of these reports tells you whether the generated answer described your business accurately; retain a repeatable answer log alongside the data. The [measurement guide](https://gerriscorp.com/guides/measure-ai-search/) explains how to compare each source without double counting.
 
 ## Bing and ChatGPT now show their work
 
-Bing Webmaster Tools added an AI Performance report, in public preview since February. It counts how often Copilot, Bing's AI summaries, and some partner integrations cite your pages, and it lists the grounding queries that led to those citations. It counts citations only, no clicks, and it is a rare first-party view of how an AI search product uses a site.
+Bing Webmaster Tools added an AI Performance report, in public preview since February. It counts how often Copilot, Bing's AI summaries, and some partner integrations cite your pages, and it lists the grounding queries that led to those citations. It counts citations only, no clicks, and it is a rare first-party view of how an AI search product uses a site. In October, Microsoft added the Topics Portfolio beta for monitoring topic coverage and citation trends. Citation visibility is not referral traffic.
 
-OpenAI documents its crawlers separately. `OAI-SearchBot` decides whether a site can appear in ChatGPT search; `GPTBot` collects training data. Each is controlled independently in robots.txt, so a site can welcome search and decline training. A site that blocks OAI-SearchBot, often by accident through a firewall or CDN bot setting, simply drops out of ChatGPT's answers.
+OpenAI documents its crawlers separately. `OAI-SearchBot` supports discovering content for ChatGPT search; `GPTBot` collects training data. Each is controlled independently in robots.txt, so a site can welcome search and decline training. A site that blocks OAI-SearchBot, often by accident through a firewall or CDN bot setting, can lose eligibility for search-linked summaries; an unlinked navigational reference may still appear.
 
 ## A measurement change that still confuses reports
 
@@ -74,9 +78,12 @@ Where to go from here: [Turn an SEO audit into developer tickets that get shippe
 ## References
 - [Google Search Status Dashboard: Ranking incident history](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)
 - [Google Search Central: Spam policies for Google web search](https://developers.google.com/search/docs/essentials/spam-policies)
-- [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
+- [Google Search Central: AI features and your website](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 - [Search Engine Journal: Google spam update rolls out, AI manipulation in scope](https://www.searchenginejournal.com/seo-pulse-google-spam-update-rolls-out-ai-manipulation-in-scope/580565/)
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/)
 - [OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/docs/bots)
+- [Google Search Central: December generative AI insights](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
+- [Google Search Central: Generative AI API data](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)
+- [Microsoft Bing: Topics Portfolio beta](https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/)
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)

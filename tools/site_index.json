@@ -1048,7 +1048,8 @@
     "services/search-console",
     "guides/indexnow-ai-search",
     "guides/ai-assistants",
-    "case-studies/indexing-recovery"
+    "case-studies/indexing-recovery",
+    "guides/bing-webmaster-tools-portfolio"
    ],
    "subs": {
     "AI Performance report": [
@@ -1058,6 +1059,9 @@
     ],
     "Site Move tool": [
      "guides/migration-checklist"
+    ],
+    "portfolio verification": [
+     "guides/bing-webmaster-tools-portfolio"
     ]
    },
    "see": [],
@@ -8390,6 +8394,93 @@
    "main": [
     "guides/seo-is-a-seasonal-game"
    ]
+  },
+  "AI coding assistants after six months": {
+   "kind": "topic",
+   "pages": [
+    "guides/ai-coding-assistants-six-months-on"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "guides/ai-coding-assistants-six-months-on"
+   ]
+  },
+  "Wikipedia and Wikidata for companies": {
+   "kind": "topic",
+   "pages": [
+    "guides/wikipedia-and-wikidata-for-companies"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "guides/wikipedia-and-wikidata-for-companies"
+   ]
+  },
+  "Brand mentions in AI answers": {
+   "kind": "topic",
+   "pages": [
+    "guides/brand-mentions-in-ai-answers",
+    "guides/measure-ai-search"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "guides/brand-mentions-in-ai-answers"
+   ]
+  },
+  "Bing Topics Portfolio": {
+   "kind": "topic",
+   "pages": [
+    "guides/measure-ai-search",
+    "services/search-console"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "guides/measure-ai-search"
+   ]
+  },
+  "Generative AI performance reporting": {
+   "kind": "topic",
+   "pages": [
+    "guides/measure-ai-search",
+    "guides/search-in-2026",
+    "services/ai-visibility",
+    "services/ai-search",
+    "services/search-console"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "guides/measure-ai-search"
+   ]
+  },
+  "AI feature impression share": {
+   "kind": "topic",
+   "pages": [
+    "guides/glossary",
+    "guides/measure-ai-search",
+    "services/search-console"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "guides/glossary"
+   ]
+  },
+  "Generative AI reporting scope": {
+   "kind": "topic",
+   "pages": [
+    "guides/glossary",
+    "guides/measure-ai-search",
+    "guides/search-in-2026"
+   ],
+   "subs": {},
+   "see": [],
+   "main": [
+    "guides/glossary"
+   ]
   }
  },
  "reviewed": [
@@ -8544,6 +8635,10 @@
   "case-studies/super-size-me-founding-method",
   "guides/seasonal-seo-calendar",
   "guides/marketing-seasonal-trades",
-  "guides/seo-is-a-seasonal-game"
+  "guides/seo-is-a-seasonal-game",
+  "guides/ai-coding-assistants-six-months-on",
+  "guides/wikipedia-and-wikidata-for-companies",
+  "guides/brand-mentions-in-ai-answers",
+  "guides/bing-webmaster-tools-portfolio"
  ]
 }

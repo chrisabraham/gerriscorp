@@ -16,7 +16,7 @@ Review searches, the "best" and "which one" queries buyers type, moved furthest 
 
 ### 1. AI Visibility Audit: $750 flat
 
-I test how your business appears across Google AI Overviews, ChatGPT, Perplexity, and Gemini for the searches that bring you revenue. I document what the AI answers say about you, where you are missing, and where a competitor is being named instead. I check your entity and name-address-phone consistency across your site, your Google Business Profile, and your directory listings. The audit also reads the three settings that decide whether your pages may appear in the AI answers at all: the Search [generative AI setting](https://gerris.ai/guides/search-generative-ai-setting/) in [Search Console](https://christopherabraham.com/services/search-console/), the Google-Extended posture in robots.txt, and the snippet settings on your money pages, together with the index state of the pages that matter. A problem that lives in a setting gets named as a settings problem, not sold back to you as a content project. The deliverable is a written report with every fix in priority order.
+I test how your business appears across Google AI Overviews, ChatGPT, Perplexity, and Gemini for the searches that bring you revenue. I document what the AI answers say about you, where you are missing, and where a competitor is being named instead. I check your entity and name-address-phone consistency across your site, your Google Business Profile, and your directory listings. The audit checks Google's Search generative AI inclusion setting in Search Console, snippet eligibility and indexed pages, and reviews Google-Extended separately for specified non-Search training and grounding uses. OAI-SearchBot, GPTBot, and other assistant crawler policies are reviewed according to their actual purposes, not as interchangeable switches. A problem that lives in a setting gets named as a settings problem, not sold back to you as a content project. The deliverable is a written report with every fix in priority order.
 
 ### 2. The Claim Sprint
 - Technical foundation: full crawl, Search Console review, titles and metas, broken links and redirects
@@ -27,7 +27,7 @@ Where an item belongs with your developers, I return it as a precise, written fi
 
 ### 3. AI Presence, Measured
 
-A monthly re-run of your money-query set across Google AI Overviews, ChatGPT, and Perplexity, delivered as a written receipt: what changed, what the answers say now, and the next fixes in line. AI answers drift; this is how you know before your customers do. Monthly measurement is set up in conversation, shaped around your search set: [contact Gerris](https://gerriscorp.com/contact/) to arrange it.
+A monthly re-run of your money-query set across Google AI Overviews, ChatGPT, and Perplexity, delivered as a written receipt: what changed, what the answers say now, and the next fixes in line. I pair the answer record with available first-party Google generative AI impressions and clicks, Microsoft's citation and topic reporting, and identifiable referral visits and inquiries. One figure cannot substitute for another. AI answers drift; the fixed question set helps reveal changes. Monthly measurement is set up in conversation, shaped around your search set: [contact Gerris](https://gerriscorp.com/contact/) to arrange it.
 
 ## The Google Business Profile connection
 

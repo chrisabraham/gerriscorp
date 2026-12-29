@@ -67,7 +67,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Glossary of SEO, AI search, and technical website terms">
 <meta property="article:published_time" content="2026-10-05">
-<meta property="article:modified_time" content="2026-12-08">
+<meta property="article:modified_time" content="2026-12-29">
 <meta property="article:author" content="https://chrisabraham.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Glossary of SEO, AEO, GEO, and technical website terms">
@@ -828,7 +828,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
    },
    "primaryImageOfPage": "https://gerriscorp.com/cards/guides-glossary.png",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-08",
+   "dateModified": "2026-12-29",
    "author": {
     "@id": "https://christopherabraham.com/#person"
    },
@@ -876,10 +876,10 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     "@id": "https://gerriscorp.com/#org"
    },
    "datePublished": "2026-10-05",
-   "dateModified": "2026-12-08",
+   "dateModified": "2026-12-29",
    "image": "https://gerriscorp.com/cards/guides-glossary.png",
    "inLanguage": "en-US",
-   "wordCount": 3502,
+   "wordCount": 3586,
    "citation": []
   },
   {
@@ -1761,8 +1761,28 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
      "@type": "DefinedTerm",
      "@id": "https://gerriscorp.com/guides/glossary/#search-generative-ai",
      "name": "Search Generative AI",
-     "description": "The Search Console control that includes or excludes a property from Google's generative AI performance reporting. The control is about measurement: excluding a property hides its AI appearances from its own reports.",
+     "description": "The Search Console property control for inclusion in Google's covered Search generative AI experiences. Exclusion changes eligibility for those experiences; it is not a way to hide reporting data and does not prevent ordinary Search results. It is separate from Google-Extended.",
      "url": "https://gerriscorp.com/guides/glossary/#search-generative-ai",
+     "inDefinedTermSet": {
+      "@id": "https://gerriscorp.com/guides/glossary/#terms"
+     }
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "https://gerriscorp.com/guides/glossary/#ai-feature-impression-share",
+     "name": "AI feature impression share",
+     "description": "Google's five-band estimate of the percentage of generative AI answers in a qualifying query group that link to your property. Not the proportion of all Search impressions, and not a precise market share. See the measurement guide.",
+     "url": "https://gerriscorp.com/guides/glossary/#ai-feature-impression-share",
+     "inDefinedTermSet": {
+      "@id": "https://gerriscorp.com/guides/glossary/#terms"
+     }
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "https://gerriscorp.com/guides/glossary/#generative-ai-reporting-scope",
+     "name": "Generative AI reporting scope",
+     "description": "The Search Analytics API option scope=generativeAi , available from December 2026 with historical data beginning May 18. This scope supports AI performance reporting but not query-level rows or average position.",
+     "url": "https://gerriscorp.com/guides/glossary/#generative-ai-reporting-scope",
      "inDefinedTermSet": {
       "@id": "https://gerriscorp.com/guides/glossary/#terms"
      }
@@ -1987,7 +2007,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p class="crumbs"><a href="../../">Home</a> › <a href="../../guides/">Guides</a> › Glossary</p>
 <main id="main">
 <h1>Glossary of SEO, AI search, and technical website terms</h1>
-<p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-05">October 5, 2026</time> · Updated <time datetime="2026-12-08">December 8, 2026</time></p>
+<p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-05">October 5, 2026</time> · Updated <time datetime="2026-12-29">December 29, 2026</time></p>
 <p class="lead">Plain definitions of the terms that come up in my work, written so each one makes sense on its own. The <a href="../../site-index/">index</a> lists every page where a term comes up.</p>
 
 <dl class="glossary">
@@ -2166,7 +2186,11 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
   <dt id="schema-org">Schema.org</dt>
   <dd>The shared vocabulary search engines use for structured data, describing organizations, people, products, services, articles, events, and much more.</dd>
     <dt id="search-generative-ai">Search Generative AI</dt>
-  <dd>The Search Console control that includes or excludes a property from Google's generative AI performance reporting. The control is about measurement: excluding a property hides its AI appearances from its own reports.</dd>
+  <dd>The Search Console property control for inclusion in Google's covered Search generative AI experiences. Exclusion changes eligibility for those experiences; it is not a way to hide reporting data and does not prevent ordinary Search results. It is separate from Google-Extended.</dd>
+  <dt id="ai-feature-impression-share">AI feature impression share</dt>
+  <dd>Google's five-band estimate of the percentage of generative AI answers in a qualifying query group that link to your property. Not the proportion of all Search impressions, and not a precise market share. See the <a href="../../guides/measure-ai-search/">measurement guide</a>.</dd>
+  <dt id="generative-ai-reporting-scope">Generative AI reporting scope</dt>
+  <dd>The Search Analytics API option <code>scope=generativeAi</code>, available from December 2026 with historical data beginning May 18. This scope supports AI performance reporting but not query-level rows or average position.</dd>
   <dt id="search-intent">Search intent</dt>
   <dd>The job behind a query, classed as informational, navigational, commercial, or transactional. Ranking systems reward the page whose format matches the dominant intent, which is why a product page rarely wins a how-to query.</dd>
   <dt id="sentiment">Sentiment</dt>

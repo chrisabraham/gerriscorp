@@ -67,7 +67,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The state of search in 2026: every Google update so far, and the AI shift behind them">
 <meta property="article:published_time" content="2026-10-09">
-<meta property="article:modified_time" content="2026-10-09">
+<meta property="article:modified_time" content="2026-12-29">
 <meta property="article:author" content="https://chrisabraham.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Search in 2026: every Google update and the AI shift">
@@ -828,7 +828,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
    },
    "primaryImageOfPage": "https://gerriscorp.com/cards/guides-search-in-2026.png",
    "inLanguage": "en-US",
-   "dateModified": "2026-10-09",
+   "dateModified": "2026-12-29",
    "author": {
     "@id": "https://christopherabraham.com/#person"
    },
@@ -876,10 +876,10 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     "@id": "https://gerriscorp.com/#org"
    },
    "datePublished": "2026-10-09",
-   "dateModified": "2026-10-09",
+   "dateModified": "2026-12-29",
    "image": "https://gerriscorp.com/cards/guides-search-in-2026.png",
    "inLanguage": "en-US",
-   "wordCount": 932,
+   "wordCount": 1078,
    "citation": [
     {
      "@type": "CreativeWork",
@@ -894,7 +894,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     {
      "@type": "CreativeWork",
      "name": "Google Search Central: AI features and your website",
-     "url": "https://developers.google.com/search/docs/appearance/ai-features"
+     "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
     },
     {
      "@type": "CreativeWork",
@@ -910,6 +910,21 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
      "@type": "CreativeWork",
      "name": "OpenAI: Overview of OpenAI crawlers",
      "url": "https://developers.openai.com/docs/bots"
+    },
+    {
+     "@type": "CreativeWork",
+     "name": "Google Search Central: December generative AI insights",
+     "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+    },
+    {
+     "@type": "CreativeWork",
+     "name": "Google Search Central: Generative AI API data",
+     "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+    },
+    {
+     "@type": "CreativeWork",
+     "name": "Microsoft Bing: Topics Portfolio beta",
+     "url": "https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/"
     }
    ]
   }
@@ -941,7 +956,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p class="crumbs"><a href="../../">Home</a> › <a href="../../guides/">Guides</a> › Search in 2026</p>
 <main id="main">
 <h1>The state of search in 2026: every Google update so far, and the AI shift behind them</h1>
-<p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-09">October 9, 2026</time></p>
+<p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-09">October 9, 2026</time> · Updated <time datetime="2026-12-29">December 29, 2026</time></p>
 <p class="lead">2026 has been the busiest year for Google's ranking systems in a long time: two core updates, four spam updates, and a rule change that brings <a href="https://christopherabraham.com/guides/missing-from-ai-overviews/">AI Overviews</a> and AI Mode under the spam policies. Here is what happened, in order, from Google's own records, along with what Bing and OpenAI now let site owners see, and what all of it means for anyone who publishes on the web.</p>
 
 <details class="guide-contents">
@@ -951,6 +966,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     <li><a href="#section-the-big-rule-change-ai-answers-are-now-inside-the-spam-policies">The big rule change: AI answers are now inside the spam policies</a></li>
     <li><a href="#section-scaled-content-abuse-is-the-year-s-main-target">Scaled content abuse is the year&#x27;s main target</a></li>
     <li><a href="#section-what-google-says-about-optimizing-for-ai-overviews">What Google says about optimizing for AI Overviews</a></li>
+    <li><a href="#section-december-google-opens-up-the-ai-measurement-layer">December: Google opens up the AI measurement layer</a></li>
     <li><a href="#section-bing-and-chatgpt-now-show-their-work">Bing and ChatGPT now show their work</a></li>
     <li><a href="#section-a-measurement-change-that-still-confuses-reports">A measurement change that still confuses reports</a></li>
     <li><a href="#section-what-wins-in-this-environment">What wins in this environment</a></li>
@@ -987,11 +1003,13 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 </ul>
 
 <h2 id="section-what-google-says-about-optimizing-for-ai-overviews" tabindex="-1">What Google says about optimizing for AI Overviews</h2>
-<p>Google's own documentation is blunt: there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations, files, or schema are needed. A page has to be indexed and eligible to show a snippet. The recommended practices are the ordinary ones: allow crawling, link pages internally, keep important content in text, and make structured data match the visible page. Traffic from both features is counted in <a href="https://christopherabraham.com/services/search-console/">Search Console</a>'s Performance report under the Web search type. Every vendor selling a secret AI Overview formula is selling something Google says doesn't exist.</p>
+<p>Google's own documentation is blunt: there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations, files, or schema are needed. A page has to be indexed and eligible to show a snippet. The recommended practices are the ordinary ones: allow crawling, link pages internally, keep important content in text, and make structured data match the visible page. Traffic from both features is counted in <a href="https://christopherabraham.com/services/search-console/">Search Console</a>'s Performance report under the Web search type. Every vendor selling a secret AI Overview formula is selling something Google says doesn't exist. Google also says llms.txt is not required and is not used by Google Search; the file can be useful to other tools, not a Google ranking shortcut.</p>
 
+<h2 id="section-december-google-opens-up-the-ai-measurement-layer" tabindex="-1">December: Google opens up the AI measurement layer</h2>
+<p>Google's separate Generative AI performance report now provides impressions, clicks, CTR, query groups and AI impression share. The December 9 API release adds a generative AI scope, with data available from May 18, but no query-level rows or average position. Verified social and video properties extend the view beyond the main website. None of these reports tells you whether the generated answer described your business accurately; retain a repeatable answer log alongside the data. The <a href="../../guides/measure-ai-search/">measurement guide</a> explains how to compare each source without double counting.</p>
 <h2 id="section-bing-and-chatgpt-now-show-their-work" tabindex="-1">Bing and ChatGPT now show their work</h2>
-<p>Bing Webmaster Tools added an AI Performance report, in public preview since February. It counts how often Copilot, Bing's AI summaries, and some partner integrations cite your pages, and it lists the grounding queries that led to those citations. It counts citations only, no clicks, and it is a rare first-party view of how an AI search product uses a site.</p>
-<p>OpenAI documents its crawlers separately. <code>OAI-SearchBot</code> decides whether a site can appear in ChatGPT search; <code>GPTBot</code> collects training data. Each is controlled independently in robots.txt, so a site can welcome search and decline training. A site that blocks OAI-SearchBot, often by accident through a firewall or CDN bot setting, simply drops out of ChatGPT's answers.</p>
+<p>Bing Webmaster Tools added an AI Performance report, in public preview since February. It counts how often Copilot, Bing's AI summaries, and some partner integrations cite your pages, and it lists the grounding queries that led to those citations. It counts citations only, no clicks, and it is a rare first-party view of how an AI search product uses a site. In October, Microsoft added the Topics Portfolio beta for monitoring topic coverage and citation trends. Citation visibility is not referral traffic.</p>
+<p>OpenAI documents its crawlers separately. <code>OAI-SearchBot</code> supports discovering content for ChatGPT search; <code>GPTBot</code> collects training data. Each is controlled independently in robots.txt, so a site can welcome search and decline training. A site that blocks OAI-SearchBot, often by accident through a firewall or CDN bot setting, can lose eligibility for search-linked summaries; an unlinked navigational reference may still appear.</p>
 
 <h2 id="section-a-measurement-change-that-still-confuses-reports" tabindex="-1">A measurement change that still confuses reports</h2>
 <p>In September 2025, Google stopped honoring the <code>num=100</code> parameter that let rank trackers load a hundred results at once. Desktop impressions in Search Console fell for most sites and average position jumped, because bots had been inflating the counts. Any year-over-year report that spans September 2025 needs that footnote, or it will show a decline that never happened to real visitors.</p>
@@ -1019,10 +1037,13 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <ul class="sources">
   <li><a href="https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history">Google Search Status Dashboard: Ranking incident history</a></li>
   <li><a href="https://developers.google.com/search/docs/essentials/spam-policies">Google Search Central: Spam policies for Google web search</a></li>
-  <li><a href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central: AI features and your website</a></li>
+  <li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google Search Central: AI features and your website</a></li>
   <li><a href="https://www.searchenginejournal.com/seo-pulse-google-spam-update-rolls-out-ai-manipulation-in-scope/580565/">Search Engine Journal: Google spam update rolls out, AI manipulation in scope</a></li>
   <li><a href="https://www.bing.com/webmasters/">Bing Webmaster Tools</a></li>
   <li><a href="https://developers.openai.com/docs/bots">OpenAI: Overview of OpenAI crawlers</a></li>
+  <li><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">Google Search Central: December generative AI insights</a></li>
+  <li><a href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms">Google Search Central: Generative AI API data</a></li>
+  <li><a href="https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/">Microsoft Bing: Topics Portfolio beta</a></li>
 </ul>
 <aside class="author-box" aria-label="About the author">
   <img src="../../chris-abraham.jpg" width="72" height="72" alt="">

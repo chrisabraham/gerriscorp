@@ -67,7 +67,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="How to measure AI search citations, referrals, and actual leads">
 <meta property="article:published_time" content="2026-10-12">
-<meta property="article:modified_time" content="2026-11-29">
+<meta property="article:modified_time" content="2026-12-29">
 <meta property="article:author" content="https://chrisabraham.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How to measure AI search citations and referral traffic">
@@ -828,7 +828,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
    },
    "primaryImageOfPage": "https://gerriscorp.com/cards/guides-measure-ai-search.png",
    "inLanguage": "en-US",
-   "dateModified": "2026-11-29",
+   "dateModified": "2026-12-29",
    "author": {
     "@id": "https://christopherabraham.com/#person"
    },
@@ -876,10 +876,10 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     "@id": "https://gerriscorp.com/#org"
    },
    "datePublished": "2026-10-12",
-   "dateModified": "2026-11-29",
+   "dateModified": "2026-12-29",
    "image": "https://gerriscorp.com/cards/guides-measure-ai-search.png",
    "inLanguage": "en-US",
-   "wordCount": 1169,
+   "wordCount": 1304,
    "citation": [
     {
      "@type": "CreativeWork",
@@ -889,7 +889,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
     {
      "@type": "CreativeWork",
      "name": "Google Search Central AI features and reporting",
-     "url": "https://developers.google.com/search/docs/appearance/ai-features"
+     "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
     },
     {
      "@type": "CreativeWork",
@@ -900,6 +900,21 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
      "@type": "CreativeWork",
      "name": "Presscart: AI Search vs. Google AI Overviews 2026 Citation Benchmark",
      "url": "https://www.presscart.com/blog/ai-search-citation-benchmark-2026"
+    },
+    {
+     "@type": "CreativeWork",
+     "name": "Google Search Central: December generative AI insights",
+     "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+    },
+    {
+     "@type": "CreativeWork",
+     "name": "Google Search Central: Generative AI API data",
+     "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+    },
+    {
+     "@type": "CreativeWork",
+     "name": "Microsoft Bing: Topics Portfolio beta",
+     "url": "https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/"
     }
    ]
   }
@@ -931,7 +946,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p class="crumbs"><a href="../../">Home</a> › <a href="../../guides/">Guides</a> › Measure AI search</p>
 <main id="main">
 <h1>How to measure AI search citations, referrals, and actual leads</h1>
-<p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-12">October 12, 2026</time> · Updated <time datetime="2026-11-29">November 29, 2026</time></p>
+<p class="byline">By <a href="../../about/">Chris Abraham</a> · Published <time datetime="2026-10-12">October 12, 2026</time> · Updated <time datetime="2026-12-29">December 29, 2026</time></p>
 <p class="lead">An AI answer mentions your business. Someone sends a screenshot. Another person asks whether revenue has increased. Those are three different observations, and a useful report keeps them separate. I would build a small measurement routine around citations, identifiable visits, and business outcomes, with a note explaining what each source can and cannot see.</p>
 
 <details class="guide-contents">
@@ -954,7 +969,7 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 
 <h2 id="section-read-bing-s-citation-reporting-within-its-boundaries" tabindex="-1">Read Bing's citation reporting within its boundaries</h2>
 <p>Bing Webmaster Tools provides an AI Performance report for Microsoft Copilot, Bing, and selected partner experiences. Microsoft's June 2026 update added preview capabilities for intent, topic, citation share, and period comparisons. These are provider observations, not a census of every AI product.</p>
-<p>Review the cited pages and the retrieval queries associated with them. A <a href="../../guides/glossary/#grounding">grounding</a> query reflects the system's search for supporting material; do not present it as a verbatim customer question. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.</p>
+<p>Review the cited pages and the retrieval queries associated with them. A <a href="../../guides/glossary/#grounding">grounding</a> query reflects the system's search for supporting material; do not present it as a verbatim customer question. The October Topics Portfolio beta groups topics and compares visibility and changes over time; use it to prioritize content gaps, not infer traffic. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.</p>
 <p>Microsoft defines citation share around the citations for a particular grounding query. It is not traffic share or a content quality score. When reporting a change, retain the dates and scope of the comparison. A movement may reflect demand, system changes, or other sources as well as your own revisions.</p>
 
 <h2 id="section-build-a-separate-view-of-identifiable-visits" tabindex="-1">Build a separate view of identifiable visits</h2>
@@ -964,8 +979,9 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <p>For links you control in a campaign, consistent tagging can help attribution. You cannot assume that an assistant will preserve tags or that every visitor will follow the cited link. Keep citation totals and session totals in separate columns.</p>
 
 <h2 id="section-keep-google-s-reporting-distinct" tabindex="-1">Keep Google's reporting distinct</h2>
-<p>Google documents traffic from its AI search features within the <a href="https://christopherabraham.com/services/search-console/">Search Console</a> Performance report's Web search type. That aggregate is not a dedicated citation inventory. Do not label a change in all Google impressions as a measured change in <a href="https://gerris.ai/guides/how-to-write-content-for-ai-citations/">AI citations</a>.</p>
-<p>Search Console also carries a Generative AI performance report, the first-party count of how your content surfaces in Google's generative AI features. File it beside the answer log below, on the same cycle. The report counts appearances; the log records what the answers actually said. Where the two disagree, the disagreement is the finding, and it is worth more than either number alone.</p>
+<p>Google's December releases make it possible to inspect a distinct Search Console Generative AI performance report. Review impressions, clicks, click-through rate, query groups, and AI impression share where available. The ordinary Web performance aggregate remains useful, but it is not a standalone measure of generated answers. Avoid adding the two reports together as if they represented independent visits.</p>
+<p>For a query group with more than 100 AI impressions, Google displays a five-band range estimating how often its generative AI responses in that group link to the property. It is not share of all Search impressions, or an exact competitor market share. The query groups card is rolling out gradually in Search Console Insights. Query groups summarize patterns rather than supplying a list of exact user prompts. Choose the same property, time period, and filters for comparisons. Verified social and video platform properties can supply additional evidence about off-site content in Google Search.</p>
+<p>For recurring reporting, Google's December 9 Search Analytics API release adds the <code>scope=generativeAi</code> option. Historical data begins May 18, 2026. The scope does not expose query rows or average position; do not fill those gaps with estimates. Report missing data explicitly. Google's report observes search appearances and clicks, not the language of the answer, so keep the answer log below as a separate record.</p>
 <p>Use page and query comparisons to locate changes in search performance, then investigate them. A title revision, a changed canonical, seasonality, or an indexing issue may matter. A chart moving after a publishing change establishes timing; it does not prove the change caused the movement.</p>
 
 <h2 id="section-create-a-repeatable-answer-log" tabindex="-1">Create a repeatable answer log</h2>
@@ -1003,9 +1019,12 @@ ul.site-index ul li { margin-bottom: .15rem; text-indent: -1rem; padding-left: 1
 <h2>References</h2>
 <ul class="sources">
   <li><a href="https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/">Microsoft Bing AI visibility reporting update</a></li>
-  <li><a href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central AI features and reporting</a></li>
+  <li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google Search Central AI features and reporting</a></li>
   <li><a href="https://support.google.com/analytics/answer/9756891">Google Analytics default channel groups</a></li>
   <li><a href="https://www.presscart.com/blog/ai-search-citation-benchmark-2026">Presscart: AI Search vs. Google AI Overviews 2026 Citation Benchmark</a></li>
+  <li><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">Google Search Central: December generative AI insights</a></li>
+  <li><a href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms">Google Search Central: Generative AI API data</a></li>
+  <li><a href="https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/">Microsoft Bing: Topics Portfolio beta</a></li>
 </ul>
 <aside class="author-box" aria-label="About the author">
   <img src="../../chris-abraham.jpg" width="72" height="72" alt="">

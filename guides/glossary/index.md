@@ -1,10 +1,10 @@
 > Plain definitions of technical SEO, AI search, site speed, and email terms: AEO, GEO, canonical tags, Core Web Vitals, DMARC, IndexNow, llms.txt, and many more.
 >
-> Source: https://gerriscorp.com/guides/glossary/ · Updated 2026-12-08 · By Chris Abraham, Gerris
+> Source: https://gerriscorp.com/guides/glossary/ · Updated 2026-12-29 · By Chris Abraham, Gerris
 
 # Glossary of SEO, AI search, and technical website terms
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated December 8, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated December 29, 2026
 
 Plain definitions of the terms that come up in my work, written so each one makes sense on its own. The [index](https://gerriscorp.com/site-index/) lists every page where a term comes up.
 
@@ -270,7 +270,13 @@ The spam policy covering mass-produced pages made mainly to rank, by any method,
 The shared vocabulary search engines use for structured data, describing organizations, people, products, services, articles, events, and much more.
 
 **Search Generative AI**
-The Search Console control that includes or excludes a property from Google's generative AI performance reporting. The control is about measurement: excluding a property hides its AI appearances from its own reports.
+The Search Console property control for inclusion in Google's covered Search generative AI experiences. Exclusion changes eligibility for those experiences; it is not a way to hide reporting data and does not prevent ordinary Search results. It is separate from Google-Extended.
+
+**AI feature impression share**
+Google's five-band estimate of the percentage of generative AI answers in a qualifying query group that link to your property. Not the proportion of all Search impressions, and not a precise market share. See the [measurement guide](https://gerriscorp.com/guides/measure-ai-search/).
+
+**Generative AI reporting scope**
+The Search Analytics API option `scope=generativeAi`, available from December 2026 with historical data beginning May 18. This scope supports AI performance reporting but not query-level rows or average position.
 
 **Search intent**
 The job behind a query, classed as informational, navigational, commercial, or transactional. Ranking systems reward the page whose format matches the dominant intent, which is why a product page rarely wins a how-to query.

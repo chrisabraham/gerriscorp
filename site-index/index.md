@@ -4,7 +4,7 @@
 
 # Index
 
-Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 521 headings drawn from 156 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
+Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 528 headings drawn from 156 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
 
 Names of people run surname first, and "See also" leads to neighboring headings. Short definitions live in the [glossary](https://gerriscorp.com/guides/glossary/), and the [site map](https://gerriscorp.com/sitemap/) lists every page by section.
 
@@ -150,7 +150,9 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - where to slow down, [AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/)
   - written specs, [AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/)
 
+- AI coding assistants after six months, **[AI Coding Assistants Six Months On](https://gerriscorp.com/guides/ai-coding-assistants-six-months-on/)**
 - AI crawlers, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [Content the Crawler Never Sees](https://gerriscorp.com/services/crawler-visibility/), [Next.js SEO Checklist](https://gerriscorp.com/guides/nextjs-seo/)
+- AI feature impression share, [Search Console](https://gerriscorp.com/services/search-console/), [Measure AI search](https://gerriscorp.com/guides/measure-ai-search/), **[Glossary](https://gerriscorp.com/guides/glossary/)**
 - AI output, auditing, [Services](https://gerriscorp.com/services/), **[Data Cleanup](https://gerriscorp.com/services/data-cleanup/)**, [Data Cleanup](https://gerriscorp.com/case-studies/data-cleanup/), [In Your Stack](https://gerriscorp.com/stack/), [AI Workflow Testing](https://gerriscorp.com/services/ai-workflow-testing/), [Test an AI Pilot](https://gerriscorp.com/guides/ai-pilot-tests/)
 - AI policy and training, [AI Use Policy](https://gerriscorp.com/guides/ai-use-policy/), **[AI Policy and Training](https://gerriscorp.com/services/ai-policy/)**. *See also* [AI use policies](https://gerriscorp.com/site-index/#ix-ai-use-policies)
   - how an engagement runs, [AI Policy and Training](https://gerriscorp.com/services/ai-policy/)
@@ -246,8 +248,10 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - BigQuery bulk export, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)
 - BIMI, [Email Authentication](https://gerriscorp.com/guides/email-authentication/), [Glossary](https://gerriscorp.com/guides/glossary/)
 - Bing, [Consent Blocking](https://gerriscorp.com/case-studies/consent-blocking/)
-- Bing Webmaster Tools, [Analytics](https://gerriscorp.com/services/analytics/), [Search Console](https://gerriscorp.com/services/search-console/), [IndexNow and AI search](https://gerriscorp.com/guides/indexnow-ai-search/), [AI Assistants](https://gerriscorp.com/guides/ai-assistants/), [Indexing Recovery](https://gerriscorp.com/case-studies/indexing-recovery/)
+- Bing Topics Portfolio, [Search Console](https://gerriscorp.com/services/search-console/), **[Measure AI search](https://gerriscorp.com/guides/measure-ai-search/)**
+- Bing Webmaster Tools, [Analytics](https://gerriscorp.com/services/analytics/), [Search Console](https://gerriscorp.com/services/search-console/), [IndexNow and AI search](https://gerriscorp.com/guides/indexnow-ai-search/), [AI Assistants](https://gerriscorp.com/guides/ai-assistants/), [Indexing Recovery](https://gerriscorp.com/case-studies/indexing-recovery/), [Bing Webmaster Tools for many sites](https://gerriscorp.com/guides/bing-webmaster-tools-portfolio/)
   - AI Performance report, [Measure AI search](https://gerriscorp.com/guides/measure-ai-search/), [Citation Gap Analysis](https://gerriscorp.com/guides/citation-gap-analysis/), [Search in 2026](https://gerriscorp.com/guides/search-in-2026/)
+  - portfolio verification, [Bing Webmaster Tools for many sites](https://gerriscorp.com/guides/bing-webmaster-tools-portfolio/)
   - Site Move tool, [Migration Checklist](https://gerriscorp.com/guides/migration-checklist/)
 
 - Bingbot, [Cloudflare and SEO](https://gerriscorp.com/guides/cloudflare-seo/)
@@ -278,6 +282,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 
 - blogger outreach, [Hype or Shift](https://gerriscorp.com/guides/hype-or-shift/)
 - BOTI award, [About](https://gerriscorp.com/about/)
+- Brand mentions in AI answers, [Measure AI search](https://gerriscorp.com/guides/measure-ai-search/), **[Brand Mentions in AI Answers](https://gerriscorp.com/guides/brand-mentions-in-ai-answers/)**
 - build checks, **[SEO Engineering](https://gerriscorp.com/services/seo-engineering/)**, **[SEO Build Checks](https://gerriscorp.com/guides/seo-build-checks/)**, [AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/). *See also* [SEO engineering](https://gerriscorp.com/site-index/#ix-seo-engineering)
   - duplicate phrasing, [SEO Build Checks](https://gerriscorp.com/guides/seo-build-checks/)
   - headings and markup, [SEO Build Checks](https://gerriscorp.com/guides/seo-build-checks/)
@@ -628,6 +633,8 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 
 - Gartner hype cycle, [Hype or Shift](https://gerriscorp.com/guides/hype-or-shift/), [Glossary](https://gerriscorp.com/guides/glossary/)
 - Gemini, [Services](https://gerriscorp.com/services/), [Analytics](https://gerriscorp.com/services/analytics/), [Advisory](https://gerriscorp.com/services/advisory/), [Content the Crawler Never Sees](https://gerriscorp.com/services/crawler-visibility/), [AI Search](https://gerriscorp.com/services/ai-search/), [AI Assistants](https://gerriscorp.com/guides/ai-assistants/), [Agent Readiness Review](https://gerriscorp.com/services/agent-readiness/)
+- Generative AI performance reporting, [Search Console](https://gerriscorp.com/services/search-console/), [AI Search](https://gerriscorp.com/services/ai-search/), [AI Visibility](https://gerriscorp.com/services/ai-visibility/), **[Measure AI search](https://gerriscorp.com/guides/measure-ai-search/)**, [Search in 2026](https://gerriscorp.com/guides/search-in-2026/)
+- Generative AI reporting scope, [Measure AI search](https://gerriscorp.com/guides/measure-ai-search/), [Search in 2026](https://gerriscorp.com/guides/search-in-2026/), **[Glossary](https://gerriscorp.com/guides/glossary/)**
 - GEO (generative engine optimization), [AI Search](https://gerriscorp.com/services/ai-search/), [AI Visibility](https://gerriscorp.com/services/ai-visibility/). *See also* [AI search](https://gerriscorp.com/site-index/#ix-ai-search)
 - George Washington University, The, [About](https://gerriscorp.com/about/)
 - Gerris, [Home](https://gerriscorp.com/), [Services](https://gerriscorp.com/services/)
@@ -1496,6 +1503,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - Where the Animals Go, [Colophon](https://gerriscorp.com/colophon/)
 - white label services, [Services](https://gerriscorp.com/services/), [Agency Partner](https://gerriscorp.com/services/agency-partner/)
 - Whitepages, [Personal Information Removal](https://gerriscorp.com/guides/personal-information-removal/)
+- Wikipedia and Wikidata for companies, **[Wikipedia and Wikidata for Companies](https://gerriscorp.com/guides/wikipedia-and-wikidata-for-companies/)**
 - Wix, [Fractional Technical Lead](https://gerriscorp.com/services/technical-lead/), [Agency Partner](https://gerriscorp.com/services/agency-partner/), [On-Page SEO](https://gerriscorp.com/services/on-page-seo/), [Migrations](https://gerriscorp.com/services/migrations/)
 - WooCommerce, [Services](https://gerriscorp.com/services/), [E-commerce](https://gerriscorp.com/services/ecommerce/), [WordPress Care](https://gerriscorp.com/services/wordpress-care/), [WordPress behind Cloudflare](https://gerriscorp.com/guides/wordpress-behind-cloudflare/), [Indexing Recovery](https://gerriscorp.com/case-studies/indexing-recovery/)
 - WordPress, [Services](https://gerriscorp.com/services/), [Content the Crawler Never Sees](https://gerriscorp.com/services/crawler-visibility/), [On-Page SEO](https://gerriscorp.com/services/on-page-seo/), **[WordPress Care](https://gerriscorp.com/services/wordpress-care/)**, [Migrations](https://gerriscorp.com/services/migrations/), **[WordPress behind Cloudflare](https://gerriscorp.com/guides/wordpress-behind-cloudflare/)**. *See also* [Cloudflare](https://gerriscorp.com/site-index/#ix-cloudflare)

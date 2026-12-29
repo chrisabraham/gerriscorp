@@ -1237,6 +1237,10 @@ The report that explains why pages aren't in Google: "Crawled, currently not ind
 
 Clicks, impressions, and positions by query and page, which show what you rank for, what's slipping, and which pages earn impressions without clicks because their titles undersell them.
 
+### Generative AI performance
+
+December 2026 adds detailed impressions, clicks, CTR, grouped queries, and AI impression share to Google's separate generative AI reporting. I check available filters and property eligibility, compare the correct time periods, and use the Search Analytics API's generative AI scope where an export is warranted. Query-level rows and average position are not available in that scope. Bing AI Performance and Topics Portfolio provide separate citation evidence; I keep these measures separate from inquiries and analytics traffic. See my [measurement guide](https://gerriscorp.com/guides/measure-ai-search/). The Search generative AI eligibility control is not a switch for hiding report data.
+
 ### URL Inspection
 
 The live test shows the HTML Google rendered for a page, which is how I prove whether content is visible to Googlebot.
@@ -1379,11 +1383,13 @@ For founders, experts, and brands: consistent facts across your site and the pro
 - Important text present in the HTML your server sends, because most AI crawlers don't run JavaScript.
 - Deliberate robots rules for AI crawlers such as GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and [Google-Extended](https://gerriscorp.com/guides/glossary/#google-extended).
 - An [llms.txt](https://gerriscorp.com/guides/glossary/#llms-txt) file and Markdown versions of key pages for language models.
-- Fast indexing through XML sitemaps and IndexNow, which notifies Bing and other engines of changes within minutes.
+- Discovery through accurate XML sitemaps and IndexNow notifications to participating engines. Submission is not a promise of indexing.
 
 ## Measurement
 
 AI answers vary by phrasing, location, and time, so I measure with a [fixed prompt set run on a schedule](https://gerriscorp.com/guides/measure-ai-search/), plus referral traffic from [AI assistants](https://gerriscorp.com/guides/ai-assistants/) in analytics. I report trends and specific corrections, and I'm candid about what the data can and can't show.
+
+For a verified property, I also inspect Google's dedicated AI performance report and Bing's AI Performance and Topics Portfolio data. Each has its own denominator: Google impressions and clicks, Microsoft citations, and identifiable visits and inquiries in analytics. I compare periods within each source and preserve the exact prompts used in answer tests. The reporting plan distinguishes retrieval, accurate representation, and demand rather than selling one blended score. See [how I measure AI search](https://gerriscorp.com/guides/measure-ai-search/).
 
 This site follows its own advice: static HTML, structured data on every page, an [llms.txt](https://gerriscorp.com/llms.txt) file, Markdown versions of every page, and a full-text [llms-full.txt](https://gerriscorp.com/llms-full.txt).
 
@@ -1433,7 +1439,7 @@ Review searches, the "best" and "which one" queries buyers type, moved furthest 
 
 ### 1. AI Visibility Audit: $750 flat
 
-I test how your business appears across Google AI Overviews, ChatGPT, Perplexity, and Gemini for the searches that bring you revenue. I document what the AI answers say about you, where you are missing, and where a competitor is being named instead. I check your entity and name-address-phone consistency across your site, your Google Business Profile, and your directory listings. The audit also reads the three settings that decide whether your pages may appear in the AI answers at all: the Search [generative AI setting](https://gerris.ai/guides/search-generative-ai-setting/) in [Search Console](https://christopherabraham.com/services/search-console/), the Google-Extended posture in robots.txt, and the snippet settings on your money pages, together with the index state of the pages that matter. A problem that lives in a setting gets named as a settings problem, not sold back to you as a content project. The deliverable is a written report with every fix in priority order.
+I test how your business appears across Google AI Overviews, ChatGPT, Perplexity, and Gemini for the searches that bring you revenue. I document what the AI answers say about you, where you are missing, and where a competitor is being named instead. I check your entity and name-address-phone consistency across your site, your Google Business Profile, and your directory listings. The audit checks Google's Search generative AI inclusion setting in Search Console, snippet eligibility and indexed pages, and reviews Google-Extended separately for specified non-Search training and grounding uses. OAI-SearchBot, GPTBot, and other assistant crawler policies are reviewed according to their actual purposes, not as interchangeable switches. A problem that lives in a setting gets named as a settings problem, not sold back to you as a content project. The deliverable is a written report with every fix in priority order.
 
 ### 2. The Claim Sprint
 - Technical foundation: full crawl, Search Console review, titles and metas, broken links and redirects
@@ -1444,7 +1450,7 @@ Where an item belongs with your developers, I return it as a precise, written fi
 
 ### 3. AI Presence, Measured
 
-A monthly re-run of your money-query set across Google AI Overviews, ChatGPT, and Perplexity, delivered as a written receipt: what changed, what the answers say now, and the next fixes in line. AI answers drift; this is how you know before your customers do. Monthly measurement is set up in conversation, shaped around your search set: [contact Gerris](https://gerriscorp.com/contact/) to arrange it.
+A monthly re-run of your money-query set across Google AI Overviews, ChatGPT, and Perplexity, delivered as a written receipt: what changed, what the answers say now, and the next fixes in line. I pair the answer record with available first-party Google generative AI impressions and clicks, Microsoft's citation and topic reporting, and identifiable referral visits and inquiries. One figure cannot substitute for another. AI answers drift; the fixed question set helps reveal changes. Monthly measurement is set up in conversation, shaped around your search set: [contact Gerris](https://gerriscorp.com/contact/) to arrange it.
 
 ## The Google Business Profile connection
 
@@ -2105,11 +2111,11 @@ Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in 
 ---
 
 Source: https://gerriscorp.com/guides/measure-ai-search/
-Updated: 2026-11-29
+Updated: 2026-12-29
 
 # How to measure AI search citations, referrals, and actual leads
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 12, 2026 · Updated November 29, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 12, 2026 · Updated December 29, 2026
 
 An AI answer mentions your business. Someone sends a screenshot. Another person asks whether revenue has increased. Those are three different observations, and a useful report keeps them separate. I would build a small measurement routine around citations, identifiable visits, and business outcomes, with a note explaining what each source can and cannot see.
 
@@ -2125,7 +2131,7 @@ I would avoid combining these into an invented visibility score. A score can hid
 
 Bing Webmaster Tools provides an AI Performance report for Microsoft Copilot, Bing, and selected partner experiences. Microsoft's June 2026 update added preview capabilities for intent, topic, citation share, and period comparisons. These are provider observations, not a census of every AI product.
 
-Review the cited pages and the retrieval queries associated with them. A [grounding](https://gerriscorp.com/guides/glossary/#grounding) query reflects the system's search for supporting material; do not present it as a verbatim customer question. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.
+Review the cited pages and the retrieval queries associated with them. A [grounding](https://gerriscorp.com/guides/glossary/#grounding) query reflects the system's search for supporting material; do not present it as a verbatim customer question. The October Topics Portfolio beta groups topics and compares visibility and changes over time; use it to prioritize content gaps, not infer traffic. Topic and intent groupings can suggest editorial questions worth investigating, but their labels are not a substitute for reading the actual pages.
 
 Microsoft defines citation share around the citations for a particular grounding query. It is not traffic share or a content quality score. When reporting a change, retain the dates and scope of the comparison. A movement may reflect demand, system changes, or other sources as well as your own revisions.
 
@@ -2141,9 +2147,11 @@ For links you control in a campaign, consistent tagging can help attribution. Yo
 
 ## Keep Google's reporting distinct
 
-Google documents traffic from its AI search features within the [Search Console](https://christopherabraham.com/services/search-console/) Performance report's Web search type. That aggregate is not a dedicated citation inventory. Do not label a change in all Google impressions as a measured change in [AI citations](https://gerris.ai/guides/how-to-write-content-for-ai-citations/).
+Google's December releases make it possible to inspect a distinct Search Console Generative AI performance report. Review impressions, clicks, click-through rate, query groups, and AI impression share where available. The ordinary Web performance aggregate remains useful, but it is not a standalone measure of generated answers. Avoid adding the two reports together as if they represented independent visits.
 
-Search Console also carries a Generative AI performance report, the first-party count of how your content surfaces in Google's generative AI features. File it beside the answer log below, on the same cycle. The report counts appearances; the log records what the answers actually said. Where the two disagree, the disagreement is the finding, and it is worth more than either number alone.
+For a query group with more than 100 AI impressions, Google displays a five-band range estimating how often its generative AI responses in that group link to the property. It is not share of all Search impressions, or an exact competitor market share. The query groups card is rolling out gradually in Search Console Insights. Query groups summarize patterns rather than supplying a list of exact user prompts. Choose the same property, time period, and filters for comparisons. Verified social and video platform properties can supply additional evidence about off-site content in Google Search.
+
+For recurring reporting, Google's December 9 Search Analytics API release adds the `scope=generativeAi` option. Historical data begins May 18, 2026. The scope does not expose query rows or average position; do not fill those gaps with estimates. Report missing data explicitly. Google's report observes search appearances and clicks, not the language of the answer, so keep the answer log below as a separate record.
 
 Use page and query comparisons to locate changes in search performance, then investigate them. A title revision, a changed canonical, seasonality, or an indexing issue may matter. A chart moving after a publishing change establishes timing; it does not prove the change caused the movement.
 
@@ -2192,9 +2200,12 @@ Where to go from here: [Core Web Vitals explained: LCP, INP, CLS, and the fixes 
 
 ## References
 - [Microsoft Bing AI visibility reporting update](https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/)
-- [Google Search Central AI features and reporting](https://developers.google.com/search/docs/appearance/ai-features)
+- [Google Search Central AI features and reporting](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 - [Google Analytics default channel groups](https://support.google.com/analytics/answer/9756891)
 - [Presscart: AI Search vs. Google AI Overviews 2026 Citation Benchmark](https://www.presscart.com/blog/ai-search-citation-benchmark-2026)
+- [Google Search Central: December generative AI insights](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
+- [Google Search Central: Generative AI API data](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)
+- [Microsoft Bing: Topics Portfolio beta](https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/)
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -5442,11 +5453,11 @@ Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in 
 ---
 
 Source: https://gerriscorp.com/guides/search-in-2026/
-Updated: 2026-10-09
+Updated: 2026-12-29
 
 # The state of search in 2026: every Google update so far, and the AI shift behind them
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 9, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 9, 2026 · Updated December 29, 2026
 
 2026 has been the busiest year for Google's ranking systems in a long time: two core updates, four spam updates, and a rule change that brings [AI Overviews](https://christopherabraham.com/guides/missing-from-ai-overviews/) and AI Mode under the spam policies. Here is what happened, in order, from Google's own records, along with what Bing and OpenAI now let site owners see, and what all of it means for anyone who publishes on the web.
 
@@ -5480,13 +5491,17 @@ Google's policy defines scaled content abuse by intent and outcome: many pages m
 
 ## What Google says about optimizing for AI Overviews
 
-Google's own documentation is blunt: there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations, files, or schema are needed. A page has to be indexed and eligible to show a snippet. The recommended practices are the ordinary ones: allow crawling, link pages internally, keep important content in text, and make structured data match the visible page. Traffic from both features is counted in [Search Console](https://christopherabraham.com/services/search-console/)'s Performance report under the Web search type. Every vendor selling a secret AI Overview formula is selling something Google says doesn't exist.
+Google's own documentation is blunt: there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations, files, or schema are needed. A page has to be indexed and eligible to show a snippet. The recommended practices are the ordinary ones: allow crawling, link pages internally, keep important content in text, and make structured data match the visible page. Traffic from both features is counted in [Search Console](https://christopherabraham.com/services/search-console/)'s Performance report under the Web search type. Every vendor selling a secret AI Overview formula is selling something Google says doesn't exist. Google also says llms.txt is not required and is not used by Google Search; the file can be useful to other tools, not a Google ranking shortcut.
+
+## December: Google opens up the AI measurement layer
+
+Google's separate Generative AI performance report now provides impressions, clicks, CTR, query groups and AI impression share. The December 9 API release adds a generative AI scope, with data available from May 18, but no query-level rows or average position. Verified social and video properties extend the view beyond the main website. None of these reports tells you whether the generated answer described your business accurately; retain a repeatable answer log alongside the data. The [measurement guide](https://gerriscorp.com/guides/measure-ai-search/) explains how to compare each source without double counting.
 
 ## Bing and ChatGPT now show their work
 
-Bing Webmaster Tools added an AI Performance report, in public preview since February. It counts how often Copilot, Bing's AI summaries, and some partner integrations cite your pages, and it lists the grounding queries that led to those citations. It counts citations only, no clicks, and it is a rare first-party view of how an AI search product uses a site.
+Bing Webmaster Tools added an AI Performance report, in public preview since February. It counts how often Copilot, Bing's AI summaries, and some partner integrations cite your pages, and it lists the grounding queries that led to those citations. It counts citations only, no clicks, and it is a rare first-party view of how an AI search product uses a site. In October, Microsoft added the Topics Portfolio beta for monitoring topic coverage and citation trends. Citation visibility is not referral traffic.
 
-OpenAI documents its crawlers separately. `OAI-SearchBot` decides whether a site can appear in ChatGPT search; `GPTBot` collects training data. Each is controlled independently in robots.txt, so a site can welcome search and decline training. A site that blocks OAI-SearchBot, often by accident through a firewall or CDN bot setting, simply drops out of ChatGPT's answers.
+OpenAI documents its crawlers separately. `OAI-SearchBot` supports discovering content for ChatGPT search; `GPTBot` collects training data. Each is controlled independently in robots.txt, so a site can welcome search and decline training. A site that blocks OAI-SearchBot, often by accident through a firewall or CDN bot setting, can lose eligibility for search-linked summaries; an unlinked navigational reference may still appear.
 
 ## A measurement change that still confuses reports
 
@@ -5516,10 +5531,13 @@ Where to go from here: [Turn an SEO audit into developer tickets that get shippe
 ## References
 - [Google Search Status Dashboard: Ranking incident history](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)
 - [Google Search Central: Spam policies for Google web search](https://developers.google.com/search/docs/essentials/spam-policies)
-- [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
+- [Google Search Central: AI features and your website](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 - [Search Engine Journal: Google spam update rolls out, AI manipulation in scope](https://www.searchenginejournal.com/seo-pulse-google-spam-update-rolls-out-ai-manipulation-in-scope/580565/)
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/)
 - [OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/docs/bots)
+- [Google Search Central: December generative AI insights](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
+- [Google Search Central: Generative AI API data](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)
+- [Microsoft Bing: Topics Portfolio beta](https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/)
 
 Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in South Arlington, Virginia, from his own client engagements, with every technical claim checked against the documentation listed. Websites since 1994, digital marketing since 2002. [Editorial standards](https://gerriscorp.com/standards/) · [Upwork profile](https://www.upwork.com/freelancers/chrisjabraham)
 
@@ -6057,11 +6075,11 @@ Written by [Chris Abraham](https://gerriscorp.com/about/), founder of Gerris in 
 ---
 
 Source: https://gerriscorp.com/guides/glossary/
-Updated: 2026-12-08
+Updated: 2026-12-29
 
 # Glossary of SEO, AI search, and technical website terms
 
-By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated December 8, 2026
+By [Chris Abraham](https://gerriscorp.com/about/) · Published October 5, 2026 · Updated December 29, 2026
 
 Plain definitions of the terms that come up in my work, written so each one makes sense on its own. The [index](https://gerriscorp.com/site-index/) lists every page where a term comes up.
 
@@ -6327,7 +6345,13 @@ The spam policy covering mass-produced pages made mainly to rank, by any method,
 The shared vocabulary search engines use for structured data, describing organizations, people, products, services, articles, events, and much more.
 
 **Search Generative AI**
-The Search Console control that includes or excludes a property from Google's generative AI performance reporting. The control is about measurement: excluding a property hides its AI appearances from its own reports.
+The Search Console property control for inclusion in Google's covered Search generative AI experiences. Exclusion changes eligibility for those experiences; it is not a way to hide reporting data and does not prevent ordinary Search results. It is separate from Google-Extended.
+
+**AI feature impression share**
+Google's five-band estimate of the percentage of generative AI answers in a qualifying query group that link to your property. Not the proportion of all Search impressions, and not a precise market share. See the [measurement guide](https://gerriscorp.com/guides/measure-ai-search/).
+
+**Generative AI reporting scope**
+The Search Analytics API option `scope=generativeAi`, available from December 2026 with historical data beginning May 18. This scope supports AI performance reporting but not query-level rows or average position.
 
 **Search intent**
 The job behind a query, classed as informational, navigational, commercial, or transactional. Ranking systems reward the page whose format matches the dominant intent, which is why a product page rarely wins a how-to query.
@@ -11765,7 +11789,7 @@ Updated: 2026-12-29
 
 # Index
 
-Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 521 headings drawn from 156 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
+Reference books end with an index, and so does this site. I went through every page, from the services to the case studies, and recorded each person, company, tool, standard, and problem it discusses: 528 headings drawn from 156 pages. A locator is a page's short name; bold marks the page that treats the subject in full, and hovering shows the page's whole title.
 
 Names of people run surname first, and "See also" leads to neighboring headings. Short definitions live in the [glossary](https://gerriscorp.com/guides/glossary/), and the [site map](https://gerriscorp.com/sitemap/) lists every page by section.
 
@@ -11911,7 +11935,9 @@ Names of people run surname first, and "See also" leads to neighboring headings.
   - where to slow down, [AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/)
   - written specs, [AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/)
 
+- AI coding assistants after six months, **[AI Coding Assistants Six Months On](https://gerriscorp.com/guides/ai-coding-assistants-six-months-on/)**
 - AI crawlers, [SEO Engineering](https://gerriscorp.com/services/seo-engineering/), [Content the Crawler Never Sees](https://gerriscorp.com/services/crawler-visibility/), [Next.js SEO Checklist](https://gerriscorp.com/guides/nextjs-seo/)
+- AI feature impression share, [Search Console](https://gerriscorp.com/services/search-console/), [Measure AI search](https://gerriscorp.com/guides/measure-ai-search/), **[Glossary](https://gerriscorp.com/guides/glossary/)**
 - AI output, auditing, [Services](https://gerriscorp.com/services/), **[Data Cleanup](https://gerriscorp.com/services/data-cleanup/)**, [Data Cleanup](https://gerriscorp.com/case-studies/data-cleanup/), [In Your Stack](https://gerriscorp.com/stack/), [AI Workflow Testing](https://gerriscorp.com/services/ai-workflow-testing/), [Test an AI Pilot](https://gerriscorp.com/guides/ai-pilot-tests/)
 - AI policy and training, [AI Use Policy](https://gerriscorp.com/guides/ai-use-policy/), **[AI Policy and Training](https://gerriscorp.com/services/ai-policy/)**. *See also* [AI use policies](https://gerriscorp.com/site-index/#ix-ai-use-policies)
   - how an engagement runs, [AI Policy and Training](https://gerriscorp.com/services/ai-policy/)
@@ -12007,8 +12033,10 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - BigQuery bulk export, [Diagnosing a Traffic Drop](https://gerriscorp.com/guides/traffic-drop/)
 - BIMI, [Email Authentication](https://gerriscorp.com/guides/email-authentication/), [Glossary](https://gerriscorp.com/guides/glossary/)
 - Bing, [Consent Blocking](https://gerriscorp.com/case-studies/consent-blocking/)
-- Bing Webmaster Tools, [Analytics](https://gerriscorp.com/services/analytics/), [Search Console](https://gerriscorp.com/services/search-console/), [IndexNow and AI search](https://gerriscorp.com/guides/indexnow-ai-search/), [AI Assistants](https://gerriscorp.com/guides/ai-assistants/), [Indexing Recovery](https://gerriscorp.com/case-studies/indexing-recovery/)
+- Bing Topics Portfolio, [Search Console](https://gerriscorp.com/services/search-console/), **[Measure AI search](https://gerriscorp.com/guides/measure-ai-search/)**
+- Bing Webmaster Tools, [Analytics](https://gerriscorp.com/services/analytics/), [Search Console](https://gerriscorp.com/services/search-console/), [IndexNow and AI search](https://gerriscorp.com/guides/indexnow-ai-search/), [AI Assistants](https://gerriscorp.com/guides/ai-assistants/), [Indexing Recovery](https://gerriscorp.com/case-studies/indexing-recovery/), [Bing Webmaster Tools for many sites](https://gerriscorp.com/guides/bing-webmaster-tools-portfolio/)
   - AI Performance report, [Measure AI search](https://gerriscorp.com/guides/measure-ai-search/), [Citation Gap Analysis](https://gerriscorp.com/guides/citation-gap-analysis/), [Search in 2026](https://gerriscorp.com/guides/search-in-2026/)
+  - portfolio verification, [Bing Webmaster Tools for many sites](https://gerriscorp.com/guides/bing-webmaster-tools-portfolio/)
   - Site Move tool, [Migration Checklist](https://gerriscorp.com/guides/migration-checklist/)
 
 - Bingbot, [Cloudflare and SEO](https://gerriscorp.com/guides/cloudflare-seo/)
@@ -12039,6 +12067,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 
 - blogger outreach, [Hype or Shift](https://gerriscorp.com/guides/hype-or-shift/)
 - BOTI award, [About](https://gerriscorp.com/about/)
+- Brand mentions in AI answers, [Measure AI search](https://gerriscorp.com/guides/measure-ai-search/), **[Brand Mentions in AI Answers](https://gerriscorp.com/guides/brand-mentions-in-ai-answers/)**
 - build checks, **[SEO Engineering](https://gerriscorp.com/services/seo-engineering/)**, **[SEO Build Checks](https://gerriscorp.com/guides/seo-build-checks/)**, [AI Coding Assistants for Websites](https://gerriscorp.com/guides/ai-coding-assistants/). *See also* [SEO engineering](https://gerriscorp.com/site-index/#ix-seo-engineering)
   - duplicate phrasing, [SEO Build Checks](https://gerriscorp.com/guides/seo-build-checks/)
   - headings and markup, [SEO Build Checks](https://gerriscorp.com/guides/seo-build-checks/)
@@ -12389,6 +12418,8 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 
 - Gartner hype cycle, [Hype or Shift](https://gerriscorp.com/guides/hype-or-shift/), [Glossary](https://gerriscorp.com/guides/glossary/)
 - Gemini, [Services](https://gerriscorp.com/services/), [Analytics](https://gerriscorp.com/services/analytics/), [Advisory](https://gerriscorp.com/services/advisory/), [Content the Crawler Never Sees](https://gerriscorp.com/services/crawler-visibility/), [AI Search](https://gerriscorp.com/services/ai-search/), [AI Assistants](https://gerriscorp.com/guides/ai-assistants/), [Agent Readiness Review](https://gerriscorp.com/services/agent-readiness/)
+- Generative AI performance reporting, [Search Console](https://gerriscorp.com/services/search-console/), [AI Search](https://gerriscorp.com/services/ai-search/), [AI Visibility](https://gerriscorp.com/services/ai-visibility/), **[Measure AI search](https://gerriscorp.com/guides/measure-ai-search/)**, [Search in 2026](https://gerriscorp.com/guides/search-in-2026/)
+- Generative AI reporting scope, [Measure AI search](https://gerriscorp.com/guides/measure-ai-search/), [Search in 2026](https://gerriscorp.com/guides/search-in-2026/), **[Glossary](https://gerriscorp.com/guides/glossary/)**
 - GEO (generative engine optimization), [AI Search](https://gerriscorp.com/services/ai-search/), [AI Visibility](https://gerriscorp.com/services/ai-visibility/). *See also* [AI search](https://gerriscorp.com/site-index/#ix-ai-search)
 - George Washington University, The, [About](https://gerriscorp.com/about/)
 - Gerris, [Home](https://gerriscorp.com/), [Services](https://gerriscorp.com/services/)
@@ -13257,6 +13288,7 @@ Names of people run surname first, and "See also" leads to neighboring headings.
 - Where the Animals Go, [Colophon](https://gerriscorp.com/colophon/)
 - white label services, [Services](https://gerriscorp.com/services/), [Agency Partner](https://gerriscorp.com/services/agency-partner/)
 - Whitepages, [Personal Information Removal](https://gerriscorp.com/guides/personal-information-removal/)
+- Wikipedia and Wikidata for companies, **[Wikipedia and Wikidata for Companies](https://gerriscorp.com/guides/wikipedia-and-wikidata-for-companies/)**
 - Wix, [Fractional Technical Lead](https://gerriscorp.com/services/technical-lead/), [Agency Partner](https://gerriscorp.com/services/agency-partner/), [On-Page SEO](https://gerriscorp.com/services/on-page-seo/), [Migrations](https://gerriscorp.com/services/migrations/)
 - WooCommerce, [Services](https://gerriscorp.com/services/), [E-commerce](https://gerriscorp.com/services/ecommerce/), [WordPress Care](https://gerriscorp.com/services/wordpress-care/), [WordPress behind Cloudflare](https://gerriscorp.com/guides/wordpress-behind-cloudflare/), [Indexing Recovery](https://gerriscorp.com/case-studies/indexing-recovery/)
 - WordPress, [Services](https://gerriscorp.com/services/), [Content the Crawler Never Sees](https://gerriscorp.com/services/crawler-visibility/), [On-Page SEO](https://gerriscorp.com/services/on-page-seo/), **[WordPress Care](https://gerriscorp.com/services/wordpress-care/)**, [Migrations](https://gerriscorp.com/services/migrations/), **[WordPress behind Cloudflare](https://gerriscorp.com/guides/wordpress-behind-cloudflare/)**. *See also* [Cloudflare](https://gerriscorp.com/site-index/#ix-cloudflare)

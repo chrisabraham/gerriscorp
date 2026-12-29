@@ -1,7 +1,7 @@
 name: Glossary
 type: guide
 published: 2026-10-05
-updated: 2026-12-08
+updated: 2026-12-29
 title: Glossary of SEO, AEO, GEO, and technical website terms
 description: Plain definitions of technical SEO, AI search, site speed, and email terms: AEO, GEO, canonical tags, Core Web Vitals, DMARC, IndexNow, llms.txt, and many more.
 ---
@@ -184,7 +184,11 @@ description: Plain definitions of technical SEO, AI search, site speed, and emai
   <dt id="schema-org">Schema.org</dt>
   <dd>The shared vocabulary search engines use for structured data, describing organizations, people, products, services, articles, events, and much more.</dd>
     <dt id="search-generative-ai">Search Generative AI</dt>
-  <dd>The Search Console control that includes or excludes a property from Google's generative AI performance reporting. The control is about measurement: excluding a property hides its AI appearances from its own reports.</dd>
+  <dd>The Search Console property control for inclusion in Google's covered Search generative AI experiences. Exclusion changes eligibility for those experiences; it is not a way to hide reporting data and does not prevent ordinary Search results. It is separate from Google-Extended.</dd>
+  <dt id="ai-feature-impression-share">AI feature impression share</dt>
+  <dd>Google's five-band estimate of the percentage of generative AI answers in a qualifying query group that link to your property. Not the proportion of all Search impressions, and not a precise market share. See the <a href="{root}guides/measure-ai-search/">measurement guide</a>.</dd>
+  <dt id="generative-ai-reporting-scope">Generative AI reporting scope</dt>
+  <dd>The Search Analytics API option <code>scope=generativeAi</code>, available from December 2026 with historical data beginning May 18. This scope supports AI performance reporting but not query-level rows or average position.</dd>
   <dt id="search-intent">Search intent</dt>
   <dd>The job behind a query, classed as informational, navigational, commercial, or transactional. Ranking systems reward the page whose format matches the dominant intent, which is why a product page rarely wins a how-to query.</dd>
   <dt id="sentiment">Sentiment</dt>
