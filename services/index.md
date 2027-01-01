@@ -1,6 +1,6 @@
 > Every Gerris service: fractional technical lead, developer specs, AI automation, project rescue, technical SEO, site speed, migrations, AI search, and more.
 >
-> Source: https://gerriscorp.com/services/ · Updated 2026-12-12 · By Chris Abraham, Gerris
+> Source: https://gerriscorp.com/services/ · Updated 2027-01-01 · By Chris Abraham, Gerris
 
 # Services
 
@@ -45,6 +45,14 @@ I'm the person you call when the technical side of your web presence needs someo
 - [Podcast websites, built and run for you](https://gerriscorp.com/services/podcast-sites/): a page and transcript for every episode, generated from your feed and updated every morning.
 - [Ongoing SEO and website support](https://gerriscorp.com/services/ongoing-support/): an agreed amount of experienced help each month.
 
+## AI answers are part of your reputation
+
+Your customers meet an AI answer before they meet you, and that answer is a reputation surface. ChatGPT, Claude, Gemini, Perplexity, and Google's AI features assemble it from the same record the rest of my work defends: your website, your profiles, your reviews, your press, and the directories that repeat your facts. When the record disagrees with itself, the answer goes with the version it can corroborate, which is how a business with a sound reputation gets described wrongly, vaguely, or not at all by the machines its buyers now ask first.
+
+So AI search visibility is not a separate gadget at Gerris. It sits inside the whole-presence work on this page: [reputation and perception management](https://gerriscorp.com/services/reputation/), [Google Business Profile hard cases](https://gerriscorp.com/services/google-business-profile/), and the technical direction that keeps the underlying site crawlable and consistent. The measurement of what the answers say about you is at [AI visibility audit and measurement](https://gerriscorp.com/services/ai-visibility/), and the mechanics are at [AI search visibility](https://gerriscorp.com/services/ai-search/).
+
+The deep bench for this work is my AI practice at gerris.ai. Query fan-out coverage audits, citation-set reverse engineering, passage extractability rewrites, entity architecture, and Share of Model tracking are [sold there as GEO services](https://gerris.ai/services/geo-services/), inside the same fixed products: the AI Visibility Audit at $750 flat, the Claim Sprint at $1,500 flat, and AI Presence at $500 a month. The [guide to how AI search decides what to recommend](https://gerris.ai/guides/how-ai-search-decides-what-to-recommend/) explains the machinery in plain language. I run this playbook on my own fleet of sites as well—the unified entity record and the crawler and extractability work across them shipped at the end of 2026—so the demonstration is the business itself. One practice, two doors: the whole presence here, the AI layer there.
+
 ## Local, reputation, and email
 - [Multi-location and connected businesses](https://gerriscorp.com/services/multi-location/): entity structure, location pages, and sister brands kept distinct.
 - [Reputation and perception management](https://gerriscorp.com/services/reputation/): for founders, executives, and families who need privacy and an accurate public record.
@@ -79,3 +87,4 @@ A **diagnostic** answers a defined question with evidence and a recommended next
 Not sure which fits? [Tell me what's going on](https://gerriscorp.com/contact/) and I'll say where I'd start.
 
 Updated December 12, 2026
+
