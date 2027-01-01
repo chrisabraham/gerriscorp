@@ -10,6 +10,10 @@ I've built websites since 1994 and started Gerris in 2012. I'm based in South Ar
 
 OpenAI Codex and Claude Code are my main coding tools. I also work with GitHub Copilot, Gemini, and Grok, and sometimes Perplexity. I am platform agnostic: the job determines the tool, and I take responsibility for what ships.
 
+## What does Gerris do?
+
+Gerris is Chris Abraham's consultancy for the technical side of a web presence. Chris Abraham finds out what is wrong, writes the plan, directs the developers, ships what he can himself, and explains it in plain English. The core is technical SEO; around it sit fractional technical leadership, developer specs, rescues, and AI tools.
+
 ## Which Gerris door fits
 - **Gerris, this site:** my consultancy for technical SEO, reputation management, developer direction, and AI tools, when the trouble spans the whole web presence.
 - **[Gerris AI](https://gerris.ai/):** the Gerris practice for AI search visibility, for a business that ChatGPT, Perplexity, or Google's AI Overviews describe wrongly or leave out.

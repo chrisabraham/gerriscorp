@@ -6,6 +6,8 @@
 
 I'm the person you call when the technical side of your web presence needs someone in charge. Every engagement starts with a paid diagnostic and a clear next step, and I do the work myself, alongside your team.
 
+**Not for everyone.** Gerris is not for work that starts before it is paid for: every engagement starts with a paid diagnostic, and nothing is scoped or planned ahead of it.
+
 ## Consulting and technical direction
 - [B2B catalog SEO](https://gerriscorp.com/services/b2b-catalog-seo/): technical product information, catalog discovery, and qualified quote requests.
 - [AI workflow testing](https://gerriscorp.com/services/ai-workflow-testing/): acceptance cases for a real pilot, with expected outputs, permission boundaries, failure evidence, and a clear next decision.
